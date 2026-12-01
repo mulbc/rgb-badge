@@ -1,0 +1,101 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-01",
+  "status": "PASS_CAD_CONTINUITY_ONLY",
+  "source_sha256": "c6cc1c5b589d6abbaa90c0ce6b805ec58e2ac8336d4c515854d7d279d40d66ec",
+  "board_sha256": "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+  "plan_sha256": "c94351239fcf831e9655389e1ea3d521077da00a7c395550592a71ea080a0a93",
+  "native_opens": 18,
+  "physical_opens": 18,
+  "original_groups_preserved": 207,
+  "current_groups": 206,
+  "nets": 188,
+  "retained_attached_source_copper": 19475,
+  "copper_items": 19476,
+  "retired_copper": 3,
+  "added_copper": 1,
+  "moved_parts": 1,
+  "parts": 483,
+  "main_ground_pads": 197,
+  "main_vled_pads": 41,
+  "main_usb_pads": 32,
+  "gate_pads": 4,
+  "orphan_copper": 0,
+  "intrinsic_findings": 104,
+  "prototype_stable_refills": 4,
+  "independent_replays": [
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/replay-b.kicad_pcb",
+      "sha256": "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+      "stable_refills": 3
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/replay-c.kicad_pcb",
+      "sha256": "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+      "stable_refills": 3
+    }
+  ],
+  "inverse_hashes": [
+    "c6cc1c5b589d6abbaa90c0ce6b805ec58e2ac8336d4c515854d7d279d40d66ec",
+    "c6cc1c5b589d6abbaa90c0ce6b805ec58e2ac8336d4c515854d7d279d40d66ec",
+    "c6cc1c5b589d6abbaa90c0ce6b805ec58e2ac8336d4c515854d7d279d40d66ec"
+  ],
+  "inverse_nine_integer_zone_xors_empty": true,
+  "fault_rejections": 35,
+  "hole_controls": 8,
+  "actual_native_disconnection_controls": 3,
+  "source_checks": 46,
+  "visual_review_complete": true,
+  "native_review_artifacts": 51,
+  "historical_unsupported_centre_microvias": 550,
+  "new_holes": 0,
+  "profiles_unchanged": true,
+  "kicad_version": "10.0.6",
+  "fabrication_release_allowed": false,
+  "evidence": [
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/prototype-a.json",
+      "sha256": "67efc6d3a7ca937dbe29f5b67b4c3547776b6fc0bffc04dbe12718ae9e8030dc"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/current-audit.json",
+      "sha256": "e383666d9301c86ec0e9a3881c0ec83bbdb5589df10792f2cf6f75b7cf84bbf1"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/current-drc.json",
+      "sha256": "58efbfff391f6217fc3365714cddfcb58b21e377925a3d91e7cd2d86cfea658d"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/canonical-audit.json",
+      "sha256": "e383666d9301c86ec0e9a3881c0ec83bbdb5589df10792f2cf6f75b7cf84bbf1"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/canonical-drc.json",
+      "sha256": "58efbfff391f6217fc3365714cddfcb58b21e377925a3d91e7cd2d86cfea658d"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/source-branch.json",
+      "sha256": "064e27966def57e873b69f2ee730e9af441a262fea0de2ee2b111c29a8fba0e2"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/third-ram.log",
+      "sha256": "5f0882c446565389f03d73a9f582b27e6d64efb9e55bce04e65e0e9a4bf4cf62"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/faults/results.json",
+      "sha256": "685575af56c055d9a21a356456ee4f09b459076914f120823b301b85015df826"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/source-checks.json",
+      "sha256": "5c7bb058e8d792829bab9fcf07bc182385d799356baa3eef48a10e8ccbd1b9c5"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r12-gate-routing/visual-review-manifest.json",
+      "sha256": "c79a083a8efa553925937ef9c59d2269376ff1763af68055e37a6a1897e2a1eb"
+    }
+  ],
+  "prior_hosted_checks": [
+    "https://github.com/mulbc/rgb-badge/actions/runs/46668373472",
+    "https://github.com/mulbc/rgb-badge/actions/runs/46668352520"
+  ]
+}

@@ -1480,3 +1480,25 @@ ADR0308 selects the fully qualified additive PAIR07 source at19 opens,
 with all208 original groups and19475 source Cu unchanged. R12's pull-up
 remains open and is prioritized under ADR0307; default-off/electrical
 acceptance,550 historical centre holes and every fabrication hold remain.
+
+ADR0309 freezes the exact R12 move, one obsolete direct capture and one
+real gate lead before ignored PCB qualification. Require complete18-open/
+207-prior-group preservation, native Cu/courtyards/contacts, exact104 and
+all replay/inverse/fault/source/visual gates before source selection.
+
+ADR0310 rejects the105-finding first R12 prototype and freezes the exact
+two-via obsolete private branch retirement. Preserve its only outside
+contacts through unchanged VLED and the moved R12 power land; require
+18 opens/all207 groups/19476 retained Cu and exact104 before qualification.
+No finding waiver, new hole or broader source retirement is permitted.
+
+ADR0311 rejects the second105-finding R12 prototype and permits retirement
+of its exact redundant In3 spur, proven contained within the unchanged
+longer source track. Freeze the three-item retirement before PCB writes;
+require18 matching opens/all207 groups/19475 retained Cu and exact104,
+then every original qualification gate. No broader retirement or waiver.
+
+ADR0312 stages the fully native-qualified R12 gate checkpoint at18 matching
+opens, preserving all207 source groups and19475 retained source Cu.
+Portable source checks and direct canonical native verification precede
+commit. All550 historical centre-via, electrical and fabrication holds remain.
