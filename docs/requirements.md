@@ -1435,3 +1435,23 @@ ADR0299 permits bounded bidirectional exchanges using only the supported
 outer microvia and mechanical-centre profiles, at most eight real new
 holes, with the proved selector already present. All source/mutual Cu,
 drill, complete-group and separate PCB qualification gates remain.
+
+ADR0300 permits a real supported bridge between the exact six-/34-pad
+supply groups after frozen row and selector restoration. Require complete
+20-open/all210-group native continuity and unchanged source/mutual Cu/drill
+checks. No partial selection, current increase or electrical acceptance.
+
+ADR0301 permits one exact pad-clear front-cell pose with real off-pad
+plane captures and a bounded R26 screen. Full unchanged native Cu/drill/
+courtyard/source/identity/group requirements and complete-cell qualification
+remain; no template or partial board may replace the selected source.
+
+ADR0302 freezes the complete20-open front-row plan before ignored PCB
+qualification. Exact original104, all source/group/Cu/identity/hole/contact
+checks, stable replays, inverse source/zones, deliberate faults and native
+visual review precede selection. Canonical22 and all fabrication holds remain.
+
+ADR0303 selects the fully qualified complete front-row20-open source with
+all210 original groups, exact original104 and unchanged profiles. The
+zero-open objective,550 unsupported historical centres and every electrical/
+part/process/fit/independent Gate A fabrication hold remain unresolved.
