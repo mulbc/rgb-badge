@@ -101,5 +101,18 @@
     }
   ],
   "fabrication_release_allowed": false,
-  "zero_open_goal_complete": false
+  "zero_open_goal_complete": false,
+  "hosted_validation": {
+    "commit": "5eed6668ed67ac302043687103641f6e814934e1",
+    "checks": [
+      {
+        "url": "https://github.com/mulbc/rgb-badge/actions/runs/46663378807",
+        "conclusion": "success"
+      },
+      {
+        "url": "https://github.com/mulbc/rgb-badge/actions/runs/46663354641",
+        "conclusion": "success"
+      }
+    ]
+  }
 }

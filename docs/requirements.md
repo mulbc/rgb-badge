@@ -1455,3 +1455,28 @@ ADR0303 selects the fully qualified complete front-row20-open source with
 all210 original groups, exact original104 and unchanged profiles. The
 zero-open objective,550 unsupported historical centres and every electrical/
 part/process/fit/independent Gate A fabrication hold remain unresolved.
+
+ADR0304 permits a bounded additive B-only PAIR07 supply join to the new
+real retained port, preserving every20-open source group/item and all
+profiles. Require19 matching opens/VLED41 and complete separate PCB
+qualification before selection; no new hole or current change.
+
+ADR0305 permits at most two supported B/In4 captures in the bounded
+PAIR07 supply study after direct B routing fails. Every source/new Cu,
+source/mutual hole and full original-group requirement remains unchanged;
+19 matching opens and separate PCB qualification precede selection.
+
+ADR0306 freezes the exact three-item PAIR07 supply plan and original
+contacts before ignored PCB qualification. Exact104, all source/group/Cu/
+identity/hole checks, replays, inverse/zones, faults/source and native visual
+review precede selection; canonical20 and all fabrication holds remain.
+
+ADR0307 prioritizes restoring R12's exact default-off pull-up at PAIR07,
+with one catalogued obsolete direct supply capture and no new hole.
+Require18 matching opens, every207 prior group and all19477 retained Cu,
+source/new Cu and B courtyard checks before separate PCB qualification.
+
+ADR0308 selects the fully qualified additive PAIR07 source at19 opens,
+with all208 original groups and19475 source Cu unchanged. R12's pull-up
+remains open and is prioritized under ADR0307; default-off/electrical
+acceptance,550 historical centre holes and every fabrication hold remain.

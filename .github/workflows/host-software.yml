@@ -77,6 +77,10 @@ jobs:
             /mechanical/review/pair01-supply-routing-plan.json
             /mechanical/review/pair03-supply-routing-plan.json
             /mechanical/review/front-row-cell-routing-plan.json
+            /mechanical/review/pair07-supply-routing-plan.json
+            /hardware/coupon/rev-a/staging/led-pair07-supply-routing-trial-114mm.kicad_pcb
+            /hardware/coupon/rev-a/staging/led-pair07-supply-routing-trial-114mm.kicad_pro
+            /hardware/coupon/rev-a/staging/led-pair07-supply-routing-trial-114mm.kicad_dru
             /hardware/coupon/rev-a/staging/led-front-row-cell-routing-trial-114mm.kicad_pcb
             /hardware/coupon/rev-a/staging/led-front-row-cell-routing-trial-114mm.kicad_pro
             /hardware/coupon/rev-a/staging/led-front-row-cell-routing-trial-114mm.kicad_dru
@@ -169,6 +173,7 @@ jobs:
           python3 tools/check-pair01-supply-plan.py
           python3 tools/check-pair03-supply-plan.py
           python3 tools/check-front-row-cell-plan.py
+          python3 tools/check-pair07-supply-plan.py
           python3 tools/check-r6-direct-bottom-plan.py
           python3 tools/check-pair01-front-ground-plan.py
           python3 tools/check-r11-front-routing-plan.py

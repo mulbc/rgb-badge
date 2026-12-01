@@ -71,3 +71,9 @@ limits remain unchanged. The new shared supply bridge needs electrical,
 current-sharing, thermal and return review. Trial-package, timing, controlled
 stack/process/assembly/optical/fit and independent Gate A holds remain.
 Zero opens are unfinished. Fabrication is prohibited.
+
+The source-selection commit `5eed6668ed67ac302043687103641f6e814934e1`
+passes both hosted checks: [Host software](https://github.com/mulbc/rgb-badge/actions/runs/46663378807)
+and [Host software](https://github.com/mulbc/rgb-badge/actions/runs/46663354641).
+The next additive PAIR07 study uses the new actual supply port; the
+selected20-open source remains fixed during that discovery.
