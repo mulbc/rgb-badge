@@ -1502,3 +1502,40 @@ ADR0312 stages the fully native-qualified R12 gate checkpoint at18 matching
 opens, preserving all207 source groups and19475 retained source Cu.
 Portable source checks and direct canonical native verification precede
 commit. All550 historical centre-via, electrical and fabrication holds remain.
+
+ADR0313 permits a bounded read-only exact-R13 bottom placement/lead screen
+against the selected18-open geometry, preserving every source item/group,
+part and profile. A complete native-clear17-open successor still needs
+separate contact/leaf freezing and all original qualification gates.
+
+ADR0314 permits a bounded RAM-only PAIR09 pivot about its fixed gate body,
+with exact original twelve-item private-leaf contact catalogue before omission.
+Restore every206 source group and retained Cu, with17 matching opens and
+VLED42; no PCB may be written before a separate frozen plan and qualification.
+
+ADR0315 rejects the exact PAIR09 pivot's courtyard collision and permits a
+bounded downward offset only with actual retained gate-body contact,
+unchanged outside source junctions and every ADR0314 restoration gate.
+
+ADR0316 permits only bounded lateral PAIR09 offsets retaining actual original
+gate contact and all ADR0314 source/restoration rules, after rejecting every
+ADR0315 pose. No clearance waiver or further source retirement is allowed.
+
+ADR0317 permits only a separately catalogued thirteenth PAIR09 retirement,
+its old gate-body capture, with supported new gate/selector captures and
+all original outside contacts restored. Every17-open/full-group/native CAD
+and later qualification gate remains; no PCB write or source selection.
+
+ADR0318 permits a bounded supported gate-access screen across PAIR09's
+actual gate land after the centred capture hits original selector Cu.
+All original outside conductors,13-item retirement and qualification gates
+remain fixed; no extra via, clearance waiver, PCB write or selection.
+
+ADR0319 permits bounded coordinated In4/In3 PAIR09 restoration with at
+most four supported B/In4 pad captures and four supported In3/In4 accesses,
+unchanged13-item retirement and every original group/Cu/hole/qualification
+gate. No centre hole, current/profile/rule change, PCB write or selection.
+
+ADR0320 permits only an exact three-part front PAIR09/R14/R30 native
+placement screen, with all source copper retained and all other parts fixed.
+No routing, retirement, PCB write or selection follows from placement alone.
