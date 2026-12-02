@@ -1,0 +1,117 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-02",
+  "status": "PASS_CAD_CONTINUITY_ONLY",
+  "source_sha256": "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+  "board_sha256": "61744edf28774e07172df93846349c3878d422015775419193c4e5fbcfde31f7",
+  "plan_sha256": "717ca06c3549662f0124252902ad2b7fab5aefc3a9ef75bcb2f481b4205dfa18",
+  "native_opens": 17,
+  "physical_opens": 17,
+  "original_groups_preserved": 206,
+  "current_groups": 205,
+  "nets": 188,
+  "retained_attached_source_copper": 19205,
+  "copper_items": 19230,
+  "retired_copper": 271,
+  "added_copper": 25,
+  "moved_parts": 3,
+  "parts": 483,
+  "main_ground_pads": 197,
+  "main_vled_pads": 42,
+  "main_usb_pads": 32,
+  "row_pads": 18,
+  "selector_pads": 3,
+  "gate_pads": 4,
+  "orphan_copper": 0,
+  "intrinsic_findings": 104,
+  "prototype_stable_refills": 4,
+  "independent_replays": [
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/replay-b.kicad_pcb",
+      "sha256": "61744edf28774e07172df93846349c3878d422015775419193c4e5fbcfde31f7",
+      "stable_refills": 3
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/replay-c.kicad_pcb",
+      "sha256": "61744edf28774e07172df93846349c3878d422015775419193c4e5fbcfde31f7",
+      "stable_refills": 3
+    }
+  ],
+  "inverse_hashes": [
+    "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+    "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+    "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c"
+  ],
+  "inverse_nine_integer_zone_xors_empty": true,
+  "fault_rejections": 49,
+  "hole_controls": 8,
+  "courtyard_controls": 2,
+  "actual_native_disconnection_controls": 10,
+  "source_checks": 49,
+  "visual_review_complete": true,
+  "native_review_artifacts": 72,
+  "actual_source_plane_contacts": [
+    {
+      "current_polygon": 2,
+      "layer": "In1.Cu",
+      "new_copper_uuid": "0f47d2a0-869f-5d58-9964-8bf24e079609",
+      "source_polygon": 2,
+      "source_witness_uuid": "abc1bfc8-0dc5-5a66-9b6b-b25d215f4a70",
+      "zone_uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+    }
+  ],
+  "historical_unsupported_centre_microvias": 546,
+  "new_outer_microvias": 6,
+  "new_centre_microvias": 0,
+  "new_mechanical_vias": 0,
+  "retired_historical_centre_microvias": 4,
+  "profiles_unchanged": true,
+  "kicad_version": "10.0.6",
+  "fabrication_release_allowed": false,
+  "evidence": [
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/prototype-a.json",
+      "sha256": "2d84e06b759902d28359808e1361d7d9258f3656d5de4338f105c21aa213d1f5"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/current-audit.json",
+      "sha256": "84a5df73f807f5c0cd56439c5f98868a4ebbd2ab5a0ec01ab4a47be0335a58bf"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/current-drc.json",
+      "sha256": "8332ace32cb8590d452be2828f084d1033977c461179e6d5622756664ae53a1f"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/canonical-audit.json",
+      "sha256": "84a5df73f807f5c0cd56439c5f98868a4ebbd2ab5a0ec01ab4a47be0335a58bf"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/canonical-drc.json",
+      "sha256": "8332ace32cb8590d452be2828f084d1033977c461179e6d5622756664ae53a1f"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/source-checks.json",
+      "sha256": "a669bbe7e714e487634a0d517170efe28cf96cfe4fd14b980b5c61f6de032dd7"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/faults/results.json",
+      "sha256": "ef86166e0d37d35ece23a9e11e825ccfd487c889988d32f15a3785525b2c9804"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-front-cell-routing/visual-review-manifest.json",
+      "sha256": "508e44f09899d8694515d8e0a757a5d8e309490e4a8da6b6a4d0aee35db923d6"
+    }
+  ],
+  "prior_hosted_checks": [
+    {
+      "commit": "3454a3e6ed472c1fe870baa7646cb659939e64b5",
+      "url": "https://github.com/mulbc/rgb-badge/actions/runs/46677349952",
+      "conclusion": "success"
+    },
+    {
+      "commit": "3454a3e6ed472c1fe870baa7646cb659939e64b5",
+      "url": "https://github.com/mulbc/rgb-badge/actions/runs/46677329788",
+      "conclusion": "success"
+    }
+  ]
+}

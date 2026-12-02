@@ -1539,3 +1539,27 @@ gate. No centre hole, current/profile/rule change, PCB write or selection.
 ADR0320 permits only an exact three-part front PAIR09/R14/R30 native
 placement screen, with all source copper retained and all other parts fixed.
 No routing, retirement, PCB write or selection follows from placement alone.
+
+ADR0321 freezes exactly135 front-cell private Cu retirements and all original
+contacts before RAM restoration, retaining19341 source Cu and every outside
+junction. Require17 matching opens/all206 groups/GND197/VLED42/USB32 and
+all source/new Cu and hole checks; no PCB write or source selection.
+
+ADR0322 rejects the21-native/20-physical incomplete front RAM state, retains
+both original shared ground bridge tracks, and freezes the full private
+selector branch catalogue before exactly275 typed retirements. Preserve
+19201 source Cu/all206 groups with17 matching opens and all original gates.
+
+ADR0323 retains all six original ground bridge/capture items, freezes exactly
+271 typed retirements/19205 retained Cu, and requires native source-contact
+recheck before omission. Every group/17-open/hole/qualification gate remains.
+
+ADR0324 freezes the complete17-open PAIR09 RAM candidate before ignored
+PCB qualification:271 exact private retirements,25 new Cu,19205 retained
+source Cu/all206 groups and unchanged current/profile/rule/package limits.
+Exact104/replay/inverse/fault/source/visual gates precede separate selection.
+
+ADR0325 stages the fully native-qualified PAIR09 front cell at17 matching
+opens/all206 prior groups/19205 retained source Cu. All49 source commands
+and direct canonical native/inverse checks precede commit; zero opens and
+all546 historical centre-via/electrical/process/Gate A holds remain unfinished.

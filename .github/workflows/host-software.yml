@@ -80,6 +80,11 @@ jobs:
             /mechanical/review/pair07-supply-routing-plan.json
             /mechanical/review/r12-gate-clean-plan.json
             /mechanical/review/next-routing-discovery-plan.json
+            /mechanical/review/pair09-front-ground-preserved-discovery-plan.json
+            /mechanical/review/pair09-front-cell-routing-plan.json
+            /hardware/coupon/rev-a/staging/led-pair09-front-cell-routing-trial-114mm.kicad_pcb
+            /hardware/coupon/rev-a/staging/led-pair09-front-cell-routing-trial-114mm.kicad_pro
+            /hardware/coupon/rev-a/staging/led-pair09-front-cell-routing-trial-114mm.kicad_dru
             /hardware/coupon/rev-a/staging/led-r12-gate-routing-trial-114mm.kicad_pcb
             /hardware/coupon/rev-a/staging/led-r12-gate-routing-trial-114mm.kicad_pro
             /hardware/coupon/rev-a/staging/led-r12-gate-routing-trial-114mm.kicad_dru
@@ -181,6 +186,8 @@ jobs:
           python3 tools/check-pair07-supply-plan.py
           python3 tools/check-r12-gate-plan.py
           python3 tools/check-next-routing-discovery.py
+          python3 tools/check-pair09-front-discovery-plan.py
+          python3 tools/check-pair09-front-cell-plan.py
           python3 tools/check-r6-direct-bottom-plan.py
           python3 tools/check-pair01-front-ground-plan.py
           python3 tools/check-r11-front-routing-plan.py
