@@ -1563,3 +1563,62 @@ ADR0325 stages the fully native-qualified PAIR09 front cell at17 matching
 opens/all206 prior groups/19205 retained source Cu. All49 source commands
 and direct canonical native/inverse checks precede commit; zero opens and
 all546 historical centre-via/electrical/process/Gate A holds remain unfinished.
+
+ADR0326 permits bounded read-only exact R9/R13 B placement checks in the
+freed cell spaces, with all other parts/source Cu fixed and manufacturer
+package/land identities rechecked. Routing, retirement and PCB writes still
+need separately frozen source contacts and all16-open qualification gates.
+
+ADR0327 permits bounded additive R13 lower-access RAM restoration at its
+native-clear B pose, retaining the original supply bridge and all19230
+source Cu/482 other poses. Require16 matching opens/all205 groups and
+all original qualification gates; no source retirement or PCB write.
+
+ADR0328 expands only R13's target access screen to the actual PAIR08 gate
+perimeter/body pads, keeping all source Cu, capture counts, widths, holes and
+16-open/full-group/qualification gates. No PCB write or source selection.
+
+ADR0329 permits a bounded ordinary B gate fan-out to one supported target
+capture outside PAIR08's pads, after all on-pad samples fail. All source Cu,
+capture/drill/width/current limits and16-open qualification gates remain.
+
+ADR0330 extends only the bounded R13 target surface fan-out to4 mm after
+the2 mm graph exhausts. All source/current/Cu/hole and complete16-open
+qualification gates remain unchanged; no source selection or PCB write.
+
+ADR0331 permits independent read-only R9 orientation and three-part front
+PAIR08/R13/R29 placement screens, keeping all source Cu and other parts
+fixed. Any routing or retirement still requires separately frozen contacts
+and the full16-open/source-preservation/qualification gates.
+
+ADR0332 freezes the nine-item original-contact front PAIR08 catalogue before
+bounded RAM restoration, retaining every GND/VLED bridge and19221 source
+Cu. Require16 matching opens/all205 prior groups/no orphans and all source,
+hole, native and qualification gates before a separate PCB plan/selection.
+
+ADR0333 freezes the complete16-open PAIR08 front-cell RAM candidate before
+ignored PCB qualification: nine exact private retirements,27 new Cu,
+19221 retained source Cu and all205 original groups. Exact104, deterministic
+replays, inverse, faults, source and visual gates precede separate selection.
+
+ADR0334 rejects the106-finding prototype and freezes the original anchored
+selector branch catalogue before126 total private retirements. Preserve
+19104 original Cu/all205 groups with16 matching opens and every original
+native, hole and qualification gate. No dangling-warning waiver is allowed.
+
+ADR0335 freezes the corrected126-retirement/27-addition complete PAIR08
+plan after full16-open RAM preservation.19104 retained original Cu/all205
+groups and exact104/replay/inverse/fault/source/visual gates precede selection.
+
+ADR0336 rejects the105-finding candidate and restores the actual original
+selector junction81.85,11.25 in RAM. Preserve the full retained source anchor
+and126-item retirement; exact104 and all original qualification gates remain.
+
+ADR0337 freezes the endpoint-restored complete16-open candidate before
+ignored PCB qualification:126 private retirements,51 added Cu,19104 retained
+source Cu and all205 groups. All exact104 and qualification gates remain.
+
+ADR0338 selects the qualified16-open PAIR08 source, preserving all205 prior
+groups/19104 retained source Cu. Exact104/replays/inverse/58 fault-policy/
+51 source and native visual gates pass; direct canonical checks precede
+commit. Zero opens and all542 historical centre-via/Gate A holds remain.
