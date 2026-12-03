@@ -1622,3 +1622,69 @@ ADR0338 selects the qualified16-open PAIR08 source, preserving all205 prior
 groups/19104 retained source Cu. Exact104/replays/inverse/58 fault-policy/
 51 source and native visual gates pass; direct canonical checks precede
 commit. Zero opens and all542 historical centre-via/Gate A holds remain.
+
+ADR0339 permits only a read-only exact PAIR04/R9/R25 front placement screen
+against the selected16-open source, retaining all19155 Cu/480 other parts.
+Routing/retirement requires separate source-contact and15-open qualification.
+
+ADR0340 permits an independent R9 B bridge screen above the earlier corner
+bound, with every original Cu/other pose fixed and actual retained supply
+contact. Any retirement/routing still needs separate15-open qualification.
+
+ADR0341 permits an independent R9 B placement/lead screen at the retained
+supply port in the freed PAIR08 space, preserving every original conductor
+and482 other poses. No routing, retirement or selection is inferred.
+
+ADR0342 freezes only R9's four-via original supply leaf before bounded lower
+RAM restoration, retaining19151 source Cu and482 other parts. Require15
+matching opens/all204 groups and every source, hole and qualification gate;
+no centre/mechanical hole, exception or PCB write is permitted.
+
+ADR0343 permits only independent source/mutual-Cu/hole screening of a
+supported offset mechanical selector transition for the front alternative.
+All source Cu/parts remain fixed; no centre microvia, aligned mechanical
+exception, retirement, PCB write or source selection is permitted.
+
+ADR0344 permits a bounded eastern supported-cohort screen after the dense
+column box fails every coarse/fine capture. Preserve all original Cu/parts
+and every source/mutual drill restriction; no route or selection is inferred.
+
+ADR0345 freezes109 exact original PAIR04-cell retirements and controller
+junctions before complete front RAM restoration, retaining19046 source Cu
+and every GND item. Require15 matching opens/all204 groups and every source,
+hole, exact104 and later qualification gate before a separate PCB plan.
+
+ADR0346 freezes only a corrected front VLED capture at R9's actual supply
+pad after the transistor capture conflicts with original selector Cu. All
+109-retirement/source/hole/15-open/qualification gates remain unchanged.
+
+ADR0347 permits the actual retained ROW03 upper capture at74.7,8.45 and a
+72 mm left search bound after the old through-hole path is blocked. Preserve
+both original ports/all source Cu and every15-open/qualification gate.
+
+ADR0348 permits two supported upper ROW03 captures, increasing only the
+outer-microvia cap to nine, to bridge the actual front-trace cavity. All
+source, mutual-hole,15-open and later qualification gates remain unchanged.
+
+ADR0349 freezes the successful two-capture row replay and relocates only
+the new selector F/In1 entry to R25.1, retaining the eastern In1/In2 capture.
+Counts, original Cu/groups,15-open and all qualification gates remain.
+
+ADR0350 permits an ordinary F selector escape to a supported upper capture
+below the retained In1 selector backbones, keeping counts and all original
+Cu/groups,15-open and later qualification gates unchanged.
+
+ADR0351 preserves the successful row/front/inner selector RAM paths and
+replaces only three proposed lower-cohort items. Restore a real controller-
+reachable lower capture without redundant source-overlap leads; all source,
+counts,25 mm,15-open and qualification gates remain unchanged.
+
+ADR0352 freezes the complete15-open PAIR04 RAM candidate before ignored
+PCB qualification:109 original retirements,78 new Cu,19046 retained source
+Cu/all204 groups. Exact104/replay/inverse/fault/source/visual gates and
+separate selection remain mandatory; no fabrication release is authorized.
+
+ADR0353 selects the qualified15-open PAIR04 source after exact104, stable
+replays/inverse,66 controls,53 source and native visual gates. Preserve all
+204 original groups/19046 retained source Cu; direct canonical checks precede
+commit. Zero opens and all541 historical centre-via/Gate A holds remain.
