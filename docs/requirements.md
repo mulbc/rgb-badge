@@ -1723,3 +1723,37 @@ ADR0361 selects the qualified14-open U39 supply source with all203 original
 groups/all19124 source Cu preserved. Exact104,replays/inverse,47 controls,
 54 source commands and native visual gates pass; direct canonical checks
 precede commit. Zero opens and all541 historical centres/Gate A holds remain.
+
+ADR0362 permits bounded RAM-only fixed-U35 B/In4 discovery on the changed
+14-open source, preserving all202 groups/all19161 attached original Cu and
+all rules. Full eight-pad/13-open restoration, manufacturer pin/package
+recheck and all later qualification gates precede any PCB selection.
+
+ADR0363 permits bounded RAM-only fixed-U38 CHARGER_EN2 B/In4 discovery
+after manufacturer pin/land recheck. Preserve all source Cu/parts/groups,
+rules and thresholds; full three-pad/13-open and all qualification gates
+precede any PCB selection.
+
+ADR0364 permits a separate bounded RAM-only CHARGER_EN2 B/F topology with
+at most two full0.50/0.30 mm through vias, all-layer Cu/all-hole screening
+and all unchanged source/13-open/qualification requirements.
+
+ADR0365 permits a separate bounded RAM-only CHARGER_EN2 lower-inner topology
+with supported outer microvias and offset mechanical cores. Preserve all
+202 source groups/all19161 attached Cu,full13-open and qualification gates;
+record and reject every split-group candidate without writing a PCB.
+
+ADR0366 replaces only the13 proposed In4 tracks/two proposed microvias that
+cut APP47 in the rejected charger plan, with a bounded ordinary In3 RAM
+approach. No original item retires; full APP47/all-source/13-open and all
+later qualification gates remain mandatory before any PCB selection.
+
+ADR0367 freezes the complete13-open charger-reference RAM candidate before
+ignored PCB qualification:107 added Cu,no retirement/move,all202 groups/
+19161 original attached Cu and APP47 preserved. Exact104/replay/inverse/
+fault/source/visual gates and separate selection remain mandatory.
+
+ADR0368 selects the qualified13-open charger-reference source with all202
+prior groups/all19161 original Cu and APP47 preserved. Exact104,replays/
+inverse,48 controls,56 source commands and native visual gates pass; direct
+canonical checks precede commit. Zero opens and all qualification holds remain.

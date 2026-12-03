@@ -55,6 +55,10 @@ Run `./tools/check-u39-supply-routing.sh` for public native replay gates.
 Selected parent commit744715db863dc7b78ff279ebcdf8125f8ac1b367 passes
 [hosted validation47159347740](https://github.com/mulbc/rgb-badge/actions/runs/47159347740).
 
+Selected14-open commit9da75ad2bf132f3856fb32b613d4c3047c5fb8b9 also passes
+[hosted validation47164727632](https://github.com/mulbc/rgb-badge/actions/runs/47164727632),
+verified against its exact commit SHA.
+
 Continue the14 remaining control, power and USB connections. Zero opens,
 541 historical unsupported centre microvias and all electrical/default-off,
 current-sharing,timing,thermal,bypass/return,part,controlled-stack,via-in-pad,

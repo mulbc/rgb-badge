@@ -1,0 +1,169 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-03",
+  "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+  "selected": false,
+  "pcb_written": false,
+  "fabrication_release_allowed": false,
+  "study_outcome": "two_outer_searches_bounded_without_join",
+  "native_opens": 14,
+  "physical_opens": 14,
+  "source_endpoints": 895,
+  "target_endpoints": 1664,
+  "original_groups_preserved": 202,
+  "retained_attached_source_copper": 19161,
+  "new_copper": 0,
+  "manufacturer_pdf_sha256": "f43b6b6d3ecd51c8c90b70a7c4630c7e3140822b0073953ed2459df81b251c1c",
+  "manufacturer_pages_visually_rechecked": [
+    4,
+    54
+  ],
+  "evidence": [
+    {
+      "name": "outer-route",
+      "path": "hardware/coupon/rev-a/build/charger-reference-14-discovery/outer-route.json",
+      "sha256": "b9a8dfda6bfdd8d1a86c2482cc48a4871f4d2e4e6e9312608eb9e0c915fecdd6",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "CHARGER_EN2"
+        ],
+        "board_sha256": null,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "grid_mm": 0.025,
+        "heuristic": "weighted_empty_grid_layer_costs",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 44869800,
+        "kicad_version": "10.0.6",
+        "main_charger_reference_pads": 1,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 400000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 7892,
+          "native_clear_masked_points": 4477,
+          "native_edge_queries": 7892,
+          "native_point_queries": 82501
+        },
+        "new_microvias": 0,
+        "open_edges": 14,
+        "original_groups": 202,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 14,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": false,
+        "routes": [
+          {
+            "expanded_nodes": 400001,
+            "net": "CHARGER_EN2",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U38",
+              "1"
+            ]
+          }
+        ],
+        "search_tool_sha256": "81c713d7d9a75d65e0e19f09a5daf015181654ab98e78638c371b433a5ddfcd4",
+        "search_weight": 2.0,
+        "selected": false,
+        "source_reference": "U38",
+        "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+        "split_source_groups": [],
+        "status": "IGNORED_ADR0091_ROUTING_SEARCH",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tracks_and_vias": 19161,
+        "unattached_source_copper": [],
+        "width_mm": 0.2
+      }
+    },
+    {
+      "name": "outer-route-reverse",
+      "path": "hardware/coupon/rev-a/build/charger-reference-14-discovery/outer-route-reverse.json",
+      "sha256": "25d98c60d6012c057d4c770e55526434d4067a095d63c21192230c7b4b925998",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "CHARGER_EN2"
+        ],
+        "board_sha256": null,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "grid_mm": 0.025,
+        "heuristic": "weighted_empty_grid_layer_costs",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 44869800,
+        "kicad_version": "10.0.6",
+        "main_charger_reference_pads": 1,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 400000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 4578,
+          "native_clear_masked_points": 2943,
+          "native_edge_queries": 4578,
+          "native_point_queries": 35249
+        },
+        "new_microvias": 0,
+        "open_edges": 14,
+        "original_groups": 202,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 14,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": true,
+        "routes": [
+          {
+            "expanded_nodes": 400001,
+            "net": "CHARGER_EN2",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U38",
+              "1"
+            ]
+          }
+        ],
+        "search_tool_sha256": "81c713d7d9a75d65e0e19f09a5daf015181654ab98e78638c371b433a5ddfcd4",
+        "search_weight": 2.0,
+        "selected": false,
+        "source_reference": "U38",
+        "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+        "split_source_groups": [],
+        "status": "IGNORED_ADR0091_ROUTING_SEARCH",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tracks_and_vias": 19161,
+        "unattached_source_copper": [],
+        "width_mm": 0.2
+      }
+    }
+  ]
+}
