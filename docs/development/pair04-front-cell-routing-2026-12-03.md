@@ -81,6 +81,10 @@ gates. The workflow includes the triplet, full plan and frozen discovery
 history. Prior selected16 source commit56f6120 passes hosted validation
 [46928982782](https://github.com/mulbc/rgb-badge/actions/runs/46928982782).
 
+Selected15-open commit744715db863dc7b78ff279ebcdf8125f8ac1b367 also passes
+hosted validation [47159347740](https://github.com/mulbc/rgb-badge/actions/runs/47159347740),
+verified against its exact commit SHA.
+
 Zero opens remain unfinished. Continue the remaining power, control and USB
 connections.541 historical unsupported centres and all electrical/default-off/
 current-sharing/timing/thermal/part/controlled-stack/via-in-pad/process/fit

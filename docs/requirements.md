@@ -1688,3 +1688,38 @@ ADR0353 selects the qualified15-open PAIR04 source after exact104, stable
 replays/inverse,66 controls,53 source and native visual gates. Preserve all
 204 original groups/19046 retained source Cu; direct canonical checks precede
 commit. Zero opens and all541 historical centre-via/Gate A holds remain.
+
+ADR0354 permits additive fixed-U39 B supply discovery on the changed15-open
+source after its former selector wall retires. Preserve every19124 source
+Cu/203 groups, exact sensor/bypass/programming/thermal boundaries, and require
+14 matching opens/USB33 plus all later native and qualification gates.
+
+ADR0355 extends only that fixed-source discovery to B/In4 with one supported
+outer microvia and exact source-hole screening. Preserve all original Cu,
+parts/groups and every width,14-open and qualification requirement.
+
+ADR0356 permits only an aligned supported B/In4/In3 outer stack for the
+same bounded fixed-U39 discovery. Require an actual original/current filled
+supply polygon with retained main-connected witness and all prior gates.
+
+ADR0357 permits ordinary In3 continuation from its seven source-clear stacks
+within the unchanged12 mm total bound, with a shared100000-state cap and
+the same full source/polygon/preservation and later qualification gates.
+
+ADR0358 permits only a second supported aligned lower stack back to actual
+main B supply Cu, at most four outer microvias with full mutual drill
+screening and unchanged12 mm/source/group/14-open/qualification requirements.
+
+ADR0359 permits a separate fixed-U39 topology with two lower outer microvias
+and one offset0.50/0.30 mm mechanical In2/In3 via. Keep all original Cu/parts,
+ordinary width, source/mutual holes,12 mm/100000 states and full14-open gates.
+
+ADR0360 freezes the complete14-open U39 RAM candidate before ignored PCB
+qualification:37 added Cu,no retirement/move,all203 original groups/all19124
+source Cu preserved. Exact104/replay/inverse/fault/source/visual gates and
+separate selection remain mandatory; no fabrication release is authorized.
+
+ADR0361 selects the qualified14-open U39 supply source with all203 original
+groups/all19124 source Cu preserved. Exact104,replays/inverse,47 controls,
+54 source commands and native visual gates pass; direct canonical checks
+precede commit. Zero opens and all541 historical centres/Gate A holds remain.

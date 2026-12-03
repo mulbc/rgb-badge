@@ -88,6 +88,10 @@ jobs:
             /mechanical/review/pair08-front-pruned-routing-plan.json
             /mechanical/review/pair08-front-endpoint-routing-plan.json
             /mechanical/review/pair04-front-*.json
+            /mechanical/review/u39-supply-routing-plan.json
+            /hardware/coupon/rev-a/staging/led-u39-supply-routing-trial-114mm.kicad_pcb
+            /hardware/coupon/rev-a/staging/led-u39-supply-routing-trial-114mm.kicad_pro
+            /hardware/coupon/rev-a/staging/led-u39-supply-routing-trial-114mm.kicad_dru
             /mechanical/review/r9-bottom-gate-discovery-plan.json
             /hardware/coupon/rev-a/staging/led-pair04-front-cell-routing-trial-114mm.kicad_pcb
             /hardware/coupon/rev-a/staging/led-pair04-front-cell-routing-trial-114mm.kicad_pro
@@ -205,6 +209,7 @@ jobs:
           python3 tools/check-pair08-front-cell-plan.py
           python3 tools/check-pair04-front-discovery-plan.py
           python3 tools/check-pair04-front-cell-plan.py
+          python3 tools/check-u39-supply-plan.py
           python3 tools/check-r6-direct-bottom-plan.py
           python3 tools/check-pair01-front-ground-plan.py
           python3 tools/check-r11-front-routing-plan.py
