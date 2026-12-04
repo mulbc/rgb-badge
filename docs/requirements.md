@@ -1757,3 +1757,43 @@ ADR0368 selects the qualified13-open charger-reference source with all202
 prior groups/all19161 original Cu and APP47 preserved. Exact104,replays/
 inverse,48 controls,56 source commands and native visual gates pass; direct
 canonical checks precede commit. Zero opens and all qualification holds remain.
+
+ADR0369 permits bounded RAM-only fixed USB_CC1 lower-layer discovery on the
+13-open source after exact manufacturer pin/land rechecks. Preserve all201
+groups/all19268 attached original Cu,independent CC2 and every current/rule/
+protection boundary. Full12-open and all later qualification gates precede
+any PCB selection.
+
+ADR0370 permits a separate bounded RAM-only USB_CC1 B/F topology with at
+most two full0.50/0.30 mm through vias,all-layer/all-hole screening and
+every unchanged source,CC1/CC2,12-open and later qualification requirement.
+
+ADR0371 permits a separate bounded RAM-only USB_CC1 full supported-stack
+topology with offset mechanical cores,no centre microvia and complete
+source/new drill screening. Preserve all original Cu/groups and every
+CC1/CC2,12-open and later qualification gate; no PCB is authorized.
+
+ADR0372 permits bounded RAM-only complete VLED/USB restoration around the
+rejected CC1 path,with unchanged supported hole profiles and explicit count
+ceilings. Restore every old PAD group and attached Cu,including the padless
+USB branch; full12-open/zero-orphan and all qualification gates remain.
+
+ADR0373 freezes the complete12-open CC1/supply-restoration RAM candidate
+before ignored PCB qualification:366 added Cu,no original retirement/move,
+all201 groups/all19268 source Cu and full VLED42/USB33 preserved. Exact104,
+replay/inverse/fault/source/visual gates and separate selection remain mandatory.
+
+ADR0374 rejects its105-finding prototype and replaces only two proposed
+CC1 tail tracks with a lead to the actual retained capture endpoint. No
+original Cu changes; all source,12-open,exact104 and qualification gates remain.
+
+ADR0375 requires three stable raw inverse refills with all201 groups and
+nine empty integer zone XORs per refill before losslessly reconciling the
+two redundant collinear fill vertices. Raw and parent-identical reconciled
+hashes are reported separately; no geometry or source-declaration waiver.
+
+ADR0376 selects the complete12-open CC1/supply continuation with all201
+source groups/all19268 original Cu preserved. Exact104,replay/inverse,
+51 controls,57 source commands and24 native visual panels pass. Raw inverse
+and losslessly reconciled parent bytes remain explicitly distinguished.
+Zero opens and all electrical/process/fit/independent Gate A holds remain.

@@ -50,3 +50,21 @@ for uid in added:
  r=after[uid];sig=r['signature'];assert r['via_type'] is None and sig[0:2]==['track','CHARGER_EN2'] and sig[6:]==['In3.Cu',200000]
 assert complete['ram_validation']['complete_restoration'] is True and complete['ram_validation']['application_pads']==47 and complete['ram_validation']['native_opens']==complete['ram_validation']['physical_opens']==13
 print('Rejected112-item APP-splitting path stays unselected; exact97 retained proposed Cu/15 omissions/10 In3 replacements freeze the complete13-open RAM plan. PCB qualification remains separate.')
+
+import routing_usb_cc1 as cc1
+p=source.ROOT/'mechanical/review/usb-cc1-full-stack-discovery-plan.json'
+assert source.sha(p)=='bde37b8171544aec2e6a512c97e7677f9396d123f5f07e83ed6d4d0488d438f2'
+rejected=json.loads(p.read_text());assert rejected['source_sha256']==cc1.PARENT_SHA and rejected['selected'] is rejected['pcb_written'] is False
+p=source.ROOT/'mechanical/review/usb-cc1-routing-first-plan.json'
+assert source.sha(p)=='68448fef067a5679477f480f27faf042e4517c8a74724aa03ee4001067f3b780'
+first=json.loads(p.read_text());assert first['selected'] is first['fabrication_release_allowed'] is False
+signal={r['uuid']:r for r in rejected['added_copper']};before={r['uuid']:r for r in first['added_copper']};after={r['uuid']:r for r in cc1.load_plan()['added_copper']}
+assert len(signal)==310 and len(before)==366 and len(after)==385 and signal.keys()<=before.keys()
+for uid,row in signal.items():assert before[uid]==row
+assert before.keys()-after.keys()=={'0919213e-b340-45f5-bcb9-d17619b46a7f','cd8f11c6-3f0c-4256-a3fd-7c90cc819c75'}
+assert len(before.keys()&after.keys())==364 and len(after.keys()-before.keys())==21
+for uid in before.keys()&after.keys():assert before[uid]==after[uid]
+for uid in after.keys()-before.keys():
+ row=after[uid];assert row['via_type'] is None and row['signature'][0:2]==['track','USB_CC1'] and row['signature'][6:]==['In1.Cu',200000]
+plan=cc1.load_plan();assert plan['tail_correction']['original_endpoint_iu']==[106700000,17500000] and plan['ram_validation']['complete_restoration'] is True and plan['ram_validation']['native_opens']==plan['ram_validation']['physical_opens']==12
+print('Rejected310-item supply-splitting path and366-item dangling prototype remain unselected; corrected385-item full plan retains364 proposed Cu and replaces only two failed leads with21 In1 tracks. Full source preservation and PCB qualification remain separate.')

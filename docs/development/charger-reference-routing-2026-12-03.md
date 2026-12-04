@@ -62,6 +62,10 @@ Run `./tools/check-charger-reference-routing.sh` for public native replay
 gates. Selected14-open parent commit9da75ad2bf132f3856fb32b613d4c3047c5fb8b9
 passes [hosted validation47164727632](https://github.com/mulbc/rgb-badge/actions/runs/47164727632).
 
+Selected13-open commitca96f145e3155c3caf933a542763412a16a99244 also passes
+[hosted validation47171040134](https://github.com/mulbc/rgb-badge/actions/runs/47171040134),
+verified against its exact commit SHA.
+
 Continue the13 remaining power,control and USB connections. Zero opens,
 541 historical unsupported centre microvias and analog-noise/shunt-load/
 transient,electrical/default-off,current-sharing,timing,thermal,bypass/
