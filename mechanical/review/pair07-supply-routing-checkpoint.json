@@ -1,0 +1,90 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-01",
+  "status": "PASS_CAD_CONTINUITY_ONLY",
+  "source_sha256": "8ca8973d57861df767efb6a6074d0f5d1b93e22daf4ccf5e9e859211998fb78d",
+  "board_sha256": "c6cc1c5b589d6abbaa90c0ce6b805ec58e2ac8336d4c515854d7d279d40d66ec",
+  "plan_sha256": "789a93696e73d9dcce4f5bb49d03477405802e9ee5cc66693e070032023030c8",
+  "native_opens": 19,
+  "physical_opens": 19,
+  "original_groups_preserved": 208,
+  "current_groups": 207,
+  "nets": 188,
+  "retained_attached_source_copper": 19475,
+  "copper_items": 19478,
+  "retired_copper": 0,
+  "added_copper": 3,
+  "moved_parts": 0,
+  "parts": 483,
+  "main_ground_pads": 197,
+  "main_vled_pads": 41,
+  "main_usb_pads": 32,
+  "orphan_copper": 0,
+  "intrinsic_findings": 104,
+  "prototype_stable_refills": 4,
+  "independent_replays": [
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/replay-b.kicad_pcb",
+      "sha256": "c6cc1c5b589d6abbaa90c0ce6b805ec58e2ac8336d4c515854d7d279d40d66ec",
+      "stable_refills": 3
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/replay-c.kicad_pcb",
+      "sha256": "c6cc1c5b589d6abbaa90c0ce6b805ec58e2ac8336d4c515854d7d279d40d66ec",
+      "stable_refills": 3
+    }
+  ],
+  "inverse_hashes": [
+    "8ca8973d57861df767efb6a6074d0f5d1b93e22daf4ccf5e9e859211998fb78d",
+    "8ca8973d57861df767efb6a6074d0f5d1b93e22daf4ccf5e9e859211998fb78d",
+    "8ca8973d57861df767efb6a6074d0f5d1b93e22daf4ccf5e9e859211998fb78d"
+  ],
+  "inverse_nine_integer_zone_xors_empty": true,
+  "fault_rejections": 32,
+  "hole_controls": 8,
+  "actual_native_disconnection_controls": 3,
+  "source_checks": 45,
+  "visual_review_complete": true,
+  "historical_unsupported_centre_microvias": 550,
+  "new_outer_microvias": 1,
+  "new_centre_microvias": 0,
+  "profiles_unchanged": true,
+  "kicad_version": "10.0.6",
+  "r12_gate_pullup_still_open": true,
+  "evidence": [
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/prototype-a.json",
+      "sha256": "1e967e64c3c896e4e984ed621bae52230cc1373618d6838aae8aae6d92e5a2b4"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/current-audit.json",
+      "sha256": "afa3b43f36be4e90252745bc832e4dca19507871534c821917f6a07e61804696"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/current-drc.json",
+      "sha256": "bb3b0be655a15320ba660f90e6224cb62a059e6b63582cb3b93ceb996c9d649d"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/canonical-audit.json",
+      "sha256": "58061dca09507aa2618980de2add919a662a1aa98c860c1c6c2a6ad0be561dd5"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/canonical-drc.json",
+      "sha256": "92974fa36217541500824b3c0a7f8f765f40edb3e76faee368b733f7e0a5261d"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/faults/results.json",
+      "sha256": "e009b02b2e91b0e7503b1260a581a816cd3aa98fd29157e517c6904fdc292542"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/source-checks.json",
+      "sha256": "303d45f7247660d9d2a7b168d2f2d2cc95f6ff96e01ea613f89442b5a9502505"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair07-supply-routing/visual-review-manifest.json",
+      "sha256": "94f9b1c602551816b93e1bc9ab2cde757b767346439380fc421869a36f8f4c87"
+    }
+  ],
+  "fabrication_release_allowed": false,
+  "zero_open_goal_complete": false
+}
