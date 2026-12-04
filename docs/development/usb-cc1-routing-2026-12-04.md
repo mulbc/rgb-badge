@@ -69,6 +69,12 @@ build/usb-cc1-13-discovery/. Public plans preserve both rejected versions.
 Run `./tools/check-usb-cc1-routing.sh` for the public native gates. The
 machine-readable checkpoint is mechanical/review/usb-cc1-routing-checkpoint.json.
 
+Selected commit17ea1b61ae2e3d02574f17399a9f60b95e2bc44c passes
+[hosted validation47377488111](https://github.com/mulbc/rgb-badge/actions/runs/47377488111),
+verified against the exact selected head. The source-access fault now removes
+the distinct upper In1/In2 capture at78.225,13.500 mm; it independently
+disconnects CC1 and is rejected,complementing the lower outer-access fault.
+
 Continue the12 remaining connections. This is CAD continuity only. The
 541 historical unsupported centre microvias,controlled stack/process,
 Type-C attach/ESD/partial-power,signal/return integrity,current and analog

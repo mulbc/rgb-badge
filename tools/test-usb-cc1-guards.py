@@ -73,7 +73,7 @@ def trial(source,name):
   if name=='move-supply-pad':pads['1'].SetPosition(p.VECTOR2I(1000000,1000000))
   elif name in ['remove-inner-access','remove-second-inner-access','remove-source-access','remove-inner-lead']:
    if name=='remove-inner-access':row=next(r for r in plan['added_copper'] if r['via_type']==3 and r['signature'][2:4]==[27575000,23575000])
-   elif name=='remove-source-access':row=next(r for r in plan['added_copper'] if r['via_type']==1 and r['signature'][2:6]==[27250000,23900000,'In4.Cu','B.Cu'])
+   elif name=='remove-source-access':row=next(r for r in plan['added_copper'] if r['via_type']==1 and r['signature'][2:6]==[78225000,13500000,'In1.Cu','In2.Cu'])
    elif name=='remove-second-inner-access':row=next(r for r in plan['added_copper'] if r['via_type']==1 and r['signature'][2:6]==[27250000,23900000,'In3.Cu','In4.Cu'])
    else:row=max((r for r in plan['added_copper'] if r['signature'][0]=='track' and r['signature'][1]=='USB_CC1' and r['signature'][6]=='In3.Cu'),key=lambda r:math.dist(r['signature'][2:4],r['signature'][4:6]))
    o=tracks[row['uuid']];b.Remove(o);held.append(o)

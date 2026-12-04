@@ -1797,3 +1797,46 @@ source groups/all19268 original Cu preserved. Exact104,replay/inverse,
 51 controls,57 source commands and24 native visual panels pass. Raw inverse
 and losslessly reconciled parent bytes remain explicitly distinguished.
 Zero opens and all electrical/process/fit/independent Gate A holds remain.
+
+ADR0377 permits bounded RAM-only fixed ESP_EN discovery from the selected
+12-open source after manufacturer pin/land rechecks. Ordinary0.20 mm Cu,
+supported outer microvias/offset mechanical cores and unchanged clearances
+must preserve all200 groups/all19653 original Cu. Matching11 opens and all
+later qualification gates precede any PCB selection; reset logic stays exact.
+
+ADR0378 permits an independent bounded RAM-only LED_LAT search on the
+12-open source,with exact driver/module pin and package references and
+the0377 ordinary supported graph. Preserve all200 groups/all19653 Cu;
+matching11 opens and every qualification gate precede any selection.
+
+ADR0379 compares a separate bounded ESP_EN B/F RAM topology with at most
+two full0.50/0.30 mm through vias after three supported-stack searches reach
+their limits. Screen every layer/hole/edge and retain all0377 source and
+qualification gates; no physical clearance or reset behavior changes.
+
+ADR0380 deepens only the fixed reset graph's computational bound to two
+million states per direction. All0377 physical/source/qualification rules
+remain unchanged; earlier finite failures are preserved as failures.
+
+ADR0381 checks the small fixed U1.27 local access graph at0.005 mm before
+considering any width/placement change. An ordinary-width clear capture
+is partial/unselected,with all0378 complete-route gates still required.
+
+ADR0382 permits only RAM comparison of a maximum2.0 mm0.12 mm LED_LAT
+neck inside actual fixed U1 B.CrtYd after the finer ordinary-width access
+graph exhausts. Preserve0.20 mm spacing/all source Cu and supported holes.
+No rule or PCB is adopted; any complete candidate must freeze the exact
+local neck/rule and pass all0378 qualification gates before selection.
+
+ADR0383 permits a coupled RAM-only COL_05_B/LAT study replacing one exact
+named blocking In4 segment. Preserve all200 prior pad groups/all19652 other
+attached original Cu and all483 parts/profiles; explicitly restore the
+retired segment in the inverse. Complete column restoration/LAT join and
+11 matching opens precede every later qualification/selection gate.
+No width,current,logic or clearance change is permitted.
+
+ADR0384 permits only an intermediate RAM PAIR03 ground split around the
+coupled column/LAT route,followed by bounded ordinary-width added ground
+repair. Complete original197-pad GND/all200 groups/all19652 retained Cu,
+full column/LAT,11 opens and every qualification gate remain mandatory;
+no PCB may retain the temporary split and no ground Cu may retire.

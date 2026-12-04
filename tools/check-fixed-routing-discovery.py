@@ -68,3 +68,23 @@ for uid in after.keys()-before.keys():
  row=after[uid];assert row['via_type'] is None and row['signature'][0:2]==['track','USB_CC1'] and row['signature'][6:]==['In1.Cu',200000]
 plan=cc1.load_plan();assert plan['tail_correction']['original_endpoint_iu']==[106700000,17500000] and plan['ram_validation']['complete_restoration'] is True and plan['ram_validation']['native_opens']==plan['ram_validation']['physical_opens']==12
 print('Rejected310-item supply-splitting path and366-item dangling prototype remain unselected; corrected385-item full plan retains364 proposed Cu and replaces only two failed leads with21 In1 tracks. Full source preservation and PCB qualification remain separate.')
+
+# Frozen failures on the selected12-open source; computational bounds are not impossibility proofs.
+p=source.ROOT/'mechanical/review/fixed-reset-latch-discovery-12.json'
+assert source.sha(p)=='e5888df4810f8e21e8c7f538a2f6ef727dded5b47c8437297fe4b8a43cdc335a'
+d=json.loads(p.read_text());assert d['source_sha256']==cc1.BOARD_SHA and source.sha(cc1.OUTPUT)==cc1.BOARD_SHA
+assert d['selected'] is d['pcb_written'] is d['fabrication_release_allowed'] is False
+assert d['native_opens']==d['physical_opens']==12 and d['original_groups']==200 and d['retained_source_copper']==19653 and d['new_selected_copper']==0
+assert len(d['searches'])==8 and len(d['local_screens'])==3
+for e in d['searches']:
+ r=e['result'];assert r['source_sha256']==cc1.BOARD_SHA and r['pcb_written'] is r['selected'] is False
+ assert r['open_edges']==r['physical_opens']==12 and r['original_groups']==200 and r['tracks_and_vias']==19653 and r['added_copper']==[] and r['added_tracks_and_vias']==0
+ assert r['orphan_copper']==r['split_source_groups']==r['unattached_source_copper']==[] and r['complete_restoration'] is False
+ assert len(r['routes'])==1 and r['routes'][0]['routed'] is False
+ q=r['routes'][0]
+ if q['search_outcome']=='exhausted_grid':assert q['net']=='LED_LAT' and q['expanded_nodes']==299
+ else:assert q['search_outcome']=='node_bound' and q['expanded_nodes']==r['max_nodes']+1 and r['max_nodes'] in [600000,2000000]
+for e,count in zip(d['local_screens'],[7038,7038,12432]):
+ r=e['result'];assert r['source_sha256']==cc1.BOARD_SHA and r['pcb_written'] is r['selected'] is False and r['native_opens']==12
+ assert r['grid_iu']==5000 and r['expanded_or_queued']==count and r['frontier']==0 and r['clear_capture_iu'] is None and r['path_iu']==[]
+print('Eight bounded reset/latch searches and three finer local access screens remain unselected at12 opens; no new selected Cu or narrow rule. Coupled replacement study remains separate.')
