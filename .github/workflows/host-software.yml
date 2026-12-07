@@ -93,6 +93,12 @@ jobs:
             /mechanical/review/usb-cc1-routing-first-plan.json
             /mechanical/review/usb-cc1-routing-plan.json
             /mechanical/review/fixed-reset-latch-discovery-12.json
+            /mechanical/review/column-latch-partial-ground-plan.json
+            /mechanical/review/vbus-sense-routing-plan.json
+            /mechanical/review/vbus-sense-routing-first-plan.json
+            /hardware/coupon/rev-a/staging/led-vbus-sense-routing-trial-114mm.kicad_pcb
+            /hardware/coupon/rev-a/staging/led-vbus-sense-routing-trial-114mm.kicad_pro
+            /hardware/coupon/rev-a/staging/led-vbus-sense-routing-trial-114mm.kicad_dru
             /hardware/coupon/rev-a/staging/led-usb-cc1-routing-trial-114mm.kicad_pcb
             /hardware/coupon/rev-a/staging/led-usb-cc1-routing-trial-114mm.kicad_pro
             /hardware/coupon/rev-a/staging/led-usb-cc1-routing-trial-114mm.kicad_dru
@@ -225,7 +231,9 @@ jobs:
           python3 tools/check-pair04-front-cell-plan.py
           python3 tools/check-u39-supply-plan.py
           python3 tools/check-fixed-routing-discovery.py
+          python3 tools/check-column-latch-partial-plan.py
           python3 tools/check-usb-cc1-plan.py
+          python3 tools/check-vbus-sense-plan.py
           python3 tools/check-charger-reference-plan.py
           python3 tools/check-r6-direct-bottom-plan.py
           python3 tools/check-pair01-front-ground-plan.py

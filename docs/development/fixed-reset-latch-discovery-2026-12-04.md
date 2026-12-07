@@ -42,8 +42,30 @@ new ground/power split is rejected,even if a new LAT route exists.
 The first coupled search reaches its column bound. It finds a LAT path
 but refilling separates the original PAIR03 ground from its old ground
 group,so that path is rejected too. Neither result changes the selected
-board. Reverse coupled discovery continues under the exact same source,
-clearance,profile,part and complete-original-group constraints.
+board. The reverse column proposal also finds a route,but has the same ground
+split. A finer ordinary column access succeeds at84.280,7.750 mm. With
+LAT routed first,the new ground repair uses three ordinary B tracks,
+0.7610231018619373 mm,to restore all197 ground pads. The column remains
+split1+16 despite a matching total12 opens. This intermediate is rejected;
+equal open counts cannot hide loss of an old source group.
+
+The exact142-addition/one-retirement recipe is frozen in
+mechanical/review/column-latch-partial-ground-plan.json as explicitly
+unselected/incomplete. tools/check-column-latch-partial-plan.py pins it;
+tools/check-column-latch-partial-routing.py rebuilds it in RAM through
+three refills and proves the actual old-column split,restored ground/LAT
+and zero orphans without writing a PCB. It is a negative control,not
+an acceptance gate for a new board.
+
+Column through-hole,farther-target and front-preferred searches continue
+under the same source/clearance/profile/complete-original-group constraints.
+An independent VBUS sense-branch study is authorized in ADR0386; it cannot
+be combined with the incomplete column recipe without new source proof.
+
+Commit7dba9c80dd63298d30e3dfe89309e8d572bb3fb4 passes
+[hosted validation47382483556](https://github.com/mulbc/rgb-badge/actions/runs/47382483556),
+verified against its exact head. The selected board remains12-open SHA
+6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77.
 
 All electrical/timing/edge/return,thermal/current,controlled-stack/process/
 fit,541 historical centre-via and independent Gate A holds remain. Native

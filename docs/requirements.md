@@ -1,5 +1,12 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+ADR0395 selects only the complete source-preserving 11-open input-sense
+successor after native/physical, exact104, replay/inverse/source/fault/visual
+gates. Preserve all200 prior groups/all19653 source Cu and fixed483 parts.
+ADR0394 requires three exact-parent inverse refills after byte-preserving
+native declaration-order reconstruction, without filled-cache replacement.
+All qualification and independent Gate A holds remain unchanged.
+
 ADR 0243 permits the exact ignored PAIR01 supply prototype frozen in
 `mechanical/review/pair01-supply-routing-plan.json`: only its 62 retired
 leaves, 27 new ordinary-width items and one same-face package transform.
@@ -1840,3 +1847,56 @@ coupled column/LAT route,followed by bounded ordinary-width added ground
 repair. Complete original197-pad GND/all200 groups/all19652 retained Cu,
 full column/LAT,11 opens and every qualification gate remain mandatory;
 no PCB may retain the temporary split and no ground Cu may retire.
+
+ADR0385 compares at most two full0.50/0.30 mm COL_05_B through vias around
+the provisional LAT route,under unchanged every-layer/hole/edge rules.
+The single explicit retirement/all19652 retained Cu and complete11-open,
+original197-pad ground,qualification/selection requirements remain mandatory.
+No LAT through hole or rule/current/logic change is permitted.
+
+ADR0386 permits an independent bounded ordinary-width VBUS_CONNECTOR
+sense-branch RAM search from the selected12-open source. Preserve every
+200 group/all19653 original Cu and all part/profile/current/protection
+settings; VBUS8 and matching11 opens plus full later gates precede selection.
+
+ADR0387 compares0.050 mm global graphs/heuristic weight24 for only the
+0385 column and0386 input-sense studies. All actual native geometry,
+source,11-open and qualification gates remain unchanged.
+
+ADR0388 compares only proposed VBUS layer lifts to restore the old VLED
+and APP planes around a rejected coarse path. Explicit24-outer/twelve-core
+count ceilings keep unchanged supported profiles/clearances. All original
+200 groups/19653 Cu and complete11-open/full-supply qualification gates
+precede any PCB or separate selection; no original Cu retires.
+
+ADR0389 compares retaining the rejected signal's In1 run,completing only
+its final B lift,and adding bounded ordinary F/In1 VLED restoration.
+All200 old groups/all19653 Cu/full supplies,11 opens and full qualification
+must pass before a complete plan,PCB or separate selection; no source Cu retires.
+
+ADR0390 compares keeping the exact rejected177-item VBUS signal while
+adding bounded VLED F/In1 and APP B/In4 restoration. Preserve every
+original200 group/19653 Cu and all profiles/parts/current/protection.
+Full supplies,11 opens,zero orphans and all later gates precede any PCB.
+
+ADR0391 freezes the complete11-open input-sense/supply-restoration RAM plan
+before ignored PCB qualification:193 additions,no original Cu retirement,
+all200 groups/all19653 source Cu/full supplies preserved. Exact104,replay/
+inverse/fault/source/visual and separate selection gates remain mandatory.
+
+ADR0392 rejects the105-finding first11-open prototype and adds one real
+0.95 mm APP In4 tie between two original via centres to restore a lost
+layer face. No original item changes. Refreeze194 additions and require
+all source,11-open,exact104 and later qualification gates before selection.
+
+ADR0393 abandons the rejected original-copper retirement and preserves
+all19653 original Cu. Only three proposed signal-arch tracks may be lifted
+locally to B,with the original APP via's actual plane contact restored.
+All200 groups/11 opens/full supplies/104 and every later gate remain;
+no original strap item or non-net projection land may be removed.
+
+ADR0394 restores only the inverse's raw Cu declaration order from the
+frozen original producer ID permutation. Prove lossless raw-Cu/nonconductor
+equality before/after,rebuild three times and require exact parent bytes/
+all200 groups/nine empty integer XORs. The naive nonzero sliver is rejected;
+no geometry tolerance,filled-cache replacement or source retirement is allowed.
