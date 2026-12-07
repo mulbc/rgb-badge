@@ -28,3 +28,17 @@ before freezing a complete routing plan. A later separate selection still
 requires replay/inverse/source/fault/visual gates. All current, protection,
 default-off, analog/signal/USB/process/fit and independent Gate A holds stay;
 no hardware-operation or fabrication release claim follows this study.
+
+For a retained padless APP branch with no0.025 mm ordinary escape, compare
+a0.005 mm single-layer In4 graph within4 mm of its actual source copper,
+up to250000 states. This changes sampling only; preserve ordinary width/
+clearance, every original Cu declaration, actual plane witnesses and all
+complete-source gates. No new hole or selected PCB follows this diagnostic.
+
+After the explicit ground return preserves197 pads, compare a full supported
+six-layer R80 repair from the213-item protected-ground proposal. Permit at
+most five offset0.50/0.30 core vias total for this comparison (two signal,
+one retained-ground repair and up to two R80 access cores),still at most24
+outer accesses and30 mm added repair conductor. This changes only a bounded
+RAM study count,not hole geometry,physical spacing,process qualification or
+any current/protection/selection gate. Earlier four-core outcomes remain.

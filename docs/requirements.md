@@ -1,5 +1,59 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+ADR0411 selects the complete10-open reset successor only after all original
+199 groups/19845 attached Cu, fixed483 parts, exact104, replay/inverse/fault/
+source/visual gates pass. Ten opens and all qualification/Gate A holds remain.
+
+
+ADR0410 freezes only the227-addition source-preserving reset RAM recipe for
+ignored prototype validation. Selection requires exact104, all original Cu/
+faces/groups, stable replay/inverse/fault/source/visual gates and no hold change.
+
+ADR0409 permits a proposed-only global bottom continuation from the original
+reset branch, after removing unnecessary proposed middle/access repairs.
+No original conductor or part changes; all complete source gates remain.
+
+ADR0408 permits a proposed-only compact bottom bypass from the retained ESP
+tail while preserving the original R80 supply and every source Cu/part.
+No partial result waives the complete native/source and selection gates.
+
+ADR0407 permits only a supported upper-layer replacement of the short
+proposed signal barrier at R80, retaining its original supply, every original
+Cu/part and all complete native/source/selection requirements.
+
+ADR0406 permits a proposed-only local signal transfer preserving R80's
+original supply connection, with every original Cu/part and all complete
+source/contact/DRC/replay/selection gates retained.
+
+ADR0405 permits only a new proposed APP access search that reserves the
+identified ground corridor. Preserve every partial-input attached conductor
+and pad group; all original-source and complete-selection gates still apply.
+
+ADR0404 permits controlled omission/offset of only the proposed APP access
+cores to isolate the final ground obstruction. Every original Cu/face and
+all complete count, native DRC and separate selection gates remain mandatory.
+
+ADR0403 permits only a supported In1 lift of the proposed R80 APP repair,
+with short endpoint In2 leads, to preserve the original ground corridor.
+All original-Cu/face, rule, count and complete selection gates remain.
+
+ADR0402 permits an ignored ordinary In2 return for the retained ground stem
+before rerouting only proposed APP access copper. All original copper/face,
+pad-group, hole, native DRC and separate selection gates remain mandatory.
+
+ADR0401 permits only ignored native-clear APP contact branches and a
+coordinated replacement of45 rejected proposed ESP items, retaining every
+original Cu/part and all complete-source/selection/qualification gates.
+
+ADR0400 permits an ignored real ordinary two-pad ground return between fixed
+PAIR03.1/PAIR02.1 before replacing only the proposed ground-cutting ESP bridge.
+No original Cu/part change, new hole or partial-result selection is permitted.
+
+ADR0399 permits explicitly unselected ignored save/reload/native connectivity
+controls for the rejected proposed geometry, with exact original serialized
+Cu/nonconductor/profile checks. Diagnostic counters do not select a successor
+or waive complete original-group, attached-Cu or DRC requirements.
+
 ADR0398 permits only a read-only local TH1 geometry screen within the existing
 battery-facing sensor reservation, preserving every original conductor and
 all safety/thermal bounds. Manufacturer package/land review and complete
