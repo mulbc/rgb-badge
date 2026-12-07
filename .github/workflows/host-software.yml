@@ -96,6 +96,8 @@ jobs:
             /mechanical/review/column-latch-partial-ground-plan.json
             /mechanical/review/vbus-sense-routing-plan.json
             /mechanical/review/vbus-sense-routing-first-plan.json
+            /mechanical/review/esp-en-discovery-plan.json
+            /mechanical/review/fixed-routing-discovery-11.json
             /hardware/coupon/rev-a/staging/led-vbus-sense-routing-trial-114mm.kicad_pcb
             /hardware/coupon/rev-a/staging/led-vbus-sense-routing-trial-114mm.kicad_pro
             /hardware/coupon/rev-a/staging/led-vbus-sense-routing-trial-114mm.kicad_dru
@@ -234,6 +236,7 @@ jobs:
           python3 tools/check-column-latch-partial-plan.py
           python3 tools/check-usb-cc1-plan.py
           python3 tools/check-vbus-sense-plan.py
+          python3 tools/check-fixed-routing-from-eleven.py
           python3 tools/check-charger-reference-plan.py
           python3 tools/check-r6-direct-bottom-plan.py
           python3 tools/check-pair01-front-ground-plan.py

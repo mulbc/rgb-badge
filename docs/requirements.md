@@ -1,5 +1,20 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+ADR0398 permits only a read-only local TH1 geometry screen within the existing
+battery-facing sensor reservation, preserving every original conductor and
+all safety/thermal bounds. Manufacturer package/land review and complete
+routing/selection gates remain prerequisites to any footprint migration.
+
+ADR0397 permits ignored complete ground/APP restoration around only the
+frozen unselected ESP_EN path, retaining all original Cu/parts/profiles.
+No partial route may replace the selected11-open board; complete10-open,
+exact104 and separate replay/inverse/fault/source/visual gates remain required.
+
+ADR0396 permits bounded fixed-source RAM routing of remaining non-USB
+control/sensor nets from the selected11-open board, with all199 groups and
+19845 original attached Cu preserved, ordinary rules and complete separate
+selection gates. No source retirement, part movement or fabrication release.
+
 ADR0395 selects only the complete source-preserving 11-open input-sense
 successor after native/physical, exact104, replay/inverse/source/fault/visual
 gates. Preserve all200 prior groups/all19653 source Cu and fixed483 parts.

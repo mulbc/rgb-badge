@@ -58,6 +58,10 @@ Evidence remains ignored under build/vbus-sense-routing/. Public validation:
 `./tools/check-vbus-sense-routing.sh`. The machine-readable checkpoint is
 mechanical/review/vbus-sense-routing-checkpoint.json.
 
+Selected commit06fe18137bbdb198dbf6d3d7bf7f8fb1203c8606 passes
+[hosted validation47835007721](https://github.com/mulbc/rgb-badge/actions/runs/47835007721),
+verified against the exact selected head.
+
 Continue the eleven remaining connections. This is CAD continuity evidence.
 All 541 historical unsupported centre microvias, controlled stack/process,
 connector fit, USB electrical/ESD/partial-power, analog/signal/current/thermal
