@@ -1,0 +1,611 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-07",
+  "fabrication_release_allowed": false,
+  "note": "Front heartbeat RAM9 is a frozen unselected prototype candidate, not a selected successor. All original source-Cu and later native/contact/replay/inverse/fault/source/visual gates remain mandatory.",
+  "selected": false,
+  "selected_native_opens": 10,
+  "selected_physical_opens": 10,
+  "selected_source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+  "studies": [
+    {
+      "added_copper_count": 0,
+      "complete_restoration": false,
+      "conductor_mm": 0,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/heartbeat.json",
+      "evidence_sha256": "bea1aeec8caed83a7e2d26dc8ef45a7b926704480d4719293f3e172a5272e4a8",
+      "fabrication_release_allowed": false,
+      "name": "heartbeat",
+      "open_edges": 10,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 10,
+      "routes": [
+        {
+          "expanded_nodes": 0,
+          "net": "DISPLAY_HEARTBEAT",
+          "rejected_added_copper_count": 0,
+          "rejected_pad_splits": [],
+          "routed": false,
+          "search_outcome": "no_usable_grid_endpoint",
+          "source": [
+            "U48",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    },
+    {
+      "added_copper_count": 0,
+      "complete_restoration": false,
+      "conductor_mm": 0,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/heartbeat-seen.json",
+      "evidence_sha256": "6bcb57dc67dfaec0e98f8a4666184a2374391f07889d0d6508bf7a1113475328",
+      "fabrication_release_allowed": false,
+      "name": "heartbeat-seen",
+      "open_edges": 10,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 10,
+      "routes": [
+        {
+          "expanded_nodes": 2000001,
+          "net": "HEARTBEAT_SEEN",
+          "rejected_added_copper_count": 0,
+          "rejected_pad_splits": [],
+          "routed": false,
+          "search_outcome": "node_bound",
+          "source": [
+            "U49",
+            "3"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    },
+    {
+      "added_copper_count": 0,
+      "complete_restoration": false,
+      "conductor_mm": 0,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/gclk.json",
+      "evidence_sha256": "05f5b6c292d43d95cbe24302a5374bbc70c4ef347509046060c437480ff989c1",
+      "fabrication_release_allowed": false,
+      "name": "gclk",
+      "open_edges": 10,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 10,
+      "routes": [
+        {
+          "expanded_nodes": 81,
+          "net": "LED_GCLK",
+          "rejected_added_copper_count": 0,
+          "rejected_pad_splits": [],
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "U1",
+            "29"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    },
+    {
+      "blocker_objects": {
+        "88a4f051-d3a8-5672-b0f3-d0f806d0c2b5": [
+          "PAD",
+          "",
+          [
+            109650000,
+            27750000
+          ]
+        ]
+      },
+      "clear_capture_iu": null,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/heartbeat-fine-access.json",
+      "evidence_sha256": "b5824924b0c834c671b6ea17b65e204e8dd4247d245d1f978627a1eae7fd025c",
+      "expanded_or_queued": 1,
+      "fabrication_release_allowed": false,
+      "grid_iu": 5000,
+      "name": "heartbeat-fine-access",
+      "pcb_written": false,
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "width_clearance_mm": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "added_copper_count": 0,
+      "complete_restoration": false,
+      "conductor_mm": 0,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/heartbeat-cap.json",
+      "evidence_sha256": "8c26c6e5c52cf57c4ca45dca730760d435516f55e4183e62d4fbe75f9ad2fd36",
+      "fabrication_release_allowed": false,
+      "name": "heartbeat-cap",
+      "open_edges": 10,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 10,
+      "routes": [
+        {
+          "expanded_nodes": 0,
+          "net": "DISPLAY_HEARTBEAT",
+          "rejected_added_copper_count": 0,
+          "rejected_pad_splits": [],
+          "routed": false,
+          "search_outcome": "no_usable_grid_endpoint",
+          "source": [
+            "U48",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    },
+    {
+      "added_copper_count": 0,
+      "complete_restoration": false,
+      "conductor_mm": 0,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/gclk-cap.json",
+      "evidence_sha256": "89dd1d6c8443a259be8e34f94325f942d36011b87c3e60c1e1fba81944114ff3",
+      "fabrication_release_allowed": false,
+      "name": "gclk-cap",
+      "open_edges": 10,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 10,
+      "routes": [
+        {
+          "expanded_nodes": 81,
+          "net": "LED_GCLK",
+          "rejected_added_copper_count": 0,
+          "rejected_pad_splits": [],
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "U1",
+            "29"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    },
+    {
+      "added_copper_count": 0,
+      "complete_restoration": false,
+      "conductor_mm": 0,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/seen-reverse-cap.json",
+      "evidence_sha256": "5f9759d6299167cbd47a83a2fbfc7801efa8f9793c4f6c7409a335187f492ff9",
+      "fabrication_release_allowed": false,
+      "name": "seen-reverse-cap",
+      "open_edges": 10,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 10,
+      "routes": [
+        {
+          "expanded_nodes": 19386,
+          "net": "HEARTBEAT_SEEN",
+          "rejected_added_copper_count": 117,
+          "rejected_pad_splits": [
+            {
+              "anchor": [
+                "J1",
+                "A4_B9"
+              ],
+              "lost": [
+                [
+                  "R71",
+                  "1",
+                  32750000,
+                  10250000
+                ],
+                [
+                  "TP32",
+                  "1",
+                  92001262,
+                  25000001
+                ]
+              ],
+              "net": "VBUS_CONNECTOR"
+            },
+            {
+              "anchor": [
+                "U48",
+                "6"
+              ],
+              "lost": [
+                [
+                  "C66",
+                  "1",
+                  24400000,
+                  19750000
+                ],
+                [
+                  "C74",
+                  "1",
+                  24400000,
+                  21250000
+                ],
+                [
+                  "R106",
+                  "1",
+                  94453742,
+                  26250001
+                ],
+                [
+                  "R43",
+                  "1",
+                  42750000,
+                  8750000
+                ],
+                [
+                  "R44",
+                  "1",
+                  2050000,
+                  30795000
+                ],
+                [
+                  "R79",
+                  "1",
+                  45250000,
+                  10250000
+                ],
+                [
+                  "R80",
+                  "1",
+                  50250000,
+                  10250000
+                ],
+                [
+                  "TP8",
+                  "1",
+                  25251262,
+                  27000001
+                ],
+                [
+                  "U3",
+                  "2",
+                  19050000,
+                  12210000
+                ],
+                [
+                  "U46",
+                  "5",
+                  14500000,
+                  4600000
+                ],
+                [
+                  "U47",
+                  "3",
+                  29050000,
+                  17825000
+                ],
+                [
+                  "U47",
+                  "5",
+                  26450000,
+                  15925000
+                ],
+                [
+                  "U53",
+                  "2",
+                  12350000,
+                  4375000
+                ],
+                [
+                  "U55",
+                  "8",
+                  26250000,
+                  20375000
+                ]
+              ],
+              "net": "+3V3_APP"
+            },
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "SW2",
+                  "6",
+                  5300000,
+                  3800000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "rejected_reason": "existing_pad_cluster_split_after_zone_refill",
+          "routed": false,
+          "search_outcome": "existing_pad_cluster_split_after_zone_refill",
+          "source": [
+            "U49",
+            "3"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    },
+    {
+      "added_copper_count": 3,
+      "complete_restoration": false,
+      "conductor_mm": 0.5,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/heartbeat-neck.json",
+      "evidence_sha256": "9dd57dad1296825cfcb7c78aa6a8534b178f58b86685c6911971ab691b0a196f",
+      "fabrication_release_allowed": false,
+      "name": "heartbeat-neck",
+      "open_edges": 10,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 10,
+      "routes": [
+        {
+          "expanded_nodes": 212641,
+          "net": "DISPLAY_HEARTBEAT",
+          "rejected_added_copper_count": 134,
+          "rejected_pad_splits": [
+            {
+              "anchor": [
+                "J1",
+                "A4_B9"
+              ],
+              "lost": [
+                [
+                  "R71",
+                  "1",
+                  32750000,
+                  10250000
+                ],
+                [
+                  "TP32",
+                  "1",
+                  92001262,
+                  25000001
+                ]
+              ],
+              "net": "VBUS_CONNECTOR"
+            },
+            {
+              "anchor": [
+                "U48",
+                "6"
+              ],
+              "lost": [
+                [
+                  "TP8",
+                  "1",
+                  25251262,
+                  27000001
+                ]
+              ],
+              "net": "+3V3_APP"
+            },
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "rejected_reason": "existing_pad_cluster_split_after_zone_refill",
+          "routed": false,
+          "search_outcome": "existing_pad_cluster_split_after_zone_refill",
+          "source": [
+            "U48",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    },
+    {
+      "added_copper_count": 3,
+      "complete_restoration": false,
+      "conductor_mm": 0.5,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/heartbeat-neck-in3-reverse.json",
+      "evidence_sha256": "4b09d43840095031f87c7890dd8a596e0bd358473a73f628e8ddf08a828f5fec",
+      "fabrication_release_allowed": false,
+      "name": "heartbeat-neck-in3-reverse",
+      "open_edges": 10,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 10,
+      "routes": [
+        {
+          "expanded_nodes": 38735,
+          "net": "DISPLAY_HEARTBEAT",
+          "rejected_added_copper_count": 112,
+          "rejected_pad_splits": [
+            {
+              "anchor": [
+                "U39",
+                "5"
+              ],
+              "lost": [
+                [
+                  "C32",
+                  "1",
+                  89925000,
+                  10250000
+                ],
+                [
+                  "R78",
+                  "1",
+                  88046259,
+                  21500001
+                ],
+                [
+                  "U11",
+                  "5",
+                  97700000,
+                  5175000
+                ],
+                [
+                  "U17",
+                  "5",
+                  92200000,
+                  6625000
+                ],
+                [
+                  "U25",
+                  "5",
+                  99700000,
+                  10375000
+                ],
+                [
+                  "U29",
+                  "5",
+                  92200000,
+                  9925000
+                ],
+                [
+                  "U42",
+                  "5",
+                  92200000,
+                  14175000
+                ]
+              ],
+              "net": "+3V3_USB"
+            },
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "rejected_reason": "existing_pad_cluster_split_after_zone_refill",
+          "routed": false,
+          "search_outcome": "existing_pad_cluster_split_after_zone_refill",
+          "source": [
+            "U48",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    },
+    {
+      "added_copper_count": 173,
+      "complete_restoration": true,
+      "conductor_mm": 109.48084512430158,
+      "evidence_path": "hardware/coupon/rev-a/build/fixed-routing-10-discovery/heartbeat-neck-front.json",
+      "evidence_sha256": "6d60c226209698ce98b820e6f8a57c4e1f92374ac30d7d66752a2ff707e96a3e",
+      "fabrication_release_allowed": false,
+      "name": "heartbeat-neck-front",
+      "open_edges": 9,
+      "orphan_copper_count": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 613866,
+          "net": "DISPLAY_HEARTBEAT",
+          "rejected_added_copper_count": 0,
+          "rejected_pad_splits": [],
+          "routed": true,
+          "search_outcome": "accepted_join",
+          "source": [
+            "U48",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+      "split_source_groups": [],
+      "unattached_source_copper_count": 0
+    }
+  ]
+}

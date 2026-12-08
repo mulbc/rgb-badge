@@ -96,6 +96,11 @@ jobs:
             /mechanical/review/column-latch-partial-ground-plan.json
             /mechanical/review/vbus-sense-routing-plan.json
             /mechanical/review/vbus-sense-routing-first-plan.json
+            /mechanical/review/heartbeat-routing-*.json
+            /mechanical/review/fixed-routing-discovery-10.json
+            /hardware/coupon/rev-a/staging/led-heartbeat-routing-trial-114mm.kicad_pcb
+            /hardware/coupon/rev-a/staging/led-heartbeat-routing-trial-114mm.kicad_pro
+            /hardware/coupon/rev-a/staging/led-heartbeat-routing-trial-114mm.kicad_dru
             /mechanical/review/esp-reset-*.json
             /hardware/coupon/rev-a/staging/led-esp-reset-routing-trial-114mm.kicad_pcb
             /hardware/coupon/rev-a/staging/led-esp-reset-routing-trial-114mm.kicad_pro
@@ -242,6 +247,8 @@ jobs:
           python3 tools/check-vbus-sense-plan.py
           python3 tools/check-fixed-routing-from-eleven.py
           python3 tools/check-esp-reset-plan.py
+          python3 tools/check-fixed-routing-from-ten.py
+          python3 tools/check-heartbeat-plan.py
           python3 tools/check-charger-reference-plan.py
           python3 tools/check-r6-direct-bottom-plan.py
           python3 tools/check-pair01-front-ground-plan.py

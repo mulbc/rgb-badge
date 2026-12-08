@@ -62,6 +62,10 @@ is under hardware/coupon/rev-a/build/esp-reset-routing/. Public validation:
 `./tools/check-esp-reset-routing.sh`. The machine checkpoint is
 mechanical/review/esp-reset-routing-checkpoint.json.
 
+Selected commit4159f367a2a65ec23c7fa8d4f45c5829d94a4ca6 passes
+[hosted validation47926310690](https://github.com/mulbc/rgb-badge/actions/runs/47926310690),
+verified against the exact selected head.
+
 Continue the remaining connections. This is CAD continuity evidence only.
 All541 historical centre-microvia, controlled stack/process, connector fit,
 USB electrical/ESD/partial-power, analog/signal/current/thermal qualification

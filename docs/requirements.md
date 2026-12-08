@@ -1,5 +1,28 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+ADR0416 selects the complete9-open heartbeat successor after all198 source
+groups/20072 attached Cu/483 parts, exact104, replay/inverse/fault/source/
+visual/contact checks pass. All original Cu/profiles and qualification/Gate A
+holds remain; nine opens and fabrication prohibition are unchanged obligations.
+
+ADR0415 freezes only the complete173-addition heartbeat RAM plan for ignored
+prototype checks. Selection still needs9 native/physical opens, all original
+198 groups/20072 Cu/483 parts, exact104 and all replay/inverse/fault/source/
+visual/contact/qualification gates; no rule or fabrication hold changes.
+
+ADR0414 rechecks only the existing exact0.500 mm U48.2 local0.12 escape and
+supported lower pair in RAM, then ordinary-width routing from the10-open
+source. Rules/parts/original Cu and all complete9-open/qualification gates stay.
+
+ADR0413 permits only actual native-shape-verified finite pad/cap endpoints
+for ignored fixed-source searches. Every original pad/copper, full-width
+clearance, complete9-open and separate qualification/selection gate remains.
+
+ADR0412 extends bounded fixed-part ordinary routing to the selected10-open
+source, preserving all198 groups/all20072 attached Cu and483 exact parts.
+No new through/centre microvia or partial-result selection; all9-open,
+source/qualification gates and pending manufacturer/USB pair holds remain.
+
 ADR0411 selects the complete10-open reset successor only after all original
 199 groups/19845 attached Cu, fixed483 parts, exact104, replay/inverse/fault/
 source/visual gates pass. Ten opens and all qualification/Gate A holds remain.
