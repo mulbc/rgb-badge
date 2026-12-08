@@ -102,6 +102,8 @@ jobs:
             /mechanical/review/clear-front-access-plan.json
             /mechanical/review/clear-front-access-checkpoint.json
             /mechanical/review/clear-ground-restoration-*.json
+            /mechanical/review/seen-front-access-*.json
+            /mechanical/review/fixed-routing-continuation-9-geometry.json
             /mechanical/review/clear-coupled-restoration-input-plan.json
             /mechanical/review/fixed-routing-discovery-10.json
             /hardware/coupon/rev-a/staging/led-heartbeat-routing-trial-114mm.kicad_pcb
@@ -257,6 +259,8 @@ jobs:
           python3 tools/check-fixed-routing-from-nine.py
           python3 tools/check-clear-front-access-plan.py
           python3 tools/check-clear-ground-restoration-plan.py
+          python3 tools/check-seen-front-access-plan.py
+          python3 tools/check-routing-continuation-nine-geometry.py
           python3 tools/check-heartbeat-plan.py
           python3 tools/check-charger-reference-plan.py
           python3 tools/check-r6-direct-bottom-plan.py

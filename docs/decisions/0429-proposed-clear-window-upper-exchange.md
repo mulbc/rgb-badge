@@ -27,3 +27,12 @@ counts,full exact104/replay/inverse/fault/source/visual checks and separate
 selection. Any changed supply split is rejected. All qualification,541
 historical centre-via and independent Gate A holds remain;fabrication is
 prohibited. A proposed-only exchange never authorizes original retirement.
+
+The253-item input reproduces9 opens with all197 original groups/all20245
+attached original Cu intact,zero orphans and original faces across three
+fills. The0.050 upper paths exhaust1498894/959920 states. Compare0.025 samples
+in the local66–80 mm X,27–31.875 mm Y rectangle,forward/reverse. The unchanged
+0.50 mm copper-edge rule remains: ordinary0.20 tracks stay at least0.525 mm
+from the bottom edge;new0.30 captures must have centres no closer than0.662
+mm to any board edge (including0.012 mm search guard). No clearance/profile
+relaxation. All physical/source/complete8 and selection gates remain.

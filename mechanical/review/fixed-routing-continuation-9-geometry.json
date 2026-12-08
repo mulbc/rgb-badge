@@ -1,0 +1,1778 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "clear_window_input_control": [
+    {
+      "native_opens": 9,
+      "old_source_splits": [],
+      "original_faces_pass": true,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 1
+    },
+    {
+      "native_opens": 9,
+      "old_source_splits": [],
+      "original_faces_pass": true,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 2
+    },
+    {
+      "native_opens": 9,
+      "old_source_splits": [],
+      "original_faces_pass": true,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 3
+    }
+  ],
+  "clear_window_input_plan_sha256": "074282b8efde74bac1eabf17dbafe486497ef24a8545ddea1c060203996df167",
+  "clock_direct_access": {
+    "27": {
+      "geometry_clear": [],
+      "hole_clear": [],
+      "obstructions": [
+        {
+          "count": 5567,
+          "layer": "B.Cu",
+          "net": "LED_SIN",
+          "uuid": "2966644c-8926-53da-b492-45a0b792bff9"
+        },
+        {
+          "count": 4484,
+          "layer": "In4.Cu",
+          "net": "COL_05_B",
+          "uuid": "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee"
+        },
+        {
+          "count": 2571,
+          "layer": "B.Cu",
+          "net": "LED_SIN",
+          "uuid": "2babf65b-6dc1-5134-ab72-b91e140c4e16"
+        },
+        {
+          "count": 1750,
+          "layer": "In4.Cu",
+          "net": "+3V3_APP",
+          "uuid": "ac978873-bd09-5af7-8b70-05dca20f8a95"
+        },
+        {
+          "count": 1378,
+          "layer": "B.Cu",
+          "net": "CHARGER_EN2",
+          "uuid": "1bb5ddf2-0998-45bf-8056-af1ed1a08034"
+        },
+        {
+          "count": 1135,
+          "layer": "B.Cu",
+          "net": "CHARGER_EN2",
+          "uuid": "df5724e4-dc31-4269-9a45-13d0073f902d"
+        },
+        {
+          "count": 396,
+          "layer": "B.Cu",
+          "net": "+3V3_APP",
+          "uuid": "3280a9e2-8dea-5870-b0cb-45045e9efe81"
+        },
+        {
+          "count": 340,
+          "layer": "In4.Cu",
+          "net": "COL_05_R",
+          "uuid": "1d156336-1523-50d9-800d-45ae98fbf560"
+        }
+      ],
+      "pad_position": [
+        83750000,
+        8900000
+      ],
+      "sample_iu": 10000
+    },
+    "28": {
+      "geometry_clear": [],
+      "hole_clear": [],
+      "obstructions": [
+        {
+          "count": 5253,
+          "layer": "B.Cu",
+          "net": "CHARGER_EN2",
+          "uuid": "1bb5ddf2-0998-45bf-8056-af1ed1a08034"
+        },
+        {
+          "count": 5103,
+          "layer": "In4.Cu",
+          "net": "COL_05_B",
+          "uuid": "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee"
+        },
+        {
+          "count": 2295,
+          "layer": "B.Cu",
+          "net": "LED_SIN",
+          "uuid": "2966644c-8926-53da-b492-45a0b792bff9"
+        },
+        {
+          "count": 1577,
+          "layer": "In4.Cu",
+          "net": "COL_15_B",
+          "uuid": "81b2fbc7-ee50-599c-8e57-2cdb7882703c"
+        },
+        {
+          "count": 1384,
+          "layer": "In4.Cu",
+          "net": "+3V3_APP",
+          "uuid": "ac978873-bd09-5af7-8b70-05dca20f8a95"
+        },
+        {
+          "count": 635,
+          "layer": "B.Cu",
+          "net": "CHARGER_EN2",
+          "uuid": "df5724e4-dc31-4269-9a45-13d0073f902d"
+        },
+        {
+          "count": 515,
+          "layer": "B.Cu",
+          "net": "LED_SIN",
+          "uuid": "2babf65b-6dc1-5134-ab72-b91e140c4e16"
+        },
+        {
+          "count": 429,
+          "layer": "In4.Cu",
+          "net": "COL_05_R",
+          "uuid": "1d156336-1523-50d9-800d-45ae98fbf560"
+        }
+      ],
+      "pad_position": [
+        83250000,
+        8900000
+      ],
+      "sample_iu": 10000
+    },
+    "29": {
+      "geometry_clear": [],
+      "hole_clear": [],
+      "obstructions": [
+        {
+          "count": 4841,
+          "layer": "B.Cu",
+          "net": "CHARGER_EN2",
+          "uuid": "58618644-41f0-4350-83b3-105dc014a1eb"
+        },
+        {
+          "count": 3245,
+          "layer": "In4.Cu",
+          "net": "COL_15_B",
+          "uuid": "81b2fbc7-ee50-599c-8e57-2cdb7882703c"
+        },
+        {
+          "count": 2734,
+          "layer": "In4.Cu",
+          "net": "COL_06_R",
+          "uuid": "b06db373-72af-5304-bae5-5b89f32a9c9f"
+        },
+        {
+          "count": 1685,
+          "layer": "B.Cu",
+          "net": "CHARGER_EN2",
+          "uuid": "1bb5ddf2-0998-45bf-8056-af1ed1a08034"
+        },
+        {
+          "count": 1630,
+          "layer": "In4.Cu",
+          "net": "COL_05_B",
+          "uuid": "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee"
+        },
+        {
+          "count": 905,
+          "layer": "In4.Cu",
+          "net": "COL_15_B",
+          "uuid": "18c32d90-5c78-57aa-b243-7d229a70ffa7"
+        },
+        {
+          "count": 807,
+          "layer": "In4.Cu",
+          "net": "COL_15_B",
+          "uuid": "eb83f561-9888-5707-b94c-9a0487db8a50"
+        },
+        {
+          "count": 801,
+          "layer": "B.Cu",
+          "net": "+3V3_APP",
+          "uuid": "5859faff-b055-5f81-998a-92e63a79f05a"
+        }
+      ],
+      "pad_position": [
+        82600000,
+        8250000
+      ],
+      "sample_iu": 10000
+    }
+  },
+  "clock_driver_pose_screen": [
+    {
+      "geometry_clear_access": {},
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "28",
+          "1bb5ddf2-0998-45bf-8056-af1ed1a08034"
+        ]
+      ],
+      "offset": [
+        -25000,
+        0
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "23",
+          "edc0c6d5-39d2-55df-be61-225e40e051c3"
+        ]
+      ],
+      "offset": [
+        0,
+        -25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "28",
+          "1bb5ddf2-0998-45bf-8056-af1ed1a08034"
+        ]
+      ],
+      "offset": [
+        0,
+        25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        25000,
+        0
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "15",
+          "08f7dd1f-8f62-5b5f-9f9d-4f4b86a240a0"
+        ]
+      ],
+      "offset": [
+        -50000,
+        0
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "23",
+          "edc0c6d5-39d2-55df-be61-225e40e051c3"
+        ]
+      ],
+      "offset": [
+        -25000,
+        -25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "28",
+          "1bb5ddf2-0998-45bf-8056-af1ed1a08034"
+        ]
+      ],
+      "offset": [
+        -25000,
+        25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "3",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        0,
+        -50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        0,
+        50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        25000,
+        -25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        25000,
+        25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        50000,
+        0
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "15",
+          "08f7dd1f-8f62-5b5f-9f9d-4f4b86a240a0"
+        ]
+      ],
+      "offset": [
+        -75000,
+        0
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "15",
+          "08f7dd1f-8f62-5b5f-9f9d-4f4b86a240a0"
+        ]
+      ],
+      "offset": [
+        -50000,
+        -25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "15",
+          "08f7dd1f-8f62-5b5f-9f9d-4f4b86a240a0"
+        ]
+      ],
+      "offset": [
+        -50000,
+        25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "3",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -25000,
+        -50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -25000,
+        50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "3",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        0,
+        -75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        0,
+        75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        25000,
+        -50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        25000,
+        50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        50000,
+        -25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        50000,
+        25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        75000,
+        0
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "15",
+          "08f7dd1f-8f62-5b5f-9f9d-4f4b86a240a0"
+        ]
+      ],
+      "offset": [
+        -75000,
+        -25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "15",
+          "08f7dd1f-8f62-5b5f-9f9d-4f4b86a240a0"
+        ]
+      ],
+      "offset": [
+        -75000,
+        25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "3",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -50000,
+        -50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -50000,
+        50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "3",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -25000,
+        -75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -25000,
+        75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        25000,
+        -75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        25000,
+        75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        50000,
+        -50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        50000,
+        50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        75000,
+        -25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        75000,
+        25000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "3",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -75000,
+        -50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -75000,
+        50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "3",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -50000,
+        -75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -50000,
+        75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        50000,
+        -75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        50000,
+        75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        75000,
+        -50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        75000,
+        50000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "3",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -75000,
+        -75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        -75000,
+        75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "2",
+          "a068945c-d2f6-5215-904c-d67538978399"
+        ]
+      ],
+      "offset": [
+        75000,
+        -75000
+      ]
+    },
+    {
+      "external_pad_conflict": [
+        [
+          "1",
+          "f44b5d5b-97c9-5770-b66c-93f0c05087fe"
+        ]
+      ],
+      "offset": [
+        75000,
+        75000
+      ]
+    }
+  ],
+  "fabrication_release_allowed": false,
+  "pcb_written": false,
+  "seen_front_access_plan_sha256": "1eabe1c427263623f1919e8f9b93de4c237a3bb3c97f59d827cdfca95e29c1c2",
+  "selected": false,
+  "selected_native_opens": 9,
+  "selected_physical_opens": 9,
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "studies": [
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-lower-global",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-lower-global.json",
+      "raw_report_sha256": "38f1517864f6f6b6a707586a64b3f351194f0ddf479970b3605fd085104b049c",
+      "routes": [
+        {
+          "expanded_nodes": 114,
+          "net": "+3V3_USB",
+          "rejected_reason": "physical_input_group_or_attached_copper_split",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "physical_input_group_or_attached_copper_split",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "20ea49eae8d8f943973d404afa0d1980808302b97a0e7d0cea816de263f53320",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-inner-global",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-inner-global.json",
+      "raw_report_sha256": "b31170badc9097f85cfc17bf4f909dafc3e1b83f4967ad137c76727ee1762e85",
+      "routes": [
+        {
+          "expanded_nodes": 549730,
+          "net": "+3V3_USB",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "9e53743271cf03d83dc1cc8f8d9395cb935e6ba08a8ba1fc71c0b595e895255f",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-lower-global-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-lower-global-reverse.json",
+      "raw_report_sha256": "f96ced4a944b9c0cadbc53db0482fda20dbb52ab0f25737691346823602341ed",
+      "routes": [
+        {
+          "expanded_nodes": 167,
+          "net": "+3V3_USB",
+          "rejected_reason": "physical_input_group_or_attached_copper_split",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "physical_input_group_or_attached_copper_split",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "20ea49eae8d8f943973d404afa0d1980808302b97a0e7d0cea816de263f53320",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-lower-global-in3",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-lower-global-in3.json",
+      "raw_report_sha256": "dd8aa5a025866315dd4df77a83f1cfd0beb85635ccfd8df6b2da4935c359b791",
+      "routes": [
+        {
+          "expanded_nodes": 519,
+          "net": "+3V3_USB",
+          "rejected_reason": "physical_input_group_or_attached_copper_split",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "physical_input_group_or_attached_copper_split",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "20ea49eae8d8f943973d404afa0d1980808302b97a0e7d0cea816de263f53320",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-battery-final",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-battery-final.json",
+      "raw_report_sha256": "a703f8455da82d66b02f1847b8937d6c1076ef154261e9d4364cc5cbfbe36f9a",
+      "routes": [
+        {
+          "expanded_nodes": 298354,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "C53",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "4825ca994395b8cbbc67febcbc6621e3570518566980de38778291dc072a3f64",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+BAT_PROTECTED_DRAFT"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-battery-final-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-battery-final-reverse.json",
+      "raw_report_sha256": "6ad92441a31d80025635ea38c00106ab0c07e5f0c0117ed12273e208f22c5732",
+      "routes": [
+        {
+          "expanded_nodes": 779606,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "C53",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "4825ca994395b8cbbc67febcbc6621e3570518566980de38778291dc072a3f64",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+BAT_PROTECTED_DRAFT"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-bottom",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-bottom.json",
+      "raw_report_sha256": "828dc83618ef67d656d0a08ac6ce9d0f60c288e3eb86f067dbb0f0c96c1a6fb9",
+      "routes": [
+        {
+          "expanded_nodes": 840,
+          "net": "+3V3_USB",
+          "rejected_reason": "physical_input_group_or_attached_copper_split",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "physical_input_group_or_attached_copper_split",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "3851d0d387a9c19d960589dd8db8d5f7f166c8dfb0e4a23c98a1ae838aba9ad7",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-bottom-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-bottom-reverse.json",
+      "raw_report_sha256": "5843d3eb0896b9ecfd6b5251e17c7d4e40e1bf5cf2b1609c3440d70f06a944e0",
+      "routes": [
+        {
+          "expanded_nodes": 775,
+          "net": "+3V3_USB",
+          "rejected_reason": "physical_input_group_or_attached_copper_split",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "physical_input_group_or_attached_copper_split",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "3851d0d387a9c19d960589dd8db8d5f7f166c8dfb0e4a23c98a1ae838aba9ad7",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-bottom-vertical",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-bottom-vertical.json",
+      "raw_report_sha256": "df8f942a72e9260dcb9f80d2263bc715d62944c2eee1f750db99ce39c09f4a0d",
+      "routes": [
+        {
+          "expanded_nodes": 548918,
+          "net": "+3V3_USB",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "ab935ffd7158b7d34c7513c4a3de0888ce4fa74afcd028bcd1a743ae20050c19",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-upper-global",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-upper-global.json",
+      "raw_report_sha256": "3f643908827221566ef16a98ec4750623298f36c060aa9994527c1151a6c70c4",
+      "routes": [
+        {
+          "expanded_nodes": 1206122,
+          "net": "+3V3_USB",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "0e9a8d34c370d35682f8251449d34df3e16f81a4365891e1b7c5fc2ede925e17",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-usb-upper-global-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-usb-upper-global-reverse.json",
+      "raw_report_sha256": "b11a022fc0fb77c760fb8742a30c2ec30d7702e578fb369c69df81d65421786e",
+      "routes": [
+        {
+          "expanded_nodes": 1978392,
+          "net": "+3V3_USB",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "C32",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "0e9a8d34c370d35682f8251449d34df3e16f81a4365891e1b7c5fc2ede925e17",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+3V3_USB"
+      ]
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-window-upper",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-window-upper.json",
+      "raw_report_sha256": "9ca13276bb630d64581ac8f0dfa9358c20e7bcd6cfeff691b3a52824b7802cda",
+      "routes": [
+        {
+          "expanded_nodes": 1498894,
+          "net": "DISPLAY_CLEAR_OK",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "COPPER",
+            "16bf5851-a9a3-5f5b-955e-929984d15652"
+          ]
+        }
+      ],
+      "search_tool_sha256": "8ec47799998a274297f15d0f1f38746ddbb8538f4f134623a9af9388bda63c63",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-window-upper-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-window-upper-reverse.json",
+      "raw_report_sha256": "802adfab2a2f36b720e64d867e48a6640398620f0fbb92faf70717367d6b82a3",
+      "routes": [
+        {
+          "expanded_nodes": 959920,
+          "net": "DISPLAY_CLEAR_OK",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "COPPER",
+            "16bf5851-a9a3-5f5b-955e-929984d15652"
+          ]
+        }
+      ],
+      "search_tool_sha256": "8ec47799998a274297f15d0f1f38746ddbb8538f4f134623a9af9388bda63c63",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-window-upper-fine",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-window-upper-fine.json",
+      "raw_report_sha256": "764a4d6e91c55fb4e6eecd01ef1f327677ca2f3e10a828c66c68d3f1fb9b25a8",
+      "routes": [
+        {
+          "expanded_nodes": 46508,
+          "net": "DISPLAY_CLEAR_OK",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "COPPER",
+            "16bf5851-a9a3-5f5b-955e-929984d15652"
+          ]
+        }
+      ],
+      "search_tool_sha256": "964437bcdb5cee1f6230956a6adbe906825b92ea77dd098d0309c0749cdd8e71",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-window-upper-fine-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-window-upper-fine-reverse.json",
+      "raw_report_sha256": "290f50fd05fe06c22b31f440872064e005ffb506cce768ed2c734e5efa2ad175",
+      "routes": [
+        {
+          "expanded_nodes": 57233,
+          "net": "DISPLAY_CLEAR_OK",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "COPPER",
+            "16bf5851-a9a3-5f5b-955e-929984d15652"
+          ]
+        }
+      ],
+      "search_tool_sha256": "964437bcdb5cee1f6230956a6adbe906825b92ea77dd098d0309c0749cdd8e71",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-window-lower",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-window-lower.json",
+      "raw_report_sha256": "68c1edde8d87766a7842be5f0c3d33903c64aedbdceb14f5e9eb6405af817b97",
+      "routes": [
+        {
+          "expanded_nodes": 1741787,
+          "net": "DISPLAY_CLEAR_OK",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "COPPER",
+            "16bf5851-a9a3-5f5b-955e-929984d15652"
+          ]
+        }
+      ],
+      "search_tool_sha256": "4a315433a5472da039672b1bb2baa5b1ba2a2636a462e5a061305fc19b65ef08",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-window-lower-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-window-lower-reverse.json",
+      "raw_report_sha256": "9b8b934adee3bfb8a4fdc270dfc24bda862d71b0ed587f57a454af43bc8b6b09",
+      "routes": [
+        {
+          "expanded_nodes": 850203,
+          "net": "DISPLAY_CLEAR_OK",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "COPPER",
+            "16bf5851-a9a3-5f5b-955e-929984d15652"
+          ]
+        }
+      ],
+      "search_tool_sha256": "4a315433a5472da039672b1bb2baa5b1ba2a2636a462e5a061305fc19b65ef08",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "gclk-in2",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/gclk-in2.json",
+      "raw_report_sha256": "73418d843346633ec676a61e694f2e7dac58073290a749acdaad2db500a38cf4",
+      "routes": [
+        {
+          "expanded_nodes": 81,
+          "net": "LED_GCLK",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "U1",
+            "29"
+          ]
+        }
+      ],
+      "search_tool_sha256": "02d316fbd758a010da68bf13427d6340c47dd9c2376bc212a8fbdcc6eb13c8fa",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "gclk-bottom-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/gclk-bottom-reverse.json",
+      "raw_report_sha256": "27f65b61245b0895eea60beeb5629a3b4db6f07a6e34722d7260921296623184",
+      "routes": [
+        {
+          "expanded_nodes": 2000001,
+          "net": "LED_GCLK",
+          "routed": false,
+          "search_outcome": "node_bound",
+          "source": [
+            "U1",
+            "29"
+          ]
+        }
+      ],
+      "search_tool_sha256": "02d316fbd758a010da68bf13427d6340c47dd9c2376bc212a8fbdcc6eb13c8fa",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "lat-in2",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/lat-in2.json",
+      "raw_report_sha256": "81df3d7f39ed44c843f0cfa575c9e810ed5be0c66f3038d7990a29ab4788e41d",
+      "routes": [
+        {
+          "expanded_nodes": 69,
+          "net": "LED_LAT",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "U1",
+            "27"
+          ]
+        }
+      ],
+      "search_tool_sha256": "02d316fbd758a010da68bf13427d6340c47dd9c2376bc212a8fbdcc6eb13c8fa",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "sclk-in2",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/sclk-in2.json",
+      "raw_report_sha256": "fe675395d74e41c49528acab621a8afc803c0093d429a3ea9fbb1df434636a22",
+      "routes": [
+        {
+          "expanded_nodes": 79,
+          "net": "LED_SCLK",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "U1",
+            "28"
+          ]
+        }
+      ],
+      "search_tool_sha256": "02d316fbd758a010da68bf13427d6340c47dd9c2376bc212a8fbdcc6eb13c8fa",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "seen-upper-in2",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/seen-upper-in2.json",
+      "raw_report_sha256": "f18b57f2e85dbf727f7d825bfe9a088868a4d7d98c030090d099fb7a6e222abc",
+      "routes": [
+        {
+          "expanded_nodes": 94594,
+          "net": "HEARTBEAT_SEEN",
+          "rejected_reason": "physical_input_group_or_attached_copper_split",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "PAIR04",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C47",
+                  "2",
+                  48575000,
+                  20350000
+                ],
+                [
+                  "R24",
+                  "2",
+                  69000000,
+                  13500000
+                ],
+                [
+                  "R89",
+                  "2",
+                  59865000,
+                  15500000
+                ],
+                [
+                  "R90",
+                  "2",
+                  60500000,
+                  16750000
+                ],
+                [
+                  "TH1",
+                  "2",
+                  53950000,
+                  16125000
+                ],
+                [
+                  "U39",
+                  "3",
+                  58365000,
+                  16000000
+                ]
+              ],
+              "net": "GND"
+            },
+            {
+              "anchor": [
+                "U39",
+                "5"
+              ],
+              "lost": [
+                [
+                  "C32",
+                  "1",
+                  89925000,
+                  10250000
+                ],
+                [
+                  "R78",
+                  "1",
+                  88046259,
+                  21500001
+                ],
+                [
+                  "U11",
+                  "5",
+                  97700000,
+                  5175000
+                ],
+                [
+                  "U17",
+                  "5",
+                  92200000,
+                  6625000
+                ],
+                [
+                  "U25",
+                  "5",
+                  99700000,
+                  10375000
+                ],
+                [
+                  "U29",
+                  "5",
+                  92200000,
+                  9925000
+                ],
+                [
+                  "U42",
+                  "5",
+                  92200000,
+                  14175000
+                ]
+              ],
+              "net": "+3V3_USB"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "physical_input_group_or_attached_copper_split",
+          "source": [
+            "U50",
+            "6"
+          ]
+        }
+      ],
+      "search_tool_sha256": "83e79cf459fb38e64a6048b34e1ea688344f3ae20267bdca51df4910fc6a359e",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "seen-upper-front-reverse",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/seen-upper-front-reverse.json",
+      "raw_report_sha256": "30d9ec4f5e897e15971bd308ba4411a42574aa02acf44612fe65e8361f68c9de",
+      "routes": [
+        {
+          "expanded_nodes": 1220904,
+          "net": "HEARTBEAT_SEEN",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "U50",
+            "6"
+          ]
+        }
+      ],
+      "search_tool_sha256": "83e79cf459fb38e64a6048b34e1ea688344f3ae20267bdca51df4910fc6a359e",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "seen-surface-forward",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/seen-surface-forward.json",
+      "raw_report_sha256": "b1a1026937ee87bd19cdbe3b2becac15e9345f4277fa50055f4558101f46e17d",
+      "routes": [
+        {
+          "expanded_nodes": 2000001,
+          "net": "HEARTBEAT_SEEN",
+          "routed": false,
+          "search_outcome": "node_bound",
+          "source": [
+            "U50",
+            "6"
+          ]
+        }
+      ],
+      "search_tool_sha256": "4f1c9c5c35aba10b500be294785702247dbcbb22a34106fb9ac166331dd10d65",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "seen-surface-length-forward",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/seen-surface-length-forward.json",
+      "raw_report_sha256": "5d7a2ee13924a0e490057a3c72759899a8171410498d7eadd75ff2227ad3aa76",
+      "routes": [
+        {
+          "expanded_nodes": 2000001,
+          "net": "HEARTBEAT_SEEN",
+          "routed": false,
+          "search_outcome": "node_bound",
+          "source": [
+            "U50",
+            "6"
+          ]
+        }
+      ],
+      "search_tool_sha256": "47460f267a2098f4add8c7551bc8209b5d7a693d2ea889583680834f67f75409",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": []
+    },
+    {
+      "complete_source_restored": false,
+      "fabrication_release_allowed": false,
+      "name": "clear-battery-inner-final",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "pcb_written": false,
+      "physical_opens": 9,
+      "raw_report": "hardware/coupon/rev-a/build/fixed-routing-9-discovery/clear-battery-inner-final.json",
+      "raw_report_sha256": "fa8a782e546e7a1fb558b7de64fbb462f56e6ef2be4b0ffc5d7c0bbba81db0d8",
+      "routes": [
+        {
+          "expanded_nodes": 472315,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "routed": false,
+          "search_outcome": "exhausted_grid",
+          "source": [
+            "C53",
+            "1"
+          ]
+        }
+      ],
+      "search_tool_sha256": "4825ca994395b8cbbc67febcbc6621e3570518566980de38778291dc072a3f64",
+      "selected": false,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+      "split_source_groups": [
+        "+BAT_PROTECTED_DRAFT"
+      ]
+    }
+  ]
+}

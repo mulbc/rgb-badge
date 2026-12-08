@@ -2049,3 +2049,15 @@ The unselected local protected-battery return comparison follows [ADR0427](decis
 The unselected upper local USB-plane crossover follows [ADR0428](decisions/0428-upper-local-usb-plane-crossover.md); full original-group/Cu preservation remains mandatory.
 
 The unselected proposed-only clear window exchange follows [ADR0429](decisions/0429-proposed-clear-window-upper-exchange.md); no original copper retirement is authorized.
+
+The unselected lower proposed-window comparison follows [ADR0430](decisions/0430-proposed-clear-window-lower-exchange.md); all original source copper remains immutable.
+
+The unselected fixed LED-clock continuation follows [ADR0431](decisions/0431-fixed-led-clock-continuation.md); timing and electrical qualification remain separate from CAD continuity.
+
+The unselected tiny U1 translation/access screen follows [ADR0432](decisions/0432-bounded-u1-clock-access-pose-screen.md); exact original Cu and every original connection remain mandatory.
+
+The unselected fixed heartbeat-seen endpoint comparison follows [ADR0433](decisions/0433-fixed-seen-endpoint-access.md); every source group/Cu must be preserved before an access input is accepted.
+
+The unselected surface-backbone comparison follows [ADR0434](decisions/0434-surface-backbone-seen-bridge.md); bounded plane legs never waive source group/Cu preservation.
+
+The unselected inner battery-return comparison follows [ADR0435](decisions/0435-inner-protected-battery-return-comparison.md); the restored USB and ground groups must remain intact.
