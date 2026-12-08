@@ -1,5 +1,16 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+ADR0426 compares bounded USB-supply returns on existing In4 contacts or
+supported upper/outer layers,at most20 mm/four new outer accesses/no new
+USB core for the outer comparison;the separate In2/In3 comparison retains
+the two-core ceiling from ADR0425. No original source/current/protection changes; all197 original
+groups/20245 Cu and complete8-open/native104/qualification gates remain.
+
+ADR0425 compares bounded same-net B ground/In2 USB restoration around only
+the rejected proposed clear path. No original Cu/part/profile,current or
+protection boundary changes. Ground-only9 opens is partial; complete8-open/
+all197 source groups/20245 Cu and every native/qualification gate remain.
+
 ADR0424 compares a bounded full supported-stack clear bridge from the restored
 endpoint input. New bridge ten outer/six offset-core bounds,ordinary rules,
 all original197 groups/20245 Cu/parts/profiles and complete8-open/native104/
@@ -2032,3 +2043,9 @@ frozen original producer ID permutation. Prove lossless raw-Cu/nonconductor
 equality before/after,rebuild three times and require exact parent bytes/
 all200 groups/nine empty integer XORs. The naive nonzero sliver is rejected;
 no geometry tolerance,filled-cache replacement or source retirement is allowed.
+
+The unselected local protected-battery return comparison follows [ADR0427](decisions/0427-local-protected-battery-return-after-usb-bridge.md); every original group/Cu and complete eight-open acceptance remain mandatory.
+
+The unselected upper local USB-plane crossover follows [ADR0428](decisions/0428-upper-local-usb-plane-crossover.md); full original-group/Cu preservation remains mandatory.
+
+The unselected proposed-only clear window exchange follows [ADR0429](decisions/0429-proposed-clear-window-upper-exchange.md); no original copper retirement is authorized.
