@@ -1,5 +1,24 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+ADR0420 compares only ignored front protected-battery return feasibility with
+30 mm/eight outer/two core bounds. Width/clearance/current/protection and
+all197 source groups/20245 Cu/full8-open/qualification gates remain unchanged.
+
+ADR0419 compares a bounded explicit same-net protected-battery return around
+only proposed access. No original Cu/part/profile or protection/current
+boundary changes. Restored9-open endpoint access is partial; all197 source
+groups/20245 Cu/zero orphans and complete8-open/full qualification gates remain.
+
+ADR0418 compares bounded actual-source-attached endpoint access macros before
+a front-only bridge, preserving every original197 group/20245 Cu and all
+parts/profiles/physical rules. Partial caps are not joins or dummy pads;
+complete8-open/native104 and every qualification/selection gate remain.
+
+ADR0417 extends bounded fixed-part ordinary searches to the selected9-open
+source, preserving all197 groups/all20245 attached Cu and483 exact parts.
+No original retirement/width exception/new through or centre microvia;
+complete8-open/full-source and all qualification/selection gates remain.
+
 ADR0416 selects the complete9-open heartbeat successor after all198 source
 groups/20072 attached Cu/483 parts, exact104, replay/inverse/fault/source/
 visual/contact checks pass. All original Cu/profiles and qualification/Gate A

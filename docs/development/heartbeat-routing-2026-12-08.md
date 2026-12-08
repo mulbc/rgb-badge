@@ -56,6 +56,10 @@ Ignored raw evidence: hardware/coupon/rev-a/build/heartbeat-routing/.
 Public gate: `./tools/check-heartbeat-routing.sh`. Machine checkpoint:
 mechanical/review/heartbeat-routing-checkpoint.json.
 
+Selected commit9be58f21ee95bc4dd2441cfa0391090cf79a839f passes
+[hosted validation48058400640](https://github.com/mulbc/rgb-badge/actions/runs/48058400640),
+verified against the exact selected head.
+
 Continue the nine remaining connections. These results establish CAD continuity
 only. The board is unbuilt. All541 historical centre-microvia, controlled
 stack/process, connector-fit, USB electrical/ESD/partial-power, analog/signal/
