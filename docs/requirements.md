@@ -1,5 +1,26 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+ADR0424 compares a bounded full supported-stack clear bridge from the restored
+endpoint input. New bridge ten outer/six offset-core bounds,ordinary rules,
+all original197 groups/20245 Cu/parts/profiles and complete8-open/native104/
+contact/replay/inverse/fault/source/visual/qualification gates remain.
+
+ADR0423 compares supported In2-only or F/In1/In2 clear bridging from the
+source-preserving endpoint input, with exact new-access/length bounds and
+canonical target metadata. Every original group/Cu/part/profile and all
+8-open/native104/contact/replay/inverse/fault/source/visual/qualification
+requirements remain; no current/protection or fabrication hold changes.
+
+ADR0422 compares only a bounded F/In1 clear bridge over the exhausted F-only
+graph: two new supported outer accesses,15 mm new In1 signal,ordinary rules.
+All original197 groups/20245 Cu/parts/profiles and full8-open/native104/
+contact/replay/inverse/fault/source/visual/qualification gates remain.
+
+ADR0421 freezes the complete source-preserving9-open endpoint access only as
+RAM input to a front-only clear-signal bridge. All197 original groups/20245
+Cu/parts/profiles/faces must survive before searching; complete8-open/native104
+and every contact/replay/inverse/fault/source/visual/qualification gate remains.
+
 ADR0420 compares only ignored front protected-battery return feasibility with
 30 mm/eight outer/two core bounds. Width/clearance/current/protection and
 all197 source groups/20245 Cu/full8-open/qualification gates remain unchanged.
