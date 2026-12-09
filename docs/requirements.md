@@ -2061,3 +2061,5 @@ The unselected fixed heartbeat-seen endpoint comparison follows [ADR0433](decisi
 The unselected surface-backbone comparison follows [ADR0434](decisions/0434-surface-backbone-seen-bridge.md); bounded plane legs never waive source group/Cu preservation.
 
 The unselected inner battery-return comparison follows [ADR0435](decisions/0435-inner-protected-battery-return-comparison.md); the restored USB and ground groups must remain intact.
+
+The coupled column/LAT continuation from nine opens follows [ADR0436](decisions/0436-resume-coupled-column-latch-from-nine.md) and the exact single-item exception in ADR0383; all197 original pad groups and20244 other source Cu must be preserved.
