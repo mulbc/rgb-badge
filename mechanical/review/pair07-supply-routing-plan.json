@@ -1,0 +1,110 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "source_sha256": "8ca8973d57861df767efb6a6074d0f5d1b93e22daf4ccf5e9e859211998fb78d",
+  "profiles": {
+    ".kicad_pro": "1141b004ecffd1e7e8e0c30cf21aeae7ce6381093df674998133d226ab9c27fb",
+    ".kicad_dru": "80c92b0cdef868dd0ef0037aa2f63d1266f709a2dd0326094735c75ffbd31a2e"
+  },
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "expected_native_opens": 19,
+  "expected_physical_opens": 19,
+  "expected_main_vled_pads": 41,
+  "expected_main_ground_pads": 197,
+  "expected_main_usb_pads": 32,
+  "expected_original_groups_preserved": 208,
+  "expected_source_copper": 19475,
+  "expected_copper_items": 19478,
+  "expected_historical_unsupported_centre_microvias": 550,
+  "poses": {},
+  "retired_copper": [],
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "VLED",
+        74825000,
+        15650000,
+        74675000,
+        15550000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null,
+      "uuid": "78a57bf6-9e2d-576c-9487-021ac204058e"
+    },
+    {
+      "signature": [
+        "via",
+        "VLED",
+        74675000,
+        15550000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1,
+      "uuid": "fc90a8d5-cfd3-5f1f-bcf7-f27c4f986c19"
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        74675000,
+        15550000,
+        74250000,
+        15200000,
+        "In4.Cu",
+        200000
+      ],
+      "via_type": null,
+      "uuid": "13f946c1-ccbf-52c9-92f2-a1c244fdb09d"
+    }
+  ],
+  "original_contacts": [
+    {
+      "added_uuid": "13f946c1-ccbf-52c9-92f2-a1c244fdb09d",
+      "source_uuid": "8be331c7-f887-5450-97ec-4768266581bf",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "13f946c1-ccbf-52c9-92f2-a1c244fdb09d",
+      "source_uuid": "cb09880a-df02-52d1-8a88-29dd8f383c11",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "78a57bf6-9e2d-576c-9487-021ac204058e",
+      "source_uuid": "8db33706-dfe1-58d6-b9a3-41f7a0041eb5",
+      "layer": "B.Cu",
+      "pad": [
+        "PAIR07",
+        "4"
+      ]
+    },
+    {
+      "added_uuid": "fc90a8d5-cfd3-5f1f-bcf7-f27c4f986c19",
+      "source_uuid": "8db33706-dfe1-58d6-b9a3-41f7a0041eb5",
+      "layer": "B.Cu",
+      "pad": [
+        "PAIR07",
+        "4"
+      ]
+    }
+  ],
+  "route": {
+    "source_pad_uuid": "8db33706-dfe1-58d6-b9a3-41f7a0041eb5",
+    "goal_witness_uuid": "cb09880a-df02-52d1-8a88-29dd8f383c11",
+    "conductor_mm": 0.7308454524118304,
+    "native_opens": 19,
+    "physical_opens": 19,
+    "prior_groups_preserved": 208,
+    "retained_attached_source_copper": 19475,
+    "main_ground_pads": 197,
+    "main_vled_pads": 41,
+    "main_usb_pads": 32,
+    "orphan_copper": 0
+  }
+}

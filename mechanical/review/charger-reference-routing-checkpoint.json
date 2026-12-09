@@ -1,0 +1,124 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "added_copper": 107,
+  "added_track_length_mm": 35.149512053958865,
+  "application_pads": 47,
+  "board_sha256": "88baa513344070a03a8d993b23ac318a14b6916b3f5b3f6002bf82be1e5788a7",
+  "charger_reference_pads": 3,
+  "copper_items": 19268,
+  "current_groups": 201,
+  "drc_sha256": "787d6c543b4b8b4bc09bb98e7bcf62a138f369c902b35ec4f7a71f3f25122a81",
+  "exact_nonconductor_declarations": true,
+  "exact_part_inventory": 483,
+  "fabrication_release_allowed": false,
+  "gauge_pads": 2,
+  "historical_unsupported_centre_microvias": 541,
+  "hole_audit": {
+    "aligned_adjacent_stacks": [],
+    "disjoint_supported_close_pairs": [],
+    "fabrication_qualified": false,
+    "minimum_unchanged_hole_clearance_mm": 0.25,
+    "other_close_pairs": 0
+  },
+  "intrinsic_findings": 104,
+  "inverse_all202_groups_equal": true,
+  "inverse_exact104": true,
+  "inverse_exact_integer_fill_xor_empty": [
+    "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e",
+    "566adf1a-30fb-5b01-a217-ee87a01be9a9",
+    "5bba12ef-077c-5854-bc36-f3c0f0aec6c2",
+    "de293b84-4ac9-56e5-adda-363e58b4a9d2",
+    "52361cb6-e447-5a7a-8fab-433f1b57c9c9",
+    "c682ee16-0992-5842-bc59-f74f9def9083",
+    "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a",
+    "626b02a6-8846-59f7-b7df-a75c78241fe0",
+    "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+  ],
+  "inverse_hashes": [
+    "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+    "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+    "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709"
+  ],
+  "inverse_parent_bytes_equal": true,
+  "main_ground_pads": 197,
+  "main_usb_pads": 33,
+  "main_vled_pads": 42,
+  "native_opens": 13,
+  "nets": 188,
+  "new_copper_clearance": {
+    "checked_new_conductors_and_moved_pads": 107,
+    "numerical_collision_threshold_iu": 199990,
+    "ordinary_clearance_mm": 0.2
+  },
+  "orphan_copper": 0,
+  "physical_opens": 13,
+  "plan_sha256": "42ce57aea113ff962e5d2f426b574cc40a6f8ee7cb1ca199cb73046291202c3f",
+  "prior_groups_preserved": 202,
+  "retained_attached_source_copper": 19161,
+  "retired_copper": 0,
+  "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+  "status": "PASS_CAD_CONTINUITY_ONLY",
+  "unchanged_source_profiles": true,
+  "date": "2026-12-03",
+  "prototype_stable_refills": 3,
+  "independent_replays": [
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/replay-a.kicad_pcb",
+      "sha256": "88baa513344070a03a8d993b23ac318a14b6916b3f5b3f6002bf82be1e5788a7",
+      "stable_refills": 3
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/replay-b.kicad_pcb",
+      "sha256": "88baa513344070a03a8d993b23ac318a14b6916b3f5b3f6002bf82be1e5788a7",
+      "stable_refills": 3
+    }
+  ],
+  "fault_rejections": 39,
+  "hole_controls": 8,
+  "actual_same_span_microvia_hole_control": true,
+  "actual_native_disconnections": 7,
+  "all_controls": 48,
+  "portable_source_commands": 56,
+  "visual_review_panels": 12,
+  "visual_review_pass": true,
+  "evidence": [
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/current-audit.json",
+      "sha256": "0919fdc82cc10e719b2b6187af6e17c2f78353c89d839e8736612d10185fa5a9"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/current-drc.json",
+      "sha256": "787d6c543b4b8b4bc09bb98e7bcf62a138f369c902b35ec4f7a71f3f25122a81"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/faults/results.json",
+      "sha256": "e2aa78b9e5f9bffeab7ff63df9a6d9247530f9f1c2e77f08a5be68a61763670f"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/source-checks.json",
+      "sha256": "82a68f405446a0029efa7a32e4011bfbf66490ab5be0302e36e8eca1857e5a3d"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/visual-review-manifest.json",
+      "sha256": "dce34d6801c9f6edaa843bce8a197e4f6fa4cae3cba138c1077fdeeab7c5aabe"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/discovery-check.log",
+      "sha256": "456bf469e678aead41808b1431c1a62a4d5a4d3ada97beaec59912bc52b63e02"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/canonical-check.log",
+      "sha256": "5e2e7d16933196e310c774fb0c73c56b244a843d09f2bd2005868ce8dd2242fe"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/charger-reference-routing/pin-map.log",
+      "sha256": "4852d5a8908262a81a2c81efda4570d0e16d8164cf13e1fc28c99bacc1e95de4"
+    }
+  ],
+  "direct_canonical_native_check_pass": true,
+  "hosted_checks": {
+    "commit": "ca96f145e3155c3caf933a542763412a16a99244",
+    "url": "https://github.com/mulbc/rgb-badge/actions/runs/47171040134",
+    "conclusion": "success"
+  }
+}

@@ -1,0 +1,897 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-03",
+  "source_sha256": "fc72f7fa113a17587079bb4246e469127f5deba2f77c2e63c0662c7f3e4a2694",
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "poses": {},
+  "retired_copper": [],
+  "added_copper": [
+    {
+      "uuid": "a1ed6be6-7012-5e1e-927c-1a92278aacdd",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56885000,
+        15500000,
+        56485000,
+        15500000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "d30c2d56-b198-5f66-8aa8-bbd67dace75c",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56485000,
+        15500000,
+        56310000,
+        15675000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "09e8f3d5-a79e-5df6-a81d-7f90dc1401e7",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56310000,
+        15675000,
+        56310000,
+        15700000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "4ada41c3-d66b-5b80-b8f6-9cdcfb5d9ccb",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56310000,
+        15700000,
+        56260000,
+        15750000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "8ece170e-3c18-5172-96f6-cb44f33b36b7",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56260000,
+        15750000,
+        56260000,
+        15800000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "04f1d9fc-aeff-5397-8892-e11b91a4adf9",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56260000,
+        15800000,
+        56235000,
+        15825000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "066dfd59-acf8-540e-b3b8-0bbca540737d",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56235000,
+        15825000,
+        56235000,
+        16250000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "6a1980f2-2f89-508a-b249-f440c61b5702",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56235000,
+        16250000,
+        56385000,
+        16400000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "c4e5bced-2206-560f-91ed-501458150b7a",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56385000,
+        16400000,
+        56410000,
+        16400000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "eeb6faac-d60f-513f-a207-8eb34a76039b",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56410000,
+        16400000,
+        56435000,
+        16425000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "e29fb447-66b4-5eaf-8efa-01d46228c295",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56435000,
+        16425000,
+        56460000,
+        16425000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "679848d8-6774-5a30-9176-50b536b3b59d",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56460000,
+        16425000,
+        56485000,
+        16450000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "bdb92d74-84e0-585e-9fc0-f709c087b295",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56485000,
+        16450000,
+        56910000,
+        16450000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "0d367c6f-c014-5602-8b82-2763f56c1832",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56910000,
+        16450000,
+        57810000,
+        17350000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "7a39596e-61a7-5c85-add7-a43262d5599a",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57810000,
+        17350000,
+        57810000,
+        17375000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "ae0bd17a-a148-5f51-98ba-2002208f4132",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57810000,
+        17375000,
+        57860000,
+        17425000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "4d52a02c-03d9-57af-afa0-fd344bc44919",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57860000,
+        17425000,
+        57860000,
+        17450000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "679c2a4f-ec2e-5a44-8129-140e520a70f7",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57860000,
+        17450000,
+        57885000,
+        17475000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "863287fe-d04c-5fe0-8824-a23afa82e9cf",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57885000,
+        17475000,
+        57885000,
+        17525000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "c395948a-275e-526c-af93-d574669b2bd5",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57885000,
+        17525000,
+        57910000,
+        17550000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "3b93dc25-773a-5423-af7b-bf0645510c33",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57910000,
+        17550000,
+        57910000,
+        17675000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "af1d28cf-2917-567b-812c-cfdf326ec777",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57910000,
+        17675000,
+        57935000,
+        17700000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "4c0ba506-3c80-564a-9bc4-a9ac4070541c",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57935000,
+        17700000,
+        57950000,
+        17700000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "a456f057-a10e-567f-aa12-ab7c0b0ca438",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        57950000,
+        17700000,
+        58400000,
+        17700000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "148b9688-5253-506a-8021-c1c5af9e15b3",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        58400000,
+        17700000,
+        58450000,
+        17750000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "c27b5a67-7756-50b5-82bd-4e8dcd641490",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        58450000,
+        17750000,
+        59375000,
+        17750000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "d7999ebe-30a6-520e-9754-c926d998b58b",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59375000,
+        17750000,
+        59525000,
+        17900000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "e33961d7-3fe4-5f1c-a9c6-696b995e19d8",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59525000,
+        17900000,
+        59550000,
+        17900000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "9970f078-3dfc-5bb4-ac7a-ccc9407a818b",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59550000,
+        17900000,
+        59400000,
+        17750000,
+        "In2.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "36599e72-f80e-5678-9537-c536449ba678",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59400000,
+        17750000,
+        59400000,
+        14175000,
+        "In2.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "81a39faa-a82c-5081-88fd-a8880183ae84",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59400000,
+        14175000,
+        59375000,
+        14150000,
+        "In2.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "d636b78e-a6fc-5af4-88a5-29cb6a1ae39d",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59375000,
+        14150000,
+        59375000,
+        14125000,
+        "In2.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "1991546d-4b03-5164-be69-cb0c6dbd2d43",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59375000,
+        14125000,
+        59350000,
+        14100000,
+        "In2.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "c340a518-4314-585f-a4f6-9bee7223cf9d",
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59350000,
+        14100000,
+        59250000,
+        13900000,
+        "In2.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "07264fdb-6962-5f72-9e79-8d3f8b7c30df",
+      "signature": [
+        "via",
+        "+3V3_USB",
+        57950000,
+        17700000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1
+    },
+    {
+      "uuid": "e4fbd4bf-754d-5266-add4-f03e253d4ef4",
+      "signature": [
+        "via",
+        "+3V3_USB",
+        57950000,
+        17700000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1
+    },
+    {
+      "uuid": "c4bbc1e2-cb65-564c-805f-2820ac849682",
+      "signature": [
+        "via",
+        "+3V3_USB",
+        59550000,
+        17900000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "via_type": 3
+    }
+  ],
+  "profiles": {
+    ".kicad_pro": "1141b004ecffd1e7e8e0c30cf21aeae7ce6381093df674998133d226ab9c27fb",
+    ".kicad_dru": "80c92b0cdef868dd0ef0037aa2f63d1266f709a2dd0326094735c75ffbd31a2e"
+  },
+  "expected_native_opens": 14,
+  "expected_physical_opens": 14,
+  "expected_original_groups_preserved": 203,
+  "expected_retained_attached_source_copper": 19124,
+  "expected_copper_items": 19161,
+  "conductor_mm": 9.490257227199532,
+  "source_pad_uuid": "1a962084-ebf2-5cfc-9ee7-0477e357aab3",
+  "goal_source_copper_uuid": "86d411d2-90b1-5b32-9e91-a64bf89c470f",
+  "outer_stack_position_iu": [
+    57950000,
+    17700000
+  ],
+  "mechanical_core_position_iu": [
+    59550000,
+    17900000
+  ],
+  "ram_validation": {
+    "conductor_length_mm": 9.490257227199532,
+    "source_entry_iu": [
+      57950000,
+      17700000
+    ],
+    "return_entry_iu": [
+      59550000,
+      17900000
+    ],
+    "source_port_uuid": "1a962084-ebf2-5cfc-9ee7-0477e357aab3",
+    "goal_port_uuid": "86d411d2-90b1-5b32-9e91-a64bf89c470f",
+    "hole_audit": {
+      "disjoint_supported_close_pairs": [
+        {
+          "uuids": [
+            "6b9c7c96-ac37-556d-9ef3-843add121391",
+            "c4bbc1e2-cb65-564c-805f-2820ac849682"
+          ],
+          "first_uuid": "c4bbc1e2-cb65-564c-805f-2820ac849682",
+          "first_span": [
+            "In2.Cu",
+            "In3.Cu"
+          ],
+          "second_span": [
+            "F.Cu",
+            "In1.Cu"
+          ],
+          "first_position_iu": [
+            59550000,
+            17900000
+          ],
+          "second_position_iu": [
+            59475000,
+            17625000
+          ]
+        }
+      ],
+      "aligned_adjacent_stacks": [
+        {
+          "uuids": [
+            "07264fdb-6962-5f72-9e79-8d3f8b7c30df",
+            "e4fbd4bf-754d-5266-add4-f03e253d4ef4"
+          ],
+          "first_uuid": "e4fbd4bf-754d-5266-add4-f03e253d4ef4",
+          "first_span": [
+            "In3.Cu",
+            "In4.Cu"
+          ],
+          "second_span": [
+            "In4.Cu",
+            "B.Cu"
+          ],
+          "first_position_iu": [
+            57950000,
+            17700000
+          ],
+          "second_position_iu": [
+            57950000,
+            17700000
+          ]
+        }
+      ],
+      "other_close_pairs": 0,
+      "minimum_unchanged_hole_clearance_mm": 0.25,
+      "fabrication_qualified": false
+    },
+    "native_opens": 14,
+    "physical_opens": 14,
+    "split_groups": [],
+    "unattached_source_copper": [],
+    "orphans": [],
+    "main_usb_pads": 33,
+    "new_copper_clearance": {
+      "checked_new_conductors_and_moved_pads": 37,
+      "ordinary_clearance_mm": 0.2,
+      "numerical_collision_threshold_iu": 199990
+    },
+    "complete_restoration": true
+  },
+  "discovery_evidence": [
+    {
+      "name": "fixed-bottom-supply",
+      "path": "hardware/coupon/rev-a/build/u39-supply-discovery/fixed-bottom-supply.json",
+      "sha256": "2a41bc472746be21d13e07e0d7b44fe454a8fabe15df93f0438dd46d6933aa7f",
+      "result": {
+        "source_sha256": "fc72f7fa113a17587079bb4246e469127f5deba2f77c2e63c0662c7f3e4a2694",
+        "reports": [
+          {
+            "expanded": 11203,
+            "outcome": "bounded_graph_exhausted"
+          }
+        ],
+        "path": null,
+        "selected": false,
+        "pcb_written": false,
+        "fabrication_release_allowed": false
+      },
+      "route_found": false
+    },
+    {
+      "name": "supported-lower-supply",
+      "path": "hardware/coupon/rev-a/build/u39-supply-discovery/supported-lower-supply.json",
+      "sha256": "f582a372b0c6d902aad8a23c887a6e1c5c303a34d0687929eb5a622fb534c0fd",
+      "result": {
+        "source_sha256": "fc72f7fa113a17587079bb4246e469127f5deba2f77c2e63c0662c7f3e4a2694",
+        "expanded_nodes": 11230,
+        "edge_checks": 46223,
+        "via_candidates": 21748,
+        "via_copper_failures": 21724,
+        "hole_failures": 0,
+        "clear_vias": 24,
+        "outcome": "bounded_graph_exhausted",
+        "read_only": true,
+        "selected": false,
+        "fabrication_release_allowed": false
+      },
+      "route_found": false
+    },
+    {
+      "name": "lower-stack-supply",
+      "path": "hardware/coupon/rev-a/build/u39-supply-discovery/lower-stack-supply.json",
+      "sha256": "96d1f9ec31f10c12cd15a60f4e7236a9edbc1dce9683ed603928e524dda7b7b2",
+      "result": {
+        "source_sha256": "fc72f7fa113a17587079bb4246e469127f5deba2f77c2e63c0662c7f3e4a2694",
+        "expanded": 10803,
+        "captures": 21748,
+        "upper_cu_failures": 17,
+        "hole_failures": 0,
+        "plane_misses": 7,
+        "selected": false,
+        "pcb_written": false,
+        "fabrication_release_allowed": false
+      },
+      "route_found": false
+    },
+    {
+      "name": "inner-plane-supply",
+      "path": "hardware/coupon/rev-a/build/u39-supply-discovery/inner-plane-supply.json",
+      "sha256": "6883edcaf41bb07242148ec06e0849bb7c92e80fce8df57afbaf5d2f1af96983",
+      "result": {
+        "source_sha256": "fc72f7fa113a17587079bb4246e469127f5deba2f77c2e63c0662c7f3e4a2694",
+        "expanded": 10803,
+        "captures": 21748,
+        "upper_cu_failures": 17,
+        "hole_failures": 0,
+        "plane_misses": 7,
+        "inner_expanded": 14885,
+        "inner_reports": [
+          {
+            "position_iu": [
+              56875000,
+              17650000
+            ],
+            "expanded": 2133,
+            "found": false
+          },
+          {
+            "position_iu": [
+              56885000,
+              17650000
+            ],
+            "expanded": 2110,
+            "found": false
+          },
+          {
+            "position_iu": [
+              56900000,
+              17650000
+            ],
+            "expanded": 2133,
+            "found": false
+          },
+          {
+            "position_iu": [
+              56910000,
+              17650000
+            ],
+            "expanded": 2110,
+            "found": false
+          },
+          {
+            "position_iu": [
+              56925000,
+              17650000
+            ],
+            "expanded": 2133,
+            "found": false
+          },
+          {
+            "position_iu": [
+              56900000,
+              17675000
+            ],
+            "expanded": 2133,
+            "found": false
+          },
+          {
+            "position_iu": [
+              57950000,
+              17700000
+            ],
+            "expanded": 2133,
+            "found": false
+          }
+        ],
+        "selected": false,
+        "pcb_written": false,
+        "fabrication_release_allowed": false
+      },
+      "route_found": false
+    },
+    {
+      "name": "inner-bridge-supply",
+      "path": "hardware/coupon/rev-a/build/u39-supply-discovery/inner-bridge-supply.json",
+      "sha256": "4ea4e679f958fb1d028ef2327ed8b0a9691503ad6b1ff5223fcc95bb431b9fc3",
+      "result": {
+        "source_sha256": "fc72f7fa113a17587079bb4246e469127f5deba2f77c2e63c0662c7f3e4a2694",
+        "reverse_b_expanded": 15927,
+        "inner_expanded": 4243,
+        "return_captures": 0,
+        "source_entries": [
+          [
+            56875000,
+            17650000
+          ],
+          [
+            56885000,
+            17650000
+          ],
+          [
+            56900000,
+            17650000
+          ],
+          [
+            56910000,
+            17650000
+          ],
+          [
+            56925000,
+            17650000
+          ],
+          [
+            56900000,
+            17675000
+          ],
+          [
+            57950000,
+            17700000
+          ]
+        ],
+        "selected": false,
+        "pcb_written": false,
+        "fabrication_release_allowed": false
+      },
+      "route_found": false
+    },
+    {
+      "name": "all-port-inner-bridge-supply",
+      "path": "hardware/coupon/rev-a/build/u39-supply-discovery/all-port-inner-bridge-supply.json",
+      "sha256": "4ea4e679f958fb1d028ef2327ed8b0a9691503ad6b1ff5223fcc95bb431b9fc3",
+      "result": {
+        "source_sha256": "fc72f7fa113a17587079bb4246e469127f5deba2f77c2e63c0662c7f3e4a2694",
+        "reverse_b_expanded": 15927,
+        "inner_expanded": 4243,
+        "return_captures": 0,
+        "source_entries": [
+          [
+            56875000,
+            17650000
+          ],
+          [
+            56885000,
+            17650000
+          ],
+          [
+            56900000,
+            17650000
+          ],
+          [
+            56910000,
+            17650000
+          ],
+          [
+            56925000,
+            17650000
+          ],
+          [
+            56900000,
+            17675000
+          ],
+          [
+            57950000,
+            17700000
+          ]
+        ],
+        "selected": false,
+        "pcb_written": false,
+        "fabrication_release_allowed": false
+      },
+      "route_found": false
+    },
+    {
+      "name": "offset-core-supply",
+      "path": "hardware/coupon/rev-a/build/u39-supply-discovery/offset-core-supply.json",
+      "sha256": "da7344f59763173d47b3a0e3204903c027c307de026db2b0505b73031140e249",
+      "result": {
+        "source_sha256": "fc72f7fa113a17587079bb4246e469127f5deba2f77c2e63c0662c7f3e4a2694",
+        "reverse_b_expanded": 4792,
+        "inner_expanded": 2956,
+        "return_captures": 103,
+        "source_entries": [
+          [
+            56875000,
+            17650000
+          ],
+          [
+            56885000,
+            17650000
+          ],
+          [
+            56900000,
+            17650000
+          ],
+          [
+            56910000,
+            17650000
+          ],
+          [
+            56925000,
+            17650000
+          ],
+          [
+            56900000,
+            17675000
+          ],
+          [
+            57950000,
+            17700000
+          ]
+        ],
+        "selected": false,
+        "pcb_written": false,
+        "fabrication_release_allowed": false
+      },
+      "route_found": true
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "actual_original_contacts": 2,
+  "actual_plane_contacts": [],
+  "added_copper": 173,
+  "added_track_length_mm": 109.48084512430158,
+  "application_pads": 47,
+  "board": "hardware/coupon/rev-a/staging/led-heartbeat-routing-trial-114mm.kicad_pcb",
+  "board_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "cc1_pads": 3,
+  "cc2_pads": 3,
+  "charger_reference_pads": 3,
+  "copper_items": 20245,
+  "current_groups": 197,
+  "date": "2026-12-08",
+  "drc_sha256": "831268330dc44f383a8771a69326beda769d6455213d1d5abd68f380ae55b03d",
+  "evidence_root": "hardware/coupon/rev-a/build/heartbeat-routing",
+  "exact_local_neck_mm": 0.5,
+  "exact_nonconductor_declarations": true,
+  "exact_part_inventory": 483,
+  "fabrication_release_allowed": false,
+  "fault_and_drill_controls": 55,
+  "full_capture_clearance": {
+    "clearance_mm": 0.2,
+    "full_designed_vias": 28,
+    "unused_pad_flashing_not_a_clearance_exception": true
+  },
+  "gauge_pads": 2,
+  "ground_in2_faces": {
+    "50575000,9600000": [
+      0
+    ],
+    "51900000,10100000": [
+      11
+    ]
+  },
+  "heartbeat_pads": 4,
+  "heartbeat_track_length_mm": 109.48084512430158,
+  "historical_unsupported_centre_microvias": 541,
+  "hole_audit": {
+    "aligned_adjacent_stacks": [
+      {
+        "first_position_iu": [
+          109300000,
+          26550000
+        ],
+        "first_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "first_uuid": "a88d4684-0f42-5b27-b3a9-0bf639feb51a",
+        "second_position_iu": [
+          109300000,
+          26550000
+        ],
+        "second_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "uuids": [
+          "046ab84d-891e-5cae-96f1-7a2f6b12d5de",
+          "a88d4684-0f42-5b27-b3a9-0bf639feb51a"
+        ]
+      },
+      {
+        "first_position_iu": [
+          110000000,
+          27250000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "fb4525a1-3f20-5988-90e0-1f159895abc5",
+        "second_position_iu": [
+          110000000,
+          27250000
+        ],
+        "second_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuids": [
+          "05ca6a2a-09c7-5f7a-802c-1541a18fcda5",
+          "fb4525a1-3f20-5988-90e0-1f159895abc5"
+        ]
+      },
+      {
+        "first_position_iu": [
+          32350000,
+          17400000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "a0a3c919-4339-5d6b-84de-e9a87aae0daa",
+        "second_position_iu": [
+          32350000,
+          17400000
+        ],
+        "second_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuids": [
+          "a0a3c919-4339-5d6b-84de-e9a87aae0daa",
+          "fa6100af-61f6-5a84-b7bf-356357cfb774"
+        ]
+      }
+    ],
+    "disjoint_supported_close_pairs": [
+      {
+        "first_position_iu": [
+          60750000,
+          26200000
+        ],
+        "first_span": [
+          "In2.Cu",
+          "In3.Cu"
+        ],
+        "first_uuid": "db9b2f0d-d098-5472-bdc0-748525d86c5d",
+        "second_position_iu": [
+          60875000,
+          26574999
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "a80c20c7-24a9-5b60-868b-ae765bbb20de",
+          "db9b2f0d-d098-5472-bdc0-748525d86c5d"
+        ]
+      },
+      {
+        "first_position_iu": [
+          109300000,
+          26550000
+        ],
+        "first_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "first_uuid": "a88d4684-0f42-5b27-b3a9-0bf639feb51a",
+        "second_position_iu": [
+          109000000,
+          26650000
+        ],
+        "second_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "uuids": [
+          "0b3d5668-aeb8-594e-8990-2b0fe8bba976",
+          "a88d4684-0f42-5b27-b3a9-0bf639feb51a"
+        ]
+      },
+      {
+        "first_position_iu": [
+          109300000,
+          26550000
+        ],
+        "first_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "first_uuid": "a88d4684-0f42-5b27-b3a9-0bf639feb51a",
+        "second_position_iu": [
+          109000000,
+          26650000
+        ],
+        "second_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuids": [
+          "a88d4684-0f42-5b27-b3a9-0bf639feb51a",
+          "cbcb2fd1-4418-5bb7-94e3-83ac547ce1f8"
+        ]
+      },
+      {
+        "first_position_iu": [
+          109300000,
+          26550000
+        ],
+        "first_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "first_uuid": "046ab84d-891e-5cae-96f1-7a2f6b12d5de",
+        "second_position_iu": [
+          109000000,
+          26650000
+        ],
+        "second_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "uuids": [
+          "046ab84d-891e-5cae-96f1-7a2f6b12d5de",
+          "0b3d5668-aeb8-594e-8990-2b0fe8bba976"
+        ]
+      },
+      {
+        "first_position_iu": [
+          109300000,
+          26550000
+        ],
+        "first_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "first_uuid": "046ab84d-891e-5cae-96f1-7a2f6b12d5de",
+        "second_position_iu": [
+          109000000,
+          26650000
+        ],
+        "second_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuids": [
+          "046ab84d-891e-5cae-96f1-7a2f6b12d5de",
+          "cbcb2fd1-4418-5bb7-94e3-83ac547ce1f8"
+        ]
+      },
+      {
+        "first_position_iu": [
+          45200000,
+          24950000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "e59274b6-04a9-584b-8ab7-3355e19faa94",
+        "second_position_iu": [
+          45300000,
+          25000000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "286c64cd-af3e-5f9b-a054-a6de052e80ac",
+          "e59274b6-04a9-584b-8ab7-3355e19faa94"
+        ]
+      },
+      {
+        "first_position_iu": [
+          45200000,
+          24950000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "e59274b6-04a9-584b-8ab7-3355e19faa94",
+        "second_position_iu": [
+          45300000,
+          25000000
+        ],
+        "second_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "uuids": [
+          "b977888f-9984-5e78-a73e-7cadd341f030",
+          "e59274b6-04a9-584b-8ab7-3355e19faa94"
+        ]
+      },
+      {
+        "first_position_iu": [
+          96050000,
+          17200000
+        ],
+        "first_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "first_uuid": "f6fa96fc-4883-5d12-9e80-6eb55901f355",
+        "second_position_iu": [
+          96200000,
+          17050000
+        ],
+        "second_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuids": [
+          "969f55ba-fa7e-5c0b-aacb-035abfb60632",
+          "f6fa96fc-4883-5d12-9e80-6eb55901f355"
+        ]
+      }
+    ],
+    "fabrication_qualified": false,
+    "minimum_unchanged_hole_clearance_mm": 0.25,
+    "other_close_pairs": 0
+  },
+  "independent_replays": 2,
+  "intrinsic_findings": 104,
+  "inverse_all198_groups_equal": true,
+  "inverse_exact104": true,
+  "inverse_exact_integer_fill_xor_empty": [
+    "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e",
+    "566adf1a-30fb-5b01-a217-ee87a01be9a9",
+    "5bba12ef-077c-5854-bc36-f3c0f0aec6c2",
+    "de293b84-4ac9-56e5-adda-363e58b4a9d2",
+    "52361cb6-e447-5a7a-8fab-433f1b57c9c9",
+    "c682ee16-0992-5842-bc59-f74f9def9083",
+    "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a",
+    "626b02a6-8846-59f7-b7df-a75c78241fe0",
+    "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+  ],
+  "inverse_hashes": [
+    "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+    "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+    "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c"
+  ],
+  "inverse_native_order_reconstructed": true,
+  "inverse_native_order_refill_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+  "inverse_native_order_sha256": "624b676d5fa0d51af069f082f284b3f335f552879663051799b7cd3278fb4263",
+  "inverse_parent_bytes_equal": true,
+  "inverse_raw_parent_bytes_equal": true,
+  "inverse_raw_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+  "inverse_raw_stable": true,
+  "main_ground_pads": 197,
+  "main_usb_pads": 33,
+  "main_vled_pads": 42,
+  "native_opens": 9,
+  "nets": 188,
+  "new_copper_clearance": {
+    "checked_new_conductors_and_moved_pads": 173,
+    "numerical_collision_threshold_iu": 199990,
+    "ordinary_clearance_mm": 0.2
+  },
+  "new_mechanical_cores": 6,
+  "new_outer_microvias": 22,
+  "new_tracks": 145,
+  "original_app_via_in4_faces": {
+    "b3b043f6-9058-538a-accf-e591e642c034": [
+      4
+    ],
+    "ebc4a888-5a2a-58ba-9ea3-27b260391db6": [
+      6
+    ]
+  },
+  "orphan_copper": 0,
+  "physical_opens": 9,
+  "plan_sha256": "5d7d57d59f6ed4d3723fd6256a8bcccaa25327562341e56950d588609b3e54ee",
+  "prior_groups_preserved": 198,
+  "reset_pads": 5,
+  "retained_attached_source_copper": 20072,
+  "retired_copper": 0,
+  "selected": true,
+  "source_checks": [
+    {
+      "command": "python3 tools/check-coupon-study-contract.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/01.log"
+    },
+    {
+      "command": "python3 tools/check-rse-pin-migration-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/02.log"
+    },
+    {
+      "command": "python3 tools/check-usb-en1-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/03.log"
+    },
+    {
+      "command": "python3 tools/check-gauge-supply-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/04.log"
+    },
+    {
+      "command": "python3 tools/check-control-cluster-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/05.log"
+    },
+    {
+      "command": "python3 tools/check-ordinary-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/06.log"
+    },
+    {
+      "command": "python3 tools/check-enable-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/07.log"
+    },
+    {
+      "command": "python3 tools/check-row2-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/08.log"
+    },
+    {
+      "command": "python3 tools/check-r21-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/09.log"
+    },
+    {
+      "command": "python3 tools/check-pair01-supply-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/10.log"
+    },
+    {
+      "command": "python3 tools/check-pair03-supply-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/11.log"
+    },
+    {
+      "command": "python3 tools/check-front-row-cell-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/12.log"
+    },
+    {
+      "command": "python3 tools/check-pair07-supply-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/13.log"
+    },
+    {
+      "command": "python3 tools/check-r12-gate-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/14.log"
+    },
+    {
+      "command": "python3 tools/check-next-routing-discovery.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/15.log"
+    },
+    {
+      "command": "python3 tools/check-pair09-front-discovery-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/16.log"
+    },
+    {
+      "command": "python3 tools/check-pair09-front-cell-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/17.log"
+    },
+    {
+      "command": "python3 tools/check-r6-direct-bottom-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/18.log"
+    },
+    {
+      "command": "python3 tools/check-pair01-front-ground-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/19.log"
+    },
+    {
+      "command": "python3 tools/check-r11-front-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/20.log"
+    },
+    {
+      "command": "python3 tools/check-inverter-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/21.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-native-control-trial-114mm.kicad_pcb --legacy-land-study --legacy-switch-study",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/22.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-routing-progress-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/23.log"
+    },
+    {
+      "command": "python3 tools/check-routing-progress-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/24.log"
+    },
+    {
+      "command": "python3 tools/check-converter-checkpoint-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/25.log"
+    },
+    {
+      "command": "python3 tools/check-u36-stage-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/26.log"
+    },
+    {
+      "command": "python3 tools/check-routing-closure-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/27.log"
+    },
+    {
+      "command": "python3 tools/check-switch-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/28.log"
+    },
+    {
+      "command": "python3 tools/check-remaining-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/29.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-remaining-routing-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/30.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-switch-routing-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/31.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-routing-closure-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/32.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-u36-stage-routing-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/33.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_rse_pin_contract.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/34.log"
+    },
+    {
+      "command": "python3 tools/test-routing-group-targets.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/35.log"
+    },
+    {
+      "command": "python3 tools/test-converter-review-calculations.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/36.log"
+    },
+    {
+      "command": "python3 tools/test-hdi-stack-policy.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/37.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-converter-routing-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/38.log"
+    },
+    {
+      "command": "python3 tools/check-c32-land-candidate.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/39.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_c32_land_candidate.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/40.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_murata_catalogue_lands.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/41.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_convex_geometry.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/42.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_routing_supply_join.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/43.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_slide_switch_library.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/44.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_routing_progress_plan.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/45.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_coupon_study_contract.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/46.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_routing_goal_distance.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/47.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_native_route_paths.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/48.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_routing_clearance.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/49.log"
+    },
+    {
+      "command": "python3 tools/check-pair08-front-discovery-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/50.log"
+    },
+    {
+      "command": "python3 tools/check-pair08-front-cell-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/51.log"
+    },
+    {
+      "command": "python3 tools/check-pair04-front-discovery-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/52.log"
+    },
+    {
+      "command": "python3 tools/check-pair04-front-cell-plan.py --board hardware/coupon/rev-a/build/pair04-front-cell-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/53.log"
+    },
+    {
+      "command": "python3 tools/check-u39-supply-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/54.log"
+    },
+    {
+      "command": "python3 tools/check-fixed-routing-discovery.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/55.log"
+    },
+    {
+      "command": "python3 tools/check-charger-reference-plan.py --board hardware/coupon/rev-a/build/charger-reference-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/56.log"
+    },
+    {
+      "command": "python3 tools/check-usb-cc1-plan.py --board hardware/coupon/rev-a/build/usb-cc1-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/57.log"
+    },
+    {
+      "command": "python3 tools/check-column-latch-partial-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/58.log"
+    },
+    {
+      "command": "python3 tools/check-vbus-sense-plan.py --board hardware/coupon/rev-a/build/vbus-sense-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/59.log"
+    },
+    {
+      "command": "python3 tools/check-fixed-routing-from-eleven.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/60.log"
+    },
+    {
+      "command": "python3 tools/check-esp-reset-plan.py --board hardware/coupon/rev-a/build/esp-reset-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/61.log"
+    },
+    {
+      "command": "python3 tools/check-fixed-routing-from-ten.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/62.log"
+    },
+    {
+      "command": "python3 tools/check-heartbeat-plan.py --board hardware/coupon/rev-a/build/heartbeat-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/heartbeat-routing/source-check-logs/63.log"
+    }
+  ],
+  "source_sha256": "12ceb0352bea707b471ec2ba0da8de776be12bf270fb7ecb3001bfce3330859c",
+  "stable_refills_per_replay": 3,
+  "status": "PASS_CAD_CONTINUITY_ONLY",
+  "unchanged_source_profiles": true,
+  "vbus_pads": 8,
+  "visual_review_manifest_sha256": "929975bb1b7f78a91339db663f037542a569638abf233466bd4b95ce034de7c5",
+  "visual_review_panels": 24
+}

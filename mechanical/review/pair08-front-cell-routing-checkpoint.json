@@ -1,0 +1,143 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-02",
+  "status": "PASS_CAD_CONTINUITY_ONLY",
+  "source_sha256": "61744edf28774e07172df93846349c3878d422015775419193c4e5fbcfde31f7",
+  "board_sha256": "4110fe9ea0e9cb35def1ebdff1c0707c67b9c020be7881ea8c26762b34edd8aa",
+  "plan_sha256": "00bd3e079e6a7305e2af8fac78c8f94eb22587ef7cfcfed02ce5ad351e832bbe",
+  "native_opens": 16,
+  "physical_opens": 16,
+  "original_groups_preserved": 205,
+  "current_groups": 204,
+  "nets": 188,
+  "retained_attached_source_copper": 19104,
+  "copper_items": 19155,
+  "retired_copper": 126,
+  "added_copper": 51,
+  "moved_parts": 3,
+  "parts": 483,
+  "main_ground_pads": 197,
+  "main_vled_pads": 42,
+  "main_usb_pads": 32,
+  "row_pads": 18,
+  "selector_pads": 3,
+  "gate_pads": 4,
+  "orphan_copper": 0,
+  "intrinsic_findings": 104,
+  "prototype_stable_refills": 4,
+  "independent_replays": [
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/endpoint-replay-a.kicad_pcb",
+      "sha256": "4110fe9ea0e9cb35def1ebdff1c0707c67b9c020be7881ea8c26762b34edd8aa",
+      "stable_refills": 3
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/endpoint-replay-b.kicad_pcb",
+      "sha256": "4110fe9ea0e9cb35def1ebdff1c0707c67b9c020be7881ea8c26762b34edd8aa",
+      "stable_refills": 3
+    }
+  ],
+  "inverse_hashes": [
+    "61744edf28774e07172df93846349c3878d422015775419193c4e5fbcfde31f7",
+    "61744edf28774e07172df93846349c3878d422015775419193c4e5fbcfde31f7",
+    "61744edf28774e07172df93846349c3878d422015775419193c4e5fbcfde31f7"
+  ],
+  "inverse_nine_integer_zone_xors_empty": true,
+  "inverse_original_groups_equal": true,
+  "inverse_exact104": true,
+  "fault_rejections": 48,
+  "hole_controls": 8,
+  "courtyard_controls": 2,
+  "actual_native_disconnections": 9,
+  "source_commands": 51,
+  "visual_review_complete": true,
+  "reviewed_native_panels": 12,
+  "remaining_historical_unsupported_centre_microvias": 542,
+  "conductor_mm": 20.128784363880357,
+  "actual_retained_source_ports": {
+    "ROW_07_A": [
+      "458548c0-da20-5f6f-8ad3-b1397ce9f6c9"
+    ],
+    "ROW_SEL_07": [
+      "c020cb11-230a-5161-8ced-a46d3af59d84"
+    ],
+    "VLED": [
+      "filled:566adf1a-30fb-5b01-a217-ee87a01be9a9:abc1bfc8-0dc5-5a66-9b6b-b25d215f4a70"
+    ]
+  },
+  "actual_source_plane_contacts": [
+    {
+      "current_polygon": 2,
+      "layer": "In1.Cu",
+      "new_copper_uuid": "8b5169f8-9ead-5d26-b303-f53f89012627",
+      "source_polygon": 2,
+      "source_witness_uuid": "abc1bfc8-0dc5-5a66-9b6b-b25d215f4a70",
+      "zone_uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "plan_sha256": "2360fcfb83003894f623f99ac6591647f135bf4aaab69fe5c7967cc1873a9d8d",
+      "native_findings": 106
+    },
+    {
+      "plan_sha256": "85a37c4f5f9e9e179cfca8fafdc98a728fac260a5485d005d7636ed21c8f6ced",
+      "native_findings": 105
+    }
+  ],
+  "fabrication_release_allowed": false,
+  "zero_open_goal_complete": false,
+  "evidence": [
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/prototype-a.json",
+      "sha256": "f764162c713188781d1fb53422c3cd1ea4b13e6d5d6197163d09b43cc2a610e3"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/current-audit.json",
+      "sha256": "e9b3cd4a60c614f7ee6188c5bec9fac346eb27ee073a70dae7d53ee3e967bbd7"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/current-drc.json",
+      "sha256": "2be209e9141ffc79ccd8e90ee67b0d5370d968965adaa309f3517813debd4cba"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/faults/results.json",
+      "sha256": "ff1bb69f3c7e0d58348b1dd9afb8a0b7fb1dbc9f4ef4a0ec3a8c93e43b303591"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/source-checks.json",
+      "sha256": "b42247623cf027843aff7703644d9d70e0d85490a13f56ad3cf82a0beae7bb9d"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/visual-review-manifest.json",
+      "sha256": "a70dbb56903289fd88cca6a4f78c2d6429061a12227c5c5c9cb7afacc5a2050e"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/rejected-initial-drc.json",
+      "sha256": "1f53ea4f5fbcd53cf82fed2d3da71ada71139e7c72eb966bacb9b4ab6472b94f"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair08-front-cell-routing/rejected-pruned-drc.json",
+      "sha256": "67dc459d9c3aefc8d538e37e8ffd1f15e220ae6ea8d2a5325b2571aa0301c241"
+    }
+  ],
+  "prior_hosted_checks": [
+    {
+      "commit": "2f9b683647a5683e1baa4351a94032e75dc2c255",
+      "url": "https://github.com/mulbc/rgb-badge/actions/runs/46919684802",
+      "conclusion": "success"
+    },
+    {
+      "commit": "2f9b683647a5683e1baa4351a94032e75dc2c255",
+      "url": "https://github.com/mulbc/rgb-badge/actions/runs/46919661818",
+      "conclusion": "success"
+    }
+  ],
+  "hosted_checks": [
+    {
+      "commit": "56f6120ca60a2f5a46a0b4a119d9930385a5aea0",
+      "url": "https://github.com/mulbc/rgb-badge/actions/runs/46928982782",
+      "conclusion": "success"
+    }
+  ]
+}

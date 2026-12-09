@@ -1,0 +1,2562 @@
+{
+  "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+  "poses": {},
+  "retired_copper": [],
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        91900000,
+        23900000,
+        92001262,
+        24500001,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "d129d69b-ef30-4617-a8aa-97d115e1a0e2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        91900000,
+        23900000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "7636a921-c77c-4732-9473-4ff74bb94f23",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        91850000,
+        23950000,
+        91900000,
+        23900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "6c1db0d2-48a8-4a2b-a939-e4363e20a8ab",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        89800000,
+        23950000,
+        91850000,
+        23950000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "91cde9ca-31f5-4c50-bf4e-62b1ece3bdaf",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        89250000,
+        23400000,
+        89800000,
+        23950000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "4680462b-e22c-429b-87a8-b94624ceebcd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        88850000,
+        23400000,
+        89250000,
+        23400000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "2791d080-c6cc-497b-97ca-9e7760858f32",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        88300000,
+        23950000,
+        88850000,
+        23400000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "f1b33905-9724-4d64-af3d-c1fc8f899fcc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        88150000,
+        23950000,
+        88300000,
+        23950000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "52a01a65-df3c-4f4c-8404-a269181b2306",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        86850000,
+        22650000,
+        88150000,
+        23950000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "6b7983d8-ef6a-4811-8d0a-43027cf3b60c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        86850000,
+        22650000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "4d1c5d41-f86a-4b7d-aca6-b5d696298754",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        86500000,
+        22300000,
+        86850000,
+        22650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "eeb71dc0-cdcb-4ab6-ba63-7bfcd6d78143",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        86500000,
+        22300000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "466eac24-ee75-4df5-9c7c-8bdd1bc69e72",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        83650000,
+        19450000,
+        86500000,
+        22300000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "37d39e63-a875-4e70-b23b-be3f1882eab8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        83650000,
+        19400000,
+        83650000,
+        19450000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "28dbb334-fef3-4c96-8815-9d05c1b1b0cc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        83600000,
+        19350000,
+        83650000,
+        19400000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "6233d974-d99c-4346-bae2-4cc8a07b0541",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        83600000,
+        19250000,
+        83600000,
+        19350000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "e92bec3c-4f5d-4d31-9276-76575f4d8b6a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        83000000,
+        18650000,
+        83600000,
+        19250000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "5985d1d5-d4ce-4de8-9315-06cc57a68212",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        82600000,
+        18650000,
+        83000000,
+        18650000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "f28fd010-6a75-4324-899c-181cf570fb59",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        82550000,
+        18700000,
+        82600000,
+        18650000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "352c2877-e909-4993-8e26-2b7ee9961f0b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        81900000,
+        18700000,
+        82550000,
+        18700000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "39d50d4a-dae3-4424-aaa0-4c459c96963d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        81800000,
+        18600000,
+        81900000,
+        18700000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "35843a3f-a503-48bc-b54e-0b7cd827cc96",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        81800000,
+        18600000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "110602cd-6fa4-4016-85bb-9dcce2535454",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        81450000,
+        18250000,
+        81800000,
+        18600000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "55d48663-6ebf-4b86-ba0a-1b62128ce866",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        81050000,
+        18250000,
+        81450000,
+        18250000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "8606bad7-6cb8-4eaa-ad89-e5a6158d1b86",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        81000000,
+        18300000,
+        81050000,
+        18250000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "11f70d61-b750-4b6c-959f-c059646d69c5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        79250000,
+        18300000,
+        81000000,
+        18300000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "d5c9057d-00f3-4706-9181-280af61710f9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        78800000,
+        17850000,
+        79250000,
+        18300000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "3797a6cd-3ee0-434e-887c-a111c5446770",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        78800000,
+        17450000,
+        78800000,
+        17850000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "03c0ef8f-01de-4bb6-9d65-a32c230bdb29",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        79050000,
+        17200000,
+        78800000,
+        17450000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "6dc4325a-6e6e-4433-85c7-439fea85edb2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        79050000,
+        16050000,
+        79050000,
+        17200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "84b2af2b-9ed1-490b-8547-ce7782c4e4bb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        76600000,
+        13600000,
+        79050000,
+        16050000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "6f03ec16-86b3-4658-b254-5637cd4b5b1f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        76600000,
+        13600000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "9a11c707-c31c-4b3d-893f-8f1cf54ffbe4",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        76000000,
+        13600000,
+        76600000,
+        13600000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "fe88b84a-71df-494c-8ace-04461f32470b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        76000000,
+        13600000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "abee4c75-6489-4f7a-b86f-207289fba4ec",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75850000,
+        13450000,
+        76000000,
+        13600000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "43876157-a9da-40d1-884b-3e43438fe50a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75800000,
+        13450000,
+        75850000,
+        13450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "bf8ff71b-86a7-4b31-b2de-b4f1db71763d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75750000,
+        13400000,
+        75800000,
+        13450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "3dee2836-650d-440c-8237-dfc9dee429b2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75550000,
+        13400000,
+        75750000,
+        13400000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a75dfbec-736d-4abe-82b8-638eb6eaffa0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75500000,
+        13350000,
+        75550000,
+        13400000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "03105c63-b2a1-4290-ae54-bdb24ed82b16",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75300000,
+        13350000,
+        75500000,
+        13350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0d997247-435c-48a4-823d-3b2e471f3fd4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75250000,
+        13300000,
+        75300000,
+        13350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d563e176-a263-4a69-9ff9-6b18b1f7b08a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75050000,
+        13300000,
+        75250000,
+        13300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "cb83ffa0-b253-4562-ae23-b01342c20ffe",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        75000000,
+        13250000,
+        75050000,
+        13300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "cb533ddc-7467-478f-83f6-7062b08abea2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        74800000,
+        13250000,
+        75000000,
+        13250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "28e6c296-b56f-453c-957b-6b105edc3133",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        74750000,
+        13200000,
+        74800000,
+        13250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e0dd24d0-61ed-469a-a3a9-d7dee1045a90",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        72750000,
+        13200000,
+        74750000,
+        13200000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "27c123a1-c7c6-4c3d-b1f9-230cf701bad0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        72750000,
+        13200000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "0603995a-3b6d-46a7-9182-ff5f1ccb8e36",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        72900000,
+        13350000,
+        72750000,
+        13200000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "7ba9457a-3b36-49fa-a6dc-295d9e6c9c2d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        72900000,
+        13450000,
+        72900000,
+        13350000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "9e7d1b13-68b8-4297-a792-15fcde552aeb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        72950000,
+        13500000,
+        72900000,
+        13450000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "447e570a-0b76-4dd8-8aae-1b79eb957e8c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        72950000,
+        15100000,
+        72950000,
+        13500000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "a19ea03c-ee2f-4c3d-8616-b92d4a9d7fca",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        72750000,
+        15300000,
+        72950000,
+        15100000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "d62f11e5-6c0b-4a59-8cc3-f1e70814a019",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        72750000,
+        15300000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "205f09e0-576d-4259-868c-96e175cd8d9d",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        72650000,
+        15200000,
+        72750000,
+        15300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b7d166f1-91f1-415a-a0cc-715c3ff41aab",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        70450000,
+        15200000,
+        72650000,
+        15200000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "6cab0817-a933-48fc-9533-e381242ea22e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        70450000,
+        15200000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "c1290dff-4c9f-489d-a9c4-f07f891317d6",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        70400000,
+        15150000,
+        70450000,
+        15200000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e979abce-cfc8-4227-bb3a-b730b925e27f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        68750000,
+        15150000,
+        70400000,
+        15150000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "92297d84-00cb-404b-becc-23ec0a70714f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        68650000,
+        15250000,
+        68750000,
+        15150000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "978708c0-e526-4b09-90e1-3bbd9ad5d8d3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        68650000,
+        15250000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "b1f046fa-da09-4506-ae9b-573d4811b74e",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        68200000,
+        15700000,
+        68650000,
+        15250000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "3b783c48-a538-4a40-87ed-0d677e1dc7b4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        67800000,
+        15700000,
+        68200000,
+        15700000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "4a9cd404-c196-40af-8f2f-66f46be62340",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        64250000,
+        12150000,
+        67800000,
+        15700000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "ec8e0387-ae04-4a80-aeb0-b98fcd0317be",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63550000,
+        12150000,
+        64250000,
+        12150000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "8ca1acf3-cf4d-4253-8959-e821e655e7bc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63500000,
+        12100000,
+        63550000,
+        12150000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "eab5eb77-3c3e-428f-9cab-87051befe6d0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63400000,
+        12100000,
+        63500000,
+        12100000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "e692e458-5a28-4f02-bfaf-87e50bd0d6ad",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63350000,
+        12050000,
+        63400000,
+        12100000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "156c6d1c-365d-4231-b9eb-fae7f2dc227a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63250000,
+        12050000,
+        63350000,
+        12050000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "3527aef7-503d-4f86-a4cc-48c79e66339b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63200000,
+        12000000,
+        63250000,
+        12050000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "7dffa1df-0d4d-4ef2-8f2d-46675c987fe4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63150000,
+        12000000,
+        63200000,
+        12000000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "343d97e6-8070-4757-ba3b-534ad1985faf",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63100000,
+        11950000,
+        63150000,
+        12000000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "d9b6d054-e12e-4c1b-b5bc-a519c8ff8fef",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        63050000,
+        11950000,
+        63100000,
+        11950000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "8ade70f5-1ff9-4973-9816-a719103fb4ef",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        62800000,
+        11700000,
+        63050000,
+        11950000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "fa67cdd3-4352-4a49-8d01-0dbde0386a2d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        61150000,
+        11700000,
+        62800000,
+        11700000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "0cc6963b-57b2-4c6e-a931-f5003f33009f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        61100000,
+        11650000,
+        61150000,
+        11700000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "5a7f81fa-39fe-463f-b9f9-975525687c4f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        61000000,
+        11650000,
+        61100000,
+        11650000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "e4a105ec-10c6-422f-886f-8732a9e849fd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        60950000,
+        11600000,
+        61000000,
+        11650000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "20851e96-475d-4dd0-9aef-1cbd332f3f0a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        60900000,
+        11600000,
+        60950000,
+        11600000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "6c0be646-0e92-4cee-9dd7-a3d23b342257",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        60850000,
+        11550000,
+        60900000,
+        11600000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "a5db8d62-c783-4b91-8fe4-e64f4ac27660",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        60800000,
+        11550000,
+        60850000,
+        11550000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "898af5aa-2ef2-4458-995a-52a609082855",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        60500000,
+        11250000,
+        60800000,
+        11550000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "2fe1537e-3181-477f-b200-7b4c8a11297d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58750000,
+        11250000,
+        60500000,
+        11250000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "fef07e2b-4833-4faa-9910-ab6acf64c7aa",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58700000,
+        11200000,
+        58750000,
+        11250000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "20ddc9d6-a420-46f1-b7d6-13a0d4c0248c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58650000,
+        11200000,
+        58700000,
+        11200000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "5df9ea9e-5950-42d4-896f-3d41533aa46d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58600000,
+        11150000,
+        58650000,
+        11200000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "8a17e96d-9bb2-49c5-ace4-6ae893cd9187",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58550000,
+        11150000,
+        58600000,
+        11150000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "57658335-a4b7-431f-be3b-bd47e6454fe9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58350000,
+        10950000,
+        58550000,
+        11150000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "278094f9-8153-495f-b5f7-8d145c144f0d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58350000,
+        10900000,
+        58350000,
+        10950000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "5920f0ee-34de-4ad6-800f-ec62482f4b78",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58300000,
+        10850000,
+        58350000,
+        10900000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "4816f862-40ee-433d-8bc4-2584904f4da5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58300000,
+        10800000,
+        58300000,
+        10850000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "a563c954-16ef-4387-92bd-239a9611545b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58250000,
+        10750000,
+        58300000,
+        10800000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "ed029225-4094-425e-b926-9c081db8a226",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58250000,
+        10350000,
+        58250000,
+        10750000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "f8b2a23c-f956-448a-a77c-499cb26e9a72",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        58200000,
+        10300000,
+        58250000,
+        10350000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "136cfcbf-566f-4928-8242-9a08be82123a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        58200000,
+        10300000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "e420d198-afd1-4791-b1ca-fa4b00f4626c",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        58200000,
+        10300000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "992a3bc4-11bb-465b-8843-f080aac44f8f",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        57750000,
+        10750000,
+        58200000,
+        10300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f1ec926d-d712-41a7-a88d-43f1319c9236",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        56950000,
+        10750000,
+        57750000,
+        10750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f7e55f00-beab-407b-8ca1-8e9f1531b984",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        56950000,
+        10750000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "2d51fc40-3f6a-4615-9072-251b087ecec7",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        57000000,
+        10800000,
+        56950000,
+        10750000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "b3f54e75-1547-47c4-ba68-17f12aec0aef",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        57000000,
+        11850000,
+        57000000,
+        10800000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "3da154a0-e8d8-4b7f-9d22-36f0963e66ad",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        56950000,
+        11900000,
+        57000000,
+        11850000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "71f08121-302f-4259-a165-e7eaee86667a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        56950000,
+        11900000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "5f4b0d32-d3b7-4884-9ea6-93123b108dcd",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        56800000,
+        11750000,
+        56950000,
+        11900000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d1fe7565-0583-42a4-8876-d35dce032aa6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        56350000,
+        11750000,
+        56800000,
+        11750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d0c242da-b1ea-4eb9-8419-752bce30cbf9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        56300000,
+        11700000,
+        56350000,
+        11750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "473a5c31-405a-40b7-9caf-83244d7c3b00",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52550000,
+        11700000,
+        56300000,
+        11700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "6543eb3c-baa2-4022-8ef5-291b93e06936",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        52550000,
+        11700000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "4b6199e1-b181-4371-9a42-b90bc7a42d79",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52700000,
+        11850000,
+        52550000,
+        11700000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "b87bccac-d7ed-48d4-85e3-fc79d07f1c84",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52700000,
+        13050000,
+        52700000,
+        11850000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "8d8cea99-2e11-46a1-9530-40cee4c174b9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52650000,
+        13100000,
+        52700000,
+        13050000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "cb4ce087-9857-4ec9-be0d-98a3bbad2300",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52650000,
+        13500000,
+        52650000,
+        13100000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "e2f8254a-8bf7-474f-bbf2-d42798bf4e03",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52700000,
+        13550000,
+        52650000,
+        13500000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "f03277c8-8b71-4b41-8b90-2cf76f55af62",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52700000,
+        13800000,
+        52700000,
+        13550000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "c4aa2096-18e3-4cac-97d4-621237cf6c84",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52200000,
+        14300000,
+        52700000,
+        13800000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "eb38a4ed-f7d3-47bf-8707-46e5621ad7d1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52200000,
+        14700000,
+        52200000,
+        14300000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "2aa53bd0-86c2-4c96-9122-fa7cfb99a14b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52250000,
+        14750000,
+        52200000,
+        14700000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "de6e9f1c-ce37-4649-b824-6651835500e1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52250000,
+        15250000,
+        52250000,
+        14750000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "31811a8d-3810-400a-bb49-91b27158786b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52200000,
+        15300000,
+        52250000,
+        15250000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "b314a01f-d476-453f-8177-81b433ef2b07",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52200000,
+        15400000,
+        52200000,
+        15300000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "cac1dffd-ba01-4b59-85e4-bba3e65b3a04",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        52050000,
+        15550000,
+        52200000,
+        15400000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "eae141ff-77d6-4f0d-969e-d141d8f83c04",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        52050000,
+        15550000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "d7bded06-6592-475e-8ee5-0366c7532ae0",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        51750000,
+        15550000,
+        52050000,
+        15550000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "bf4a052c-cfe2-4ae6-bdb8-9df1ff774982",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        51600000,
+        15700000,
+        51750000,
+        15550000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "1d2c0461-9914-4db0-a509-f770606722f1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        51600000,
+        15700000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "4486a4b2-908a-4459-987b-ebbe56be1036",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        51600000,
+        15700000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "00aeb8d5-89d4-41fb-82a7-f7d8f7ba3d6e",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        48500000,
+        12600000,
+        51600000,
+        15700000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "d7b3f7e7-5199-4bf6-8146-b2f573fe925c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        48250000,
+        12600000,
+        48500000,
+        12600000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "d3eec97b-aca6-45d0-afe3-78653b6f389d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        48200000,
+        12550000,
+        48250000,
+        12600000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "2b47809e-26bd-453e-8a30-506af77f74cb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        48200000,
+        12550000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "0ec6286a-3d6e-4c08-90b0-f6fe07ae03e1",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        48300000,
+        12550000,
+        48200000,
+        12550000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "0454b45b-c5d3-4124-abcf-7359133f70ba",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        48500000,
+        12350000,
+        48300000,
+        12550000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "561b3dd6-93f3-4f3d-85cc-30f7d688ba26",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        48500000,
+        12350000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "cc7ef3b6-a40a-4b95-b2c9-2f0f2d7dbb89",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        48000000,
+        11850000,
+        48500000,
+        12350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "dfe115cc-73d5-40a8-ae48-0b3c5e19a332",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        47850000,
+        11850000,
+        48000000,
+        11850000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "1b886527-9f87-43b8-8ecc-dd2371f40258",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        47300000,
+        11300000,
+        47850000,
+        11850000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a9b1a254-5f32-42c6-9439-4bedb8a6bf00",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46650000,
+        11300000,
+        47300000,
+        11300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0f43ec40-9b87-441f-93c4-7cae1f1da444",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        46650000,
+        11300000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "8f24f4b7-a1e4-4df4-bf32-ea2caa362043",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46850000,
+        11100000,
+        46650000,
+        11300000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "1bff9b81-c8b4-4605-b6f6-c5ee3b111bed",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46850000,
+        9650000,
+        46850000,
+        11100000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "740e5725-53e7-475b-b4b8-0056917bc8b0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46800000,
+        9600000,
+        46850000,
+        9650000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "195c1ebf-8710-411d-bdff-2426eb21548e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46800000,
+        9200000,
+        46800000,
+        9600000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "3cdfa0f3-7eab-427c-b520-7d26a24aa332",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46850000,
+        9150000,
+        46800000,
+        9200000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "93c3265f-3c53-4fd5-a513-0903eb7439a3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46850000,
+        8350000,
+        46850000,
+        9150000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "cee0dce3-37ee-47e5-919a-95ffa54f5fe8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46700000,
+        8199999,
+        46850000,
+        8350000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "1de8ae66-d602-41d1-becc-4d9349450f6b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        46700000,
+        8199999,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "3320a59f-05a8-4150-acc5-0e4cd85d57d1",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        46650000,
+        8250000,
+        46700000,
+        8199999,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2f3f1d30-c51e-403f-98d6-2bc30ce1f2da",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        44150000,
+        8250000,
+        46650000,
+        8250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "449f6d18-6dff-41ce-a5f3-ac1db1efbda3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        44100000,
+        8199999,
+        44150000,
+        8250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "3a8d35f6-6599-46a6-9ce7-085fb755c23f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        43850000,
+        8199999,
+        44100000,
+        8199999,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "18ac20fe-fe60-45bd-b146-a3b129f8ff48",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        43450000,
+        7800000,
+        43850000,
+        8199999,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "3aba859e-704f-4e28-825d-e4b4459585ac",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        43450000,
+        7800000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "60989def-ad1a-4266-bc52-da34653ba7c5",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        43400000,
+        7850000,
+        43450000,
+        7800000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "ea3c915f-4aa3-4357-87c4-98c3605c7f77",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        40000000,
+        7850000,
+        43400000,
+        7850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "f8070e1d-1768-44f1-bf3d-18116b3288a2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        39450000,
+        7300000,
+        40000000,
+        7850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "395c4ecb-6510-449a-be49-2c0b0f630ba5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        39350000,
+        7300000,
+        39450000,
+        7300000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "86eda490-a874-4668-b351-55750791981a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        39300000,
+        7250000,
+        39350000,
+        7300000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "fafd1980-aee7-4d8d-a059-320ed71096a9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        39300000,
+        7250000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "8bed853a-190b-4e54-8b02-00b33a783766",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        39250000,
+        7300000,
+        39300000,
+        7250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "50da0209-c305-464e-9c7e-3a840d2f22e1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        39050000,
+        7300000,
+        39250000,
+        7300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9fb56069-7e12-4f85-9e61-1939ae9d1201",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        37650000,
+        8700000,
+        39050000,
+        7300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "130a52b7-035d-44c7-bebc-28b67b51e1fc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        37350000,
+        8700000,
+        37650000,
+        8700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "28d5099f-6cab-4d54-a512-5f451ebc2ea2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        36950000,
+        8300000,
+        37350000,
+        8700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "53936ce1-7116-4f18-ad81-3b62fe3c3fce",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        36250000,
+        8300000,
+        36950000,
+        8300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8d4d89c7-a35d-4b48-bdf9-c7a3204ccb78",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        36100000,
+        8450000,
+        36250000,
+        8300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5c727a0f-c09e-459e-8de6-f27856076497",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        36000000,
+        8350000,
+        36100000,
+        8450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "3a13ab2f-bd49-4270-b2af-9a798a427e81",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        35600000,
+        8350000,
+        36000000,
+        8350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a30e0635-9d9d-4d52-bd5b-1b3734e24765",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        35050000,
+        8900000,
+        35600000,
+        8350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "1cca63a3-156b-4c13-9c42-33de1d85c639",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        34450000,
+        8300000,
+        35050000,
+        8900000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f6cb60c6-df22-491c-b87f-1c7180d3a273",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        33750000,
+        8300000,
+        34450000,
+        8300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2c625759-ac1e-40c4-b97c-619a4b57be83",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        33500000,
+        8550000,
+        33750000,
+        8300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9ffb5002-a594-4e64-97df-5d30bf639286",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        33500000,
+        8750000,
+        33500000,
+        8550000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "11f01dcd-f0e5-4603-9213-6da45114e5b5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        33450000,
+        8799999,
+        33500000,
+        8750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "6b6d165c-17e0-4d64-9f64-2a45ea324f00",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        33450000,
+        8799999,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "ef07ade4-7e4b-4644-a7cd-0c7be6d3f07a",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "VBUS_CONNECTOR",
+        33450000,
+        8799999,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "e35c299f-ccff-42c6-b7dc-6b3c750379c8",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        33450000,
+        9299999,
+        33450000,
+        8799999,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "27167a22-b078-4fed-8055-56899bc7d809",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        33350000,
+        9400000,
+        33450000,
+        9299999,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "44f43e6b-1ed2-40f8-9b09-9e1d42782303",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VBUS_CONNECTOR",
+        32750000,
+        10000000,
+        33350000,
+        9400000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "e7d5c5b0-0376-45ad-b721-2d10eb4bc527",
+      "via_type": null
+    }
+  ],
+  "selected": false,
+  "pcb_written": false,
+  "fabrication_release_allowed": false,
+  "original_split_evidence": [
+    {
+      "anchor": [
+        "R14",
+        "1"
+      ],
+      "lost": [
+        [
+          "PAIR01",
+          "4",
+          79075000,
+          4550000
+        ],
+        [
+          "PAIR02",
+          "4",
+          78825000,
+          6650000
+        ],
+        [
+          "PAIR03",
+          "4",
+          74825000,
+          8150000
+        ],
+        [
+          "PAIR06",
+          "4",
+          78825000,
+          13650000
+        ],
+        [
+          "PAIR07",
+          "4",
+          74825000,
+          15650000
+        ],
+        [
+          "R11",
+          "1",
+          79350000,
+          9100000
+        ],
+        [
+          "R12",
+          "1",
+          75400000,
+          12800000
+        ],
+        [
+          "R6",
+          "1",
+          77750000,
+          6100000
+        ]
+      ],
+      "net": "VLED"
+    },
+    {
+      "anchor": [
+        "U48",
+        "6"
+      ],
+      "lost": [
+        [
+          "R106",
+          "1",
+          94453742,
+          26250001
+        ]
+      ],
+      "net": "+3V3_APP"
+    }
+  ]
+}

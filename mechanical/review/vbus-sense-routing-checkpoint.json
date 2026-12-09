@@ -1,0 +1,700 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "actual_original_contacts": 2,
+  "actual_plane_contacts": [
+    {
+      "actual_current_polygons": [
+        3
+      ],
+      "added_uuid": "9e2dd3eb-73e5-5191-9c8e-e82275eb76ee",
+      "current_polygon": 3,
+      "layer": "In1.Cu",
+      "net": "VLED",
+      "source_polygon": 2,
+      "source_witness_uuid": "abc1bfc8-0dc5-5a66-9b6b-b25d215f4a70",
+      "zone_uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+    },
+    {
+      "actual_current_polygons": [
+        2
+      ],
+      "added_uuid": "acb15e1a-9bc3-534b-8284-3eabd34ba007",
+      "current_polygon": 2,
+      "layer": "In1.Cu",
+      "net": "VLED",
+      "source_polygon": 2,
+      "source_witness_uuid": "7910e1f1-6a86-55a9-b379-f7d115cef84f",
+      "zone_uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+    }
+  ],
+  "added_copper": 192,
+  "added_track_length_mm": 88.22469124493092,
+  "application_pads": 47,
+  "board_sha256": "bcffb00931ea184d4c9c77291782ca59db1aad55e3cc97c931c650d61caeaa69",
+  "cc1_pads": 3,
+  "cc2_pads": 3,
+  "charger_reference_pads": 3,
+  "copper_items": 19845,
+  "current_groups": 199,
+  "date": "2026-12-07",
+  "drc_sha256": "2429f640b5b8cf5acf39b8cbbd789ff2b4e4632072a7c09dc60d534ea0c56ce2",
+  "exact_nonconductor_declarations": true,
+  "exact_part_inventory": 483,
+  "fabrication_release_allowed": false,
+  "fault_and_drill_controls": 52,
+  "full_capture_clearance": {
+    "clearance_mm": 0.2,
+    "full_designed_vias": 30,
+    "unused_pad_flashing_not_a_clearance_exception": true
+  },
+  "gauge_pads": 2,
+  "hardware_operation_verified": false,
+  "historical_unsupported_centre_microvias": 541,
+  "hole_audit": {
+    "aligned_adjacent_stacks": [
+      {
+        "first_position_iu": [
+          33450000,
+          8799999
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "8a9eef6b-bb8e-5d4b-8a29-572b22c2203d",
+        "second_position_iu": [
+          33450000,
+          8799999
+        ],
+        "second_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuids": [
+          "43005135-ec45-59ce-90ed-815a6dc5d961",
+          "8a9eef6b-bb8e-5d4b-8a29-572b22c2203d"
+        ]
+      },
+      {
+        "first_position_iu": [
+          51600000,
+          15700000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "0ea7d5cc-bd8f-5bd4-b417-525425ff4247",
+        "second_position_iu": [
+          51600000,
+          15700000
+        ],
+        "second_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuids": [
+          "0ea7d5cc-bd8f-5bd4-b417-525425ff4247",
+          "d3d69e24-1039-596f-a0bd-f094876ca465"
+        ]
+      },
+      {
+        "first_position_iu": [
+          58200000,
+          10300000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "622ebcda-1972-5705-8766-6369d76c6170",
+        "second_position_iu": [
+          58200000,
+          10300000
+        ],
+        "second_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuids": [
+          "622ebcda-1972-5705-8766-6369d76c6170",
+          "9ad5bd0d-540e-5d14-ae22-e096ad4eb8fc"
+        ]
+      }
+    ],
+    "disjoint_supported_close_pairs": [
+      {
+        "first_position_iu": [
+          46700000,
+          8199999
+        ],
+        "first_span": [
+          "In2.Cu",
+          "In3.Cu"
+        ],
+        "first_uuid": "877c5c95-b582-5e9e-8039-e5c0464a74d4",
+        "second_position_iu": [
+          46700000,
+          7900000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "877c5c95-b582-5e9e-8039-e5c0464a74d4",
+          "be4286c6-30e5-522e-9f5f-f8dc644fe8b2"
+        ]
+      },
+      {
+        "first_position_iu": [
+          52050000,
+          15550000
+        ],
+        "first_span": [
+          "In2.Cu",
+          "In3.Cu"
+        ],
+        "first_uuid": "cbee03e2-23c3-546b-b85b-e5e7061650fe",
+        "second_position_iu": [
+          51700000,
+          15700000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "b3bd5390-b02c-5d04-aa2b-6b0ecdc4274a",
+          "cbee03e2-23c3-546b-b85b-e5e7061650fe"
+        ]
+      },
+      {
+        "first_position_iu": [
+          52550000,
+          11700000
+        ],
+        "first_span": [
+          "In2.Cu",
+          "In3.Cu"
+        ],
+        "first_uuid": "a83b0517-0773-5d92-9498-b896a9a1cc2c",
+        "second_position_iu": [
+          52550000,
+          11800000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "6d9ef3ad-74fd-5def-b02e-9a873596a2f6",
+          "a83b0517-0773-5d92-9498-b896a9a1cc2c"
+        ]
+      },
+      {
+        "first_position_iu": [
+          56950000,
+          11900000
+        ],
+        "first_span": [
+          "In2.Cu",
+          "In3.Cu"
+        ],
+        "first_uuid": "78998d86-28ce-51a6-9884-57a3af004011",
+        "second_position_iu": [
+          57275000,
+          11775000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "67e0e8fc-e053-5c54-b822-eb16add3dbdd",
+          "78998d86-28ce-51a6-9884-57a3af004011"
+        ]
+      },
+      {
+        "first_position_iu": [
+          72750000,
+          15300000
+        ],
+        "first_span": [
+          "In2.Cu",
+          "In3.Cu"
+        ],
+        "first_uuid": "8c3007a9-5498-550b-a36d-7d006386506c",
+        "second_position_iu": [
+          72675000,
+          15675000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "8c3007a9-5498-550b-a36d-7d006386506c",
+          "a002356f-c9cb-53d4-b8fa-170451540911"
+        ]
+      },
+      {
+        "first_position_iu": [
+          51600000,
+          15700000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "0ea7d5cc-bd8f-5bd4-b417-525425ff4247",
+        "second_position_iu": [
+          51700000,
+          15700000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "0ea7d5cc-bd8f-5bd4-b417-525425ff4247",
+          "b3bd5390-b02c-5d04-aa2b-6b0ecdc4274a"
+        ]
+      },
+      {
+        "first_position_iu": [
+          51600000,
+          15700000
+        ],
+        "first_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "first_uuid": "d3d69e24-1039-596f-a0bd-f094876ca465",
+        "second_position_iu": [
+          51700000,
+          15700000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "b3bd5390-b02c-5d04-aa2b-6b0ecdc4274a",
+          "d3d69e24-1039-596f-a0bd-f094876ca465"
+        ]
+      },
+      {
+        "first_position_iu": [
+          68650000,
+          15250000
+        ],
+        "first_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "first_uuid": "e057b296-f478-5c8e-a820-790b069a3756",
+        "second_position_iu": [
+          68975000,
+          15275000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "3b988ac3-2934-5963-928f-78af0e038638",
+          "e057b296-f478-5c8e-a820-790b069a3756"
+        ]
+      },
+      {
+        "first_position_iu": [
+          68650000,
+          15250000
+        ],
+        "first_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "first_uuid": "e057b296-f478-5c8e-a820-790b069a3756",
+        "second_position_iu": [
+          68975000,
+          15275000
+        ],
+        "second_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "uuids": [
+          "19c5dfbd-d200-53d6-bfff-8a8ca44ff051",
+          "e057b296-f478-5c8e-a820-790b069a3756"
+        ]
+      }
+    ],
+    "fabrication_qualified": false,
+    "minimum_unchanged_hole_clearance_mm": 0.25,
+    "other_close_pairs": 0
+  },
+  "independent_replay_count": 2,
+  "intrinsic_findings": 104,
+  "inverse_all200_groups_equal": true,
+  "inverse_exact104": true,
+  "inverse_exact_integer_fill_xor_empty": [
+    "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e",
+    "566adf1a-30fb-5b01-a217-ee87a01be9a9",
+    "5bba12ef-077c-5854-bc36-f3c0f0aec6c2",
+    "de293b84-4ac9-56e5-adda-363e58b4a9d2",
+    "52361cb6-e447-5a7a-8fab-433f1b57c9c9",
+    "c682ee16-0992-5842-bc59-f74f9def9083",
+    "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a",
+    "626b02a6-8846-59f7-b7df-a75c78241fe0",
+    "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+  ],
+  "inverse_hashes": [
+    "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+    "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+    "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77"
+  ],
+  "inverse_native_order_reconstructed": true,
+  "inverse_native_order_refill_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+  "inverse_native_order_sha256": "0a4ccee49f2bff286390f27eb129e9b6ef22c6633140f35a7786be9c6c65059e",
+  "inverse_parent_bytes_equal": true,
+  "inverse_raw_parent_bytes_equal": true,
+  "inverse_raw_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+  "inverse_raw_stable": true,
+  "main_ground_pads": 197,
+  "main_usb_pads": 33,
+  "main_vled_pads": 42,
+  "native_opens": 11,
+  "nets": 188,
+  "new_copper_clearance": {
+    "checked_new_conductors_and_moved_pads": 192,
+    "numerical_collision_threshold_iu": 199990,
+    "ordinary_clearance_mm": 0.2
+  },
+  "new_mechanical_cores": 10,
+  "new_outer_microvias": 20,
+  "new_tracks": 162,
+  "original_app_via_in4_faces": {
+    "b3b043f6-9058-538a-accf-e591e642c034": [
+      4
+    ],
+    "ebc4a888-5a2a-58ba-9ea3-27b260391db6": [
+      6
+    ]
+  },
+  "orphan_copper": 0,
+  "physical_opens": 11,
+  "pin_map_check": "PASS",
+  "plan_sha256": "a2060268b254165d22f483d987e204421bc71e8795186ce7acb0270c62aac30c",
+  "prior_groups_preserved": 200,
+  "retained_attached_source_copper": 19653,
+  "retired_copper": 0,
+  "selected": true,
+  "source_check_commands": 59,
+  "source_checks": [
+    {
+      "command": "python3 tools/check-coupon-study-contract.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/01.log"
+    },
+    {
+      "command": "python3 tools/check-rse-pin-migration-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/02.log"
+    },
+    {
+      "command": "python3 tools/check-usb-en1-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/03.log"
+    },
+    {
+      "command": "python3 tools/check-gauge-supply-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/04.log"
+    },
+    {
+      "command": "python3 tools/check-control-cluster-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/05.log"
+    },
+    {
+      "command": "python3 tools/check-ordinary-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/06.log"
+    },
+    {
+      "command": "python3 tools/check-enable-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/07.log"
+    },
+    {
+      "command": "python3 tools/check-row2-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/08.log"
+    },
+    {
+      "command": "python3 tools/check-r21-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/09.log"
+    },
+    {
+      "command": "python3 tools/check-pair01-supply-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/10.log"
+    },
+    {
+      "command": "python3 tools/check-pair03-supply-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/11.log"
+    },
+    {
+      "command": "python3 tools/check-front-row-cell-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/12.log"
+    },
+    {
+      "command": "python3 tools/check-pair07-supply-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/13.log"
+    },
+    {
+      "command": "python3 tools/check-r12-gate-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/14.log"
+    },
+    {
+      "command": "python3 tools/check-next-routing-discovery.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/15.log"
+    },
+    {
+      "command": "python3 tools/check-pair09-front-discovery-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/16.log"
+    },
+    {
+      "command": "python3 tools/check-pair09-front-cell-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/17.log"
+    },
+    {
+      "command": "python3 tools/check-r6-direct-bottom-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/18.log"
+    },
+    {
+      "command": "python3 tools/check-pair01-front-ground-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/19.log"
+    },
+    {
+      "command": "python3 tools/check-r11-front-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/20.log"
+    },
+    {
+      "command": "python3 tools/check-inverter-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/21.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-native-control-trial-114mm.kicad_pcb --legacy-land-study --legacy-switch-study",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/22.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-routing-progress-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/23.log"
+    },
+    {
+      "command": "python3 tools/check-routing-progress-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/24.log"
+    },
+    {
+      "command": "python3 tools/check-converter-checkpoint-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/25.log"
+    },
+    {
+      "command": "python3 tools/check-u36-stage-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/26.log"
+    },
+    {
+      "command": "python3 tools/check-routing-closure-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/27.log"
+    },
+    {
+      "command": "python3 tools/check-switch-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/28.log"
+    },
+    {
+      "command": "python3 tools/check-remaining-routing-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/29.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-remaining-routing-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/30.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-switch-routing-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/31.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-routing-closure-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/32.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-u36-stage-routing-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/33.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_rse_pin_contract.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/34.log"
+    },
+    {
+      "command": "python3 tools/test-routing-group-targets.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/35.log"
+    },
+    {
+      "command": "python3 tools/test-converter-review-calculations.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/36.log"
+    },
+    {
+      "command": "python3 tools/test-hdi-stack-policy.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/37.log"
+    },
+    {
+      "command": "python3 tools/check-coupon-study-contract.py --legacy-rse-study --board hardware/coupon/rev-a/staging/led-converter-routing-trial-114mm.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/38.log"
+    },
+    {
+      "command": "python3 tools/check-c32-land-candidate.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/39.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_c32_land_candidate.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/40.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_murata_catalogue_lands.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/41.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_convex_geometry.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/42.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_routing_supply_join.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/43.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_slide_switch_library.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/44.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_routing_progress_plan.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/45.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_coupon_study_contract.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/46.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_routing_goal_distance.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/47.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_native_route_paths.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/48.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tools/tests -p test_routing_clearance.py -v",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/49.log"
+    },
+    {
+      "command": "python3 tools/check-pair08-front-discovery-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/50.log"
+    },
+    {
+      "command": "python3 tools/check-pair08-front-cell-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/51.log"
+    },
+    {
+      "command": "python3 tools/check-pair04-front-discovery-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/52.log"
+    },
+    {
+      "command": "python3 tools/check-pair04-front-cell-plan.py --board hardware/coupon/rev-a/build/pair04-front-cell-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/53.log"
+    },
+    {
+      "command": "python3 tools/check-u39-supply-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/54.log"
+    },
+    {
+      "command": "python3 tools/check-fixed-routing-discovery.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/55.log"
+    },
+    {
+      "command": "python3 tools/check-charger-reference-plan.py --board hardware/coupon/rev-a/build/charger-reference-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/56.log"
+    },
+    {
+      "command": "python3 tools/check-usb-cc1-plan.py --board hardware/coupon/rev-a/build/usb-cc1-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/57.log"
+    },
+    {
+      "command": "python3 tools/check-column-latch-partial-plan.py",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/58.log"
+    },
+    {
+      "command": "python3 tools/check-vbus-sense-plan.py --board hardware/coupon/rev-a/build/vbus-sense-routing/prototype.kicad_pcb",
+      "exit_code": 0,
+      "log": "hardware/coupon/rev-a/build/vbus-sense-routing/source-check-logs/59.log"
+    }
+  ],
+  "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+  "stable_refills_per_replay": 3,
+  "status": "PASS_CAD_CONTINUITY_ONLY",
+  "unchanged_source_profiles": true,
+  "vbus_pads": 8,
+  "vbus_track_length_mm": 86.87113785433765,
+  "visual_review_manifest_sha256": "40e62197d87a273be79deb8617c7dbf12703a51182c2c505a5be99ea69d6eadd",
+  "visual_review_panels": 24
+}
