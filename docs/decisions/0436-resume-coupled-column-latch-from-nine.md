@@ -87,3 +87,28 @@ Independently recheck it,restore the column first under the existing30 mm
 bounds,then discover a fresh full LAT route against the selected nine-open
 Cu. Do not carry old twelve-open signal-route counters or presumed contacts
 forward. Every source/retirement/geometry/qualification gate remains.
+
+Fresh In2-preference and reverse front/full-span paths are rejected for
+new ground/USB or USB-only splits,respectively. Compare a proposed column
+front gateway from the actual fine In3 contact(84.28,7.75),via offset core
+(84.63,7.40),to supported upper stack(84.98,7.05). Five new ordinary/support
+items,ignored recipe SHA1c8622c05caaa8ca42c9d8d3e890d04a061ca13a7550dae44031cb34c29a95cc;recheck all
+full captures/holes/source groups before any further routing. Original
+single-item retirement scope and all bounds/gates remain unchanged.
+
+The first front core conflicts with retained MODE_BOOT_N In3 track
+c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad. Compare64 supported gateway poses:
+eight core offsets around(84.28,7.75) (diagonal±0.35 or axial0.50 mm),and
+eight analogous upper offsets around each core. Screen full captures,
+actual holes and every retained source group;accept an input only after
+three10-open refills with the authorized column split alone,original
+faces and zero orphans. No original MODE_BOOT_N or APP Cu is changed.
+
+All64 nearest gateway poses fail the full geometry/source input screen.
+Compare a fresh column surface-backbone search that discovers supported
+gateways along actual reachable source Cu rather than fixing nearest core
+coordinates. F/B lateral travel;In1/In4 vertical only;In2/In3 access legs
+at most2 mm actual Euclidean length,including finite endpoint leads.
+Keep0.050/weight24/2000000 states,twenty outer/eight core and two column-only
+full-span maxima,30 mm column and every original/input group/Cu/faces gate.
+This changes search restrictions only;no new selected PCB or relaxed rule.
