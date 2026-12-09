@@ -112,3 +112,10 @@ at most2 mm actual Euclidean length,including finite endpoint leads.
 Keep0.050/weight24/2000000 states,twenty outer/eight core and two column-only
 full-span maxima,30 mm column and every original/input group/Cu/faces gate.
 This changes search restrictions only;no new selected PCB or relaxed rule.
+
+The2 mm surface-access graph exhausts1150 states without a column join.
+Compare a5 mm actual plane-leg search ceiling to reach a supported gateway
+farther along the source's real inner-layer component. Keep the same30 mm
+column/20 outer/eight core/two full-span caps and all independent source/
+physical/qualification gates. This relaxes only a search restriction,not
+a copper,clearance,current or source-preservation acceptance requirement.

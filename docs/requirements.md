@@ -2063,3 +2063,9 @@ The unselected surface-backbone comparison follows [ADR0434](decisions/0434-surf
 The unselected inner battery-return comparison follows [ADR0435](decisions/0435-inner-protected-battery-return-comparison.md); the restored USB and ground groups must remain intact.
 
 The coupled column/LAT continuation from nine opens follows [ADR0436](decisions/0436-resume-coupled-column-latch-from-nine.md) and the exact single-item exception in ADR0383; all197 original pad groups and20244 other source Cu must be preserved.
+
+The additive CHARGER_EN2 alternative study follows [ADR0437](decisions/0437-additive-charger-control-reserve-route.md); all20245 original Cu and all197 groups remain mandatory,with no original-loop retirement authorized.
+
+The additive MODE_BOOT_N bypass comparison follows [ADR0438](decisions/0438-additive-boot-signal-layer-bypass.md); all original Cu/groups and the complete six-physical-pad boot/default-off topology remain intact.
+
+The ignored coupled boot/column/LAT comparison follows [ADR0439](decisions/0439-coupled-boot-column-signal-replacement.md). Only the exact original MODE_BOOT_N leaf and previously authorized COL_05_B leaf may be replaced; all197 original pad groups,all20243 other original Cu,six physical boot pads and every prior safety/selection gate remain mandatory.

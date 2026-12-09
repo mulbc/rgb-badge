@@ -38,3 +38,11 @@ four);battery core total4 including the two frozen left return cores.
 All physical/original/input preservation and complete8/selection gates
 remain. This comparison authorizes no new through/centre microvia or
 relaxation of any capture,clearance,hole,edge or electrical hold.
+
+The In2/In3/In4 graph exhausts766175 states. Compare F/In1/In2/In3/In4
+with F preference,at most six additional supported outer accesses and two
+additional offset cores,unchanged9.9 mm additional/30 mm total battery Cu.
+Combined ceilings27 outer/11 core;the battery return itself has at most
+thirteen outer/four core including the frozen left return. No new B Cu,
+through/centre microvia,original retirement or source/current/rule change.
+All preserved USB/GND/input/original group/Cu and complete8 gates remain.

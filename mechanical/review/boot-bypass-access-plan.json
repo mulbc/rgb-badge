@@ -1,0 +1,193 @@
+{
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        4100000,
+        84950000,
+        6800000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "MODE_BOOT_N",
+        84950000,
+        6800000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        6800000,
+        86450000,
+        7800000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "48b69f3e-9169-595c-95b4-7aad48262449",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "MODE_BOOT_N",
+        86450000,
+        7800000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "736dfc98-7f7f-5567-bef7-52c0e59a9360",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        85150000,
+        7700000,
+        84950000,
+        7900000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "dc764226-1668-5109-9539-ebb9d8f65115",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        7900000,
+        84950000,
+        8450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        86450000,
+        7800000,
+        85150000,
+        7700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "641b6915-2c03-549d-8ac1-9d28d230512d",
+      "via_type": null
+    }
+  ],
+  "complete_signal_join": false,
+  "conductor_mm": 6.639458831247143,
+  "fabrication_release_allowed": false,
+  "new_only_fault_rejections": [
+    "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+    "486165fa-98e6-539a-ae10-807a71101a21",
+    "48b69f3e-9169-595c-95b4-7aad48262449",
+    "641b6915-2c03-549d-8ac1-9d28d230512d",
+    "736dfc98-7f7f-5567-bef7-52c0e59a9360",
+    "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+    "dc764226-1668-5109-9539-ebb9d8f65115"
+  ],
+  "old_leaf_present": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad",
+  "original_contacts": [
+    {
+      "added_uuid": "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad"
+    },
+    {
+      "added_uuid": "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "f1683924-cfbd-547a-bade-13951d677e73"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "0aac96aa-fc3b-5a55-8831-2799d2c685f3"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "146bdd9f-22af-5dbc-bb7c-796c874d2d0f"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "555b41ff-4419-5180-9a16-8a3050c84858"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "61e9b702-7691-5df1-aa0a-6fe9bdd23f9d"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c2b91fc1-523b-514b-92de-237164abc7f5"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "ee874c00-add8-571e-88a9-06c600bf1c20"
+    },
+    {
+      "added_uuid": "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad"
+    },
+    {
+      "added_uuid": "dc764226-1668-5109-9539-ebb9d8f65115",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad"
+    }
+  ],
+  "poses": {},
+  "profiles": {
+    ".kicad_dru": "80c92b0cdef868dd0ef0037aa2f63d1266f709a2dd0326094735c75ffbd31a2e",
+    ".kicad_pro": "1141b004ecffd1e7e8e0c30cf21aeae7ce6381093df674998133d226ab9c27fb"
+  },
+  "retired_copper": [],
+  "selected": false,
+  "source_junction_copper": "f1683924-cfbd-547a-bade-13951d677e73",
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "target_junction_copper": "146bdd9f-22af-5dbc-bb7c-796c874d2d0f"
+}

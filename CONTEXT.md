@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+The [boot/column continuation](docs/development/boot-column-routing-continuation-2026-12-09.md) freezes a qualified seven-item additive boot bypass with all original groups/Cu/parts retained. The separately scoped coupled signal replacement remains an ignored access study;the selected source stays9 opens.
+
 **2026-12-08 selected —9 opens:** The [complete heartbeat join](docs/development/heartbeat-routing-2026-12-08.md) preserves all198 prior groups/all20072 attached original Cu and483 fixed parts. Native/physical9, exact inherited104, stable replays, three byte-exact inverse refills/nine empty zone XORs,55 fault/drill controls,63 source commands and24 visual panels pass. Continue from `led-heartbeat-routing-trial-114mm`. Zero opens and all qualification/541 historical centre-via/Gate A holds remain unfinished; fabrication is prohibited.
 
 The [nine-open continuation](docs/development/fixed-routing-from-nine-2026-12-08.md) rejects eight bounded signal studies and two source-access offset screens. Six unchanged-source refills preserve every group/Cu and54 exact empty zone XORs. A frozen32-addition endpoint/return recipe preserves every original group/Cu across three native RAM refills, but remains9 opens. Complete bridge feasibility continues; no further join is selected.
