@@ -65,3 +65,57 @@ rollback restores only the expected temporary column split at10 opens.
 Continue the previously authorized column-only full-span option in the
 same focused window. Do not accept the long rejected path or any source
 plane split as progress.
+
+The focused0.050 full-span comparison exhausts138410 states;its0.025
+refinement exhausts544769. Expanding the0.050 window to X65–89.5/Y0.7–20
+exhausts193279. These are bounded negative searches,not impossibility
+proofs. The public normalized input is `boot-column-access-plan.json`,SHA
+12c112c90c1e9a3d91b7c16bafd6b18ec353e849563a1231443834e6a7d1bb1f;
+its metadata correctly states20243 retained original items and10 opens,
+without carrying the earlier single-retirement count. A separate public
+native reconstruction passes the three exact expected-split refills,
+seven full captures/actual holes,six boot pads,all483 fixed parts and
+unchanged source profiles. No original APP item is removed.
+Compare the same surface-backbone restriction already described in0436,
+now from the qualified front gateway,with maximum2 mm real inner-plane
+access legs and supported column-only full-span option. Complete original
+group/Cu restoration and the30 mm column acceptance ceiling still apply.
+
+The source-front2 mm surface graph exhausts1378878 states without a join.
+Screen a separate main-column front access on real retained In4 Cu in
+X65–78/Y8.6–9.6,0.025 samples:direct-overlap0.30/0.10 In3/In4 capture,
+o dummy contact,offset0.50/0.30 core and supported upper pair through two
+ordinary0.20 legs. Compare eight0.35-diagonal/0.50-axial core offsets and
+analogous upper offsets,up to128 nearest geometry-clear inputs. Reject
+any full capture/hole failure or new original-group split across three
+refills. At most four additional vias/two tracks per endpoint input;the
+same20 outer/eight core,column30 mm and complete acceptance gates apply.
+This is additive target access within the already scoped comparison;
+no further original conductor retirement is authorized.
+
+All99 direct main-side captures pass actual hole spacing,but none supports
+one of the nearest offset-core/upper-pair combinations. Keep every old
+conductor. Compare ordinary In3 access legs up to2 mm actual length from
+those real contacts to a clear core,then the same eight upper offsets.
+Use0.025 samples,X73–78/Y7–12,max200000 states and128 geometry-clear native
+inputs. This lengthens only the proposed inner access search within the
+existing column30 mm/20 outer/eight core bounds;all source and final gates
+remain unchanged. No target-side PCB or original retirement is added.
+
+The2 mm In3 target-leg graph exhausts3854 states with no geometry-clear
+core/upper exit. Compare a5 mm leg ceiling,X70–80/Y5–15,at the same0.025
+samples/200000-state/128-input bounds. Keep the total column30 mm and all
+full capture/hole/original-group/native/selection requirements unchanged.
+This is the same5 mm access-search restriction already permitted in0436;
+it does not waive physical spacing or permit any further original removal.
+
+The5 mm main-side In3 graph exhausts4666 states with no core exit. Also
+screen direct B/In4 main-side captures over the same real In4 targets and
+0.025 region. This is the other supported adjacent outer span,with unchanged
+full capture/hole/edge/source checks and no new original retirement.
+
+The direct B/In4 main-side screen finds zero full-capture-clear positions
+among10057 real-contact samples. The99 In3/In4 positions all pass actual
+hole checks,but the wider5 mm leg search has no supported core exit.
+Preserve these negative results and the original nine-open selected source;
+none of these partial access inputs is a completed column/LAT route.

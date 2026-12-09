@@ -5,7 +5,7 @@ import json,math
 from collections import Counter
 import routing_heartbeat as source
 plan=source.ROOT/'mechanical/review/boot-bypass-access-plan.json'
-assert source.sha(plan)=='1bac3bed68d81dbfe19fe4210dbbf7ac922721ca33e9403ddc6f0724d4c83cee'
+assert source.sha(plan)=='ede919beadabfa7b90b14dceaa857dcd8a803ad977c99e2cd7685773be557de1'
 d=json.loads(plan.read_text());assert d['source_sha256']==source.BOARD_SHA==source.sha(source.OUTPUT)
 assert d['selected'] is d['fabrication_release_allowed'] is d['complete_signal_join'] is False
 assert d['poses']=={} and d['retired_copper']==[] and d['profiles']==source.PROFILES
@@ -21,7 +21,7 @@ assert abs(length-d['conductor_mm'])<1e-9 and length<8
 assert set(d['new_only_fault_rejections'])==ids
 assert d['old_leaf_present']=='c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad'
 checkpoint=source.ROOT/'mechanical/review/boot-bypass-access-checkpoint.json'
-assert source.sha(checkpoint)=='980fc6131a65dc86803fdd48abbeb5b066a8970a4274fe15b4d10351252e4677'
+assert source.sha(checkpoint)=='8bc494a19d4679900a013bc8910d9ecf869ea90b4434e8b3370c347d3f8d19fd'
 a=json.loads(checkpoint.read_text())
 assert a['plan_sha256']==source.sha(plan) and a['source_sha256']==source.BOARD_SHA
 assert a['status']=='PASS_ADDITIVE_CAD_ONLY' and a['selected'] is a['fabrication_release_allowed'] is False

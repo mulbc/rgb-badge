@@ -1,4 +1,5 @@
 {
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
   "board_sha256": "0b014a4a6ae40233d559b34ea2ddac92aae6185c92dea315082c6f603ca1b5cb",
   "fabrication_release_allowed": false,
   "fixed_parts": 483,
@@ -99,7 +100,7 @@
   "original_copper": 20245,
   "original_groups": 197,
   "physical_opens": 9,
-  "plan_sha256": "1bac3bed68d81dbfe19fe4210dbbf7ac922721ca33e9403ddc6f0724d4c83cee",
+  "plan_sha256": "ede919beadabfa7b90b14dceaa857dcd8a803ad977c99e2cd7685773be557de1",
   "selected": false,
   "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
   "stable_hashes": [
@@ -107,5 +108,6 @@
     "0b014a4a6ae40233d559b34ea2ddac92aae6185c92dea315082c6f603ca1b5cb",
     "0b014a4a6ae40233d559b34ea2ddac92aae6185c92dea315082c6f603ca1b5cb"
   ],
-  "status": "PASS_ADDITIVE_CAD_ONLY"
+  "status": "PASS_ADDITIVE_CAD_ONLY",
+  "validated_geometry_plan_sha256": "1bac3bed68d81dbfe19fe4210dbbf7ac922721ca33e9403ddc6f0724d4c83cee"
 }

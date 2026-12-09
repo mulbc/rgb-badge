@@ -7,9 +7,9 @@ import pcbnew as p
 import routing_heartbeat as source
 from routing_gauge_supply import contacts
 PLAN=source.ROOT/'mechanical/review/boot-bypass-access-plan.json'
-DIGEST='1bac3bed68d81dbfe19fe4210dbbf7ac922721ca33e9403ddc6f0724d4c83cee'
+DIGEST='ede919beadabfa7b90b14dceaa857dcd8a803ad977c99e2cd7685773be557de1'
 
-def full_captures(board,added):
+def full_captures(board,added,expected=2):
  objects=list(board.GetTracks())+[q for fp in board.GetFootprints() for q in fp.Pads()];layers=list(board.GetEnabledLayers().CuStack());bins=defaultdict(dict)
  def cells(box):return [(x,y) for x in range(box.GetX()//1000000,box.GetRight()//1000000+1) for y in range(box.GetY()//1000000,box.GetBottom()//1000000+1)]
  for o in objects:
@@ -28,7 +28,7 @@ def full_captures(board,added):
     if z.GetNetCode()==o.GetNetCode():continue
     other=p.SHAPE_CIRCLE(z.GetPosition(),z.GetWidth(l)//2) if isinstance(z,p.PCB_VIA) else z.GetEffectiveShape(l)
     assert not p.SHAPE.Collide(shape,other,199990),'Full designed access capture/Cu conflict'
- assert checked==2
+ assert checked==expected
  return checked
 
 def main():

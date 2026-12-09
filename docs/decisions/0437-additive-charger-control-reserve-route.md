@@ -63,3 +63,13 @@ against the actual new inner-layer route before any separate replacement
 proposal. Keep all original Cu/197 groups,real ports,20 mm/16 outer/four
 core/no-through,full geometry/hole and9-open/exact104 requirements. No old
 loop removal or clock selection is authorized by this comparison.
+
+The B-only-reserved six-layer0.050 graph also exhausts10159 states.
+Compare the same fixed-source/sink input at0.025 samples,keeping all
+original Cu,20 mm/16 outer/four core and the complete physical/source/
+qualification requirements. This changes sampling only;no original
+charger-control loop retirement is authorized.
+
+The0.025 B-reserved refinement exhausts39902 states without a bypass.
+Rollback remains9 opens with every source group/Cu,original faces and
+zero orphans. No PCB or original charger-control retirement results.

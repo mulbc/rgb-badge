@@ -62,7 +62,7 @@ The contained0.10 mm stub is omitted rather than counted as an essential
 path element. Final seven items:five ordinary tracks/two supported outer
 microvias,6.639458831247143 mm. Frozen public recipe
 `mechanical/review/boot-bypass-access-plan.json` SHA
-1bac3bed68d81dbfe19fe4210dbbf7ac922721ca33e9403ddc6f0724d4c83cee.
+ede919beadabfa7b90b14dceaa857dcd8a803ad977c99e2cd7685773be557de1.
 It retains all197 groups/20245 original Cu/483 fixed parts/six boot pads
 across three native9-open refills,full captures/holes/original faces and
 finite contacts. The independent new-only path passes;removing each of its
@@ -73,3 +73,8 @@ A separate public native reconstruction repeats the source/part/contact/
 full-capture/hole/refill/new-only/fault checks. No selected board changes.
 The explicit two-signal replacement comparison is separately scoped by
 ADR0439;this additive recipe itself still retires nothing.
+
+The public JSON adds the repository hardware SPDX field;its geometry is
+identical to the ignored active-plan SHA1bac3bed68d81dbfe19fe4210dbbf7ac922721ca33e9403ddc6f0724d4c83cee.
+The checkpoint explicitly records that validated geometry-plan digest and
+the licensed public encoding digest separately. No conductor changes.

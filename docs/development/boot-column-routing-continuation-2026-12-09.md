@@ -40,3 +40,23 @@ automatic approval review was abandoned;all those APP items remain intact.
 
 All electrical/timing/thermal/process/fit/controlled-stack,541 historical
 centre-via and independent Gate A requirements remain unresolved.
+
+The [public coupled input](../../mechanical/review/boot-column-access-plan.json)
+and [native partial checkpoint](../../mechanical/review/boot-column-access-checkpoint.json)
+can be reconstructed with `bash tools/check-boot-column-access.sh`.
+This nineteen-item/two-retirement input deliberately remains ten opens,
+with only the recorded column split. It is not a candidate for selection.
+Focused0.050,full-span0.050 and0.025,and expanded-window searches fail to
+complete that column;the full-board long path is rejected for old supply
+splits. Preserve these distinctions when resuming the search.
+
+The additive bypass commit aa20a17018952ed25726fd968e30d969c3df7c43 passes
+all69 local source commands and hosted run48310634297. Later access-study
+checks are recorded separately and do not imply a new selected board.
+
+Target-side access screens find99 full-capture/drill-clear In3/In4 poses,
+but no nearest core/upper exit;2 mm and5 mm fine inner-layer graphs exhaust
+3854 and4666 states. The B/In4 contact screen finds zero clear poses.
+These are bounded geometric negatives,not a proof that routing is impossible.
+The charger-control additive alternative also fails its finer39902-state
+screen. No additional original retirement or selected board change results.
