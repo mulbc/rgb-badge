@@ -72,3 +72,15 @@ The same focused supply reservation and original-group acceptance apply.
 Both single-direction searches reach 2,000,000 expansions using separate
 states for the counted vias. Neither reaches a complete latch join.
 The result is a bounded negative, rather than a proof of disconnection.
+
+The search from both ends also reaches the 2,000,000-state bound.
+Compare a 0.10 mm discovery grid with leads snapped to actual grid
+centres, preserving full native geometry screening and the same
+endpoint, via, length and source acceptance checks. The coarser grid
+reduces the number of positions per area. It is a separate bounded search
+and cannot establish feasibility outside its sampled geometry.
+
+The 0.10 mm two-ended comparison exhausts 1,093,936 states. The input
+reconstructs nine native and physical opens, with no original-group
+splits or orphan conductors. No complete latch closure was produced
+by the via-count or two-ended comparisons.
