@@ -2083,3 +2083,5 @@ The ignored trimmed column input and fresh latch continuation follow [ADR0444](d
 The [parallel row-3 anode screen](decisions/0445-additive-row-three-anode-bridge-screen.md) retains the existing row trace, row current limits, and default-off behavior. The study may add only a fully checked parallel path between the existing contacts.
 
 The [row-3/latch CAD comparison](decisions/0446-row-three-bypass-latch-core-comparison.md) allows one exact equal-layer, equal-width row trace substitution in memory. Retain all other original row conductors and the complete switched-row topology. Independent electrical review is required before selecting a route that changes the row current path.
+
+The [front-only latch bridge comparison](decisions/0447-front-latch-bridge-with-qualified-endpoints.md) uses 25 exact outer accesses and six cores at verified endpoints, with no bridge drilling. Complete original connectivity, all existing spacing rules and the eight-open acceptance checks apply.

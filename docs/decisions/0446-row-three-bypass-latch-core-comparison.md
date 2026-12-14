@@ -63,3 +63,15 @@ The independent local subset is preserved in
 Its verified front capture is (79.40, 9.70) and the module-side join is
 open. The normalized search input SHA-256 is
 e085a9f0be0c1c7d5df4d822eb097e068cc7b621a86c9ec2a53585bcc0932093.
+
+On the module side, compare only the five proposed items from the
+retained B.Cu contact at (32.75, 8.50) to the offset core at (33.25, 8.00)
+and sample an In2-to-front exit in X32.5–35/Y6.5–9.5. These are endpoint
+comparisons. The separate complete-route via and source acceptance limits
+still apply.
+
+For the six-layer follow-up, exclude new In3/In4 lateral copper and drill
+captures in X70–80/Y28–32.5 around the lower-edge supply neck. The prior
+proposed bridges through this strip cut original supplies. This search
+restriction protects that known area while preserving the original full
+native continuity and geometry acceptance criteria.

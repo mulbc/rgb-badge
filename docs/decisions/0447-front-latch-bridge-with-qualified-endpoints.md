@@ -1,0 +1,39 @@
+<!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
+
+# ADR0447: Compare a front-layer latch bridge between qualified endpoints
+
+Date: 2026-12-14
+
+Status: Ignored RAM comparison.
+
+The U1-facing capture at (79.40, 9.70) and module-facing capture at
+(33.25, 7.55) each have a real physical connection to their respective
+latch group. The combined endpoint input passes three nine-open refills
+with the original supply groups and retained source copper intact.
+It uses 25 outer microvias and six cores. Permit these 25 exact outer
+accesses for this front-only comparison. The two additional outer
+accesses beyond the earlier complexity bound are in the module-side
+stack and support eliminating lateral travel through the power planes.
+Use no further drilling for this comparison.
+
+Compare ordinary 0.20 mm front copper between the two actual captures
+with the unchanged 0.20 mm clearance and edge rules. Keep the 180 mm
+latch and 220 mm total conductor limits and the four exact substitutions
+already scoped in ADR0446. Require eight native and physical opens,
+full original group and retained copper preservation, unchanged supply
+faces, and zero orphans. All exact design-rule, replay, independent
+electrical, and fabrication gates remain in force.
+
+The front-only bounded graph exhausts 591 states. In1-only and In2-only
+comparisons exhaust 191 and 558 states respectively. The complete
+unrestricted bridge from the front capture cuts seven original USB supply
+pads and three protected-battery pads and is rejected. Compare a front
+backbone with short In1 crossings and at most four additional supported
+F/In1 microvias. Keep the original clearance, actual hole checks and
+unchanged source-group acceptance. This comparison excludes lateral
+routing on the interior supply planes and adds no core drill.
+
+The combined endpoint evidence is frozen in the
+[module access study](../../mechanical/review/latch-module-front-access-study.json).
+The four-transition front/In1 comparison exhausts 83,163 states. The
+existing nine-open board remains the selected routing study.
