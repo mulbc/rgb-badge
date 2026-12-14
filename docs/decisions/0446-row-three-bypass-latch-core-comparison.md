@@ -96,3 +96,10 @@ The battery group survives the first 148 additions. Adding In4 element
 interactions with the preceding route geometry.
 Compare a focused X71.8–73.0/Y29.8–32.5 exclusion for new In3/In4 copper
 and captures, retaining the complete physical and source acceptance checks.
+
+The narrowed supply reservation exhausts 1,559,284 states in the
+full-layer front-preferred comparison. Its via-bounded counterpart
+exhausts 1,213,740 states, and the focused cut-location comparison
+exhausts 1,214,097. Every trial returns to the verified nine-open input.
+No complete latch bridge passed. The selected source keeps nine opens,
+and the published two-endpoint reconstruction remains reproducible.
