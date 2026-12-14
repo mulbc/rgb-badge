@@ -37,3 +37,16 @@ The combined endpoint evidence is frozen in the
 [module access study](../../mechanical/review/latch-module-front-access-study.json).
 The four-transition front/In1 comparison exhausts 83,163 states. The
 existing nine-open board remains the selected routing study.
+
+Compare the same two endpoints in the supported six-layer graph with
+transition limits enforced during search rather than after extraction.
+Allow up to four new outer accesses and two new offset cores, all
+screened by the physical rules. Keep the lower-edge supply exclusion
+from ADR0446. Use the same conductor ceilings and strict original-group
+and eight-open acceptance. This is an alternative bounded CAD comparison.
+
+Run `tools/check-restored-column-routing.py --latch-endpoints` with the
+KiCad Python runtime to reconstruct the two published plans together.
+The independent check verifies exact source geometry and retained copper,
+all 31 full via captures, physical drill spacing, the actual U1.27 and
+R4.1 front connections, and all original groups over three nine-open refills.
