@@ -75,3 +75,8 @@ are verified access inputs. Both full signal joins remain open.
   The two display-control endpoint recipes coexist across three fills
   with all original connections preserved and nine opens.
   [Display-control comparison](decisions/0449-shared-display-control-access.md)
+- The 114 × 33 mm study closes DISPLAY_CLEAR_OK and restores the split
+  ground branch. It reproduces eight opens, zero orphans and the exact
+  104 inherited DRC findings. Case fit and candidate selection remain
+  open. The selected 114 × 32.50 mm board still has nine opens.
+  [Outline comparison and validated replay](decisions/0449-shared-display-control-access.md)

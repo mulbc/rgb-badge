@@ -58,12 +58,29 @@ def load_display_control_endpoints():
                 current_copper_items=20291, endpoint_ports=ports)
 
 
+def widen_lower_edge(board):
+    moved = 0
+    for edge in board.GetDrawings():
+        if edge.GetLayer() != pcb.Edge_Cuts:
+            continue
+        for point, setter in [(edge.GetStart(), edge.SetStart), (edge.GetEnd(), edge.SetEnd)]:
+            if point.y == 32500000:
+                setter(pcb.VECTOR2I(point.x, 33000000))
+                moved += 1
+    outline = pcb.SHAPE_POLY_SET()
+    assert moved == 4 and board.GetBoardPolygonOutlines(outline, False)
+    assert (outline.BBox().GetWidth(), outline.BBox().GetHeight()) == (114000000, 33000000)
+
+
 def verify(plan, capture_count):
     assert source.sha(source.OUTPUT) == source.BOARD_SHA
     retired = {row['uuid']: row['signature'] for row in plan['retired_copper']}
     additions = plan['added_copper']
     old = pcb.LoadBoard(str(source.OUTPUT))
     trial = pcb.LoadBoard(str(source.OUTPUT))
+    if 'outline_mm' in plan:
+        assert plan['outline_mm'] == [114, 33]
+        widen_lower_edge(trial)
     signature = source.helper()['signature']
     held = []
     for track in list(trial.GetTracks()):
@@ -108,6 +125,8 @@ def verify(plan, capture_count):
                   row['signature'] == ['via', pad.GetNetname(), *position,
                                        'F.Cu', 'In1.Cu', 300000, 100000]]
         endpoint_faces[pad.m_Uuid.AsString()] = front
+    expected_opens = plan.get('physical_opens', 9)
+    completed_net = plan.get('completed_net')
     for _ in range(3):
         pcb.ZONE_FILLER(trial).Fill(trial.Zones())
         trial.BuildConnectivity()
@@ -117,18 +136,22 @@ def verify(plan, capture_count):
             connected, retained = lookup[anchor]
             assert group <= connected and copper - retired.keys() <= retained, pads[anchor].GetNetname()
         assert attached == items.keys() and len(items) == plan['current_copper_items']
-        assert trial.GetConnectivity().GetUnconnectedCount(False) == len(current) - 188 == 9
+        assert trial.GetConnectivity().GetUnconnectedCount(False) == len(current) - 188 == expected_opens
         for name, count in [('COL_05_B', 17), ('ROW_SEL_00', 3), ('MODE_BOOT_N', 6)]:
             members = {uid for uid, pad in current_pads.items() if pad.GetNetname() == name}
             assert len(members) == count and lookup[next(iter(members))][0] == members
         for pad, front in endpoint_faces.items():
             assert front in lookup[pad][1]
+        if completed_net:
+            members = {uid for uid, pad in current_pads.items() if pad.GetNetname() == completed_net}
+            assert len(members) == 4 and lookup[next(iter(members))][0] == members
         source.original_via_faces(trial)
         source.ground_faces(trial)
     assert source.sha(source.OUTPUT) == source.BOARD_SHA
     for suffix, digest in source.PROFILES.items():
         assert source.sha(source.OUTPUT.with_suffix(suffix)) == digest
-    print(f'Three nine-open refills preserve each original pad group and {20245-len(retired)} retained conductors')
+    print(f'Three refills at {expected_opens} opens preserve every original pad group '
+          f'and {20245-len(retired)} retained conductors')
 
 
 def main():
@@ -137,11 +160,22 @@ def main():
     mode.add_argument('--latch-endpoints', action='store_true', help='Check both verified latch endpoint accesses')
     mode.add_argument('--display-control-endpoints', action='store_true',
                       help='Check the combined clear and seen endpoint accesses')
+    mode.add_argument('--wider-clear-study', action='store_true',
+                      help='Check the unselected 33 mm clear-signal outline study')
     args = parser.parse_args()
     if args.latch_endpoints:
         verify(load_latch_endpoints(), capture_count=31)
     elif args.display_control_endpoints:
         verify(load_display_control_endpoints(), capture_count=26)
+    elif args.wider_clear_study:
+        path = source.ROOT / 'mechanical/review/wider-clear-routing-study.json'
+        assert source.sha(path) == '383788e8fa6555e09c78fe8e385b9c36183aa794fe838f0d88983e3189031a39'
+        plan = json.loads(path.read_text())
+        assert plan['source_sha256'] == source.BOARD_SHA
+        assert plan['native_opens'] == plan['physical_opens'] == 8
+        assert plan['completed_net'] == 'DISPLAY_CLEAR_OK' and not plan['retired_copper']
+        assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
+        verify(plan, capture_count=28)
     else:
         checks = runpy.run_path(str(source.ROOT / 'tools/check-restored-column-routing-plan.py'))
         verify(checks['load_plan'](), capture_count=18)
