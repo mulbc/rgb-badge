@@ -1,11 +1,15 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
 The [routing closure checklist](docs/routing-closure-todos.md) tracks the
-eight remaining connections and the evidence required to select each successor.
+seven remaining connections and the evidence required to select each successor.
+
+**2026-12-14 selected — seven opens.** The [heartbeat sense checkpoint](docs/decisions/0451-heartbeat-seen-on-33mm-outline.md)
+closes HEARTBEAT_SEEN and preserves the complete eight-open board. Continue
+from `led-seen-routing-trial-114x33mm`.
 
 **2026-12-14 selected — eight opens.** The [33 mm clear-signal checkpoint](docs/decisions/0450-adopt-33mm-routing-outline.md)
 closes DISPLAY_CLEAR_OK and preserves every original conductor and pad group.
-Continue from `led-clear-routing-trial-114x33mm`. Enclosure design follows
+The preceding source is `led-clear-routing-trial-114x33mm`. Enclosure design follows
 the PCB. Fit verification and independent Gate A remain open.
 
 The [boot/column continuation](docs/development/boot-column-routing-continuation-2026-12-09.md) freezes a qualified seven-item additive boot bypass with all original groups/Cu/parts retained. The separately scoped coupled signal replacement remains an ignored access study;the selected source stays9 opens.

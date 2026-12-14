@@ -2,9 +2,9 @@
 
 # Coupon Rev A routing closure TODOs
 
-Current selected board: [114 × 33 mm clear-signal checkpoint](../hardware/coupon/rev-a/staging/led-clear-routing-trial-114x33mm.kicad_pcb).
-Baseline: eight KiCad and eight independently counted opens, 196 original
-pad groups, 20,465 attached copper items, and 104 inherited design-rule
+Current selected board: [114 × 33 mm heartbeat checkpoint](../hardware/coupon/rev-a/staging/led-seen-routing-trial-114x33mm.kicad_pcb).
+Baseline: seven KiCad and seven independently counted opens, 195 original
+pad groups, 20,613 attached copper items, and 104 inherited design-rule
 findings. Mark a connection complete only after a selected successor passes
 the acceptance checks below. Record partial trials separately.
 
@@ -22,15 +22,15 @@ the acceptance checks below. Record partial trials separately.
 Prior evidence: [clock pocket and placement tests](development/clock-seen-routing-continuation-2026-12-08.md)
 and [latch endpoint and bridge tests](decisions/0447-front-latch-bridge-with-qualified-endpoints.md).
 
-## 2. Close the two display-control links — in progress
+## 2. Close the two display-control links — complete
 
 - [x] Verify that both endpoint recipes coexist with all original groups.
 
 - [ ] Reserve a surface corridor for both links without cutting the
   measured USB supply and protected-battery connections.
 - [x] Close `DISPLAY_CLEAR_OK` from U50.2 to the U49.2 group.
-- [ ] Close `HEARTBEAT_SEEN` from U50.6 to U49.3.
-- [ ] Refill and verify all original groups after each join.
+- [x] Close `HEARTBEAT_SEEN` from U50.6 to U49.3.
+- [x] Refill and verify all original groups after each join.
 
 The [clear endpoint plan](../mechanical/review/clear-front-access-plan.json)
 and [seen endpoint plan](../mechanical/review/seen-front-access-plan.json)
@@ -81,3 +81,7 @@ provided the verified access inputs for the two links.
   designed around the finished PCB. The wider outline is now the working
   routing source and enclosure fit remains open.
   [Outline comparison and validated replay](decisions/0449-shared-display-control-access.md)
+- The controller-side HEARTBEAT_SEEN bridge reaches seven opens with
+  no ground return changes. Three refills, the exact 104-finding DRC
+  ledger and an exact inverse support selection.
+  [Heartbeat checkpoint](decisions/0451-heartbeat-seen-on-33mm-outline.md)

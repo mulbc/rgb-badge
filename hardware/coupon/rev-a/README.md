@@ -1,5 +1,11 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+**2026-12-14 selected — seven opens.** The [heartbeat checkpoint](staging/led-seen-routing-trial-114x33mm.kicad_pcb)
+closes HEARTBEAT_SEEN, preserving all 196 earlier groups and all 20,465
+source conductors. Use it as the working routing source. Enclosure fit
+and independent Gate A remain pending.
+[Selection and rollback evidence](../../../docs/decisions/0451-heartbeat-seen-on-33mm-outline.md)
+
 **2026-12-14 selected — eight opens.** The [114 × 33 mm KiCad checkpoint](staging/led-clear-routing-trial-114x33mm.kicad_pcb)
 closes DISPLAY_CLEAR_OK and restores the local ground return. Three refills
 preserve every earlier group and all 20,245 source conductors. KiCad and

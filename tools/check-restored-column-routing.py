@@ -83,12 +83,13 @@ def load_wider_clear_study():
     return plan
 
 
-def verify(plan, capture_count):
-    assert source.sha(source.OUTPUT) == source.BOARD_SHA
+def verify(plan, capture_count, parent=source.OUTPUT):
+    parent_sha = plan.get('source_sha256', source.BOARD_SHA)
+    assert source.sha(parent) == parent_sha
     retired = {row['uuid']: row['signature'] for row in plan['retired_copper']}
     additions = plan['added_copper']
-    old = pcb.LoadBoard(str(source.OUTPUT))
-    trial = pcb.LoadBoard(str(source.OUTPUT))
+    old = pcb.LoadBoard(str(parent))
+    trial = pcb.LoadBoard(str(parent))
     if 'outline_mm' in plan:
         assert plan['outline_mm'] == [114, 33]
         move_lower_edge(trial, 32500000, 33000000)
@@ -127,7 +128,8 @@ def verify(plan, capture_count):
     assert access['full_captures'](trial, added, expected=capture_count) == capture_count
     source.hole_audit(trial, added)
     pads, groups, original_attached = source.components(old)
-    assert len(groups) == 197 and len(original_attached) == 20245
+    assert len(groups) == plan.get('original_groups', 197)
+    assert len(original_attached) == plan.get('original_copper', 20245)
     endpoint_faces = {}
     for (reference, number), position in plan.get('endpoint_ports', {}).items():
         part = trial.FindFootprintByReference(reference)
@@ -155,14 +157,15 @@ def verify(plan, capture_count):
             assert front in lookup[pad][1]
         if completed_net:
             members = {uid for uid, pad in current_pads.items() if pad.GetNetname() == completed_net}
-            assert len(members) == 4 and lookup[next(iter(members))][0] == members
+            assert len(members) == plan.get('completed_net_pads', 4)
+            assert lookup[next(iter(members))][0] == members
         source.original_via_faces(trial)
         source.ground_faces(trial)
-    assert source.sha(source.OUTPUT) == source.BOARD_SHA
+    assert source.sha(parent) == parent_sha
     for suffix, digest in source.PROFILES.items():
-        assert source.sha(source.OUTPUT.with_suffix(suffix)) == digest
+        assert source.sha(parent.with_suffix(suffix)) == digest
     print(f'Three refills at {expected_opens} opens preserve every original pad group '
-          f'and {20245-len(retired)} retained conductors')
+          f'and {len(original_attached)-len(retired)} retained conductors')
     return trial
 
 
