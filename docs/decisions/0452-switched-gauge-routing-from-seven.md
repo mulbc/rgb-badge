@@ -1,0 +1,91 @@
+<!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
+
+# ADR 0452 Switched gauge routing comparison from seven opens
+
+Date: 2026-12-14
+
+Compare an additive route from the U35.2/U35.3 group to the existing
+six-pad `+BAT_GAUGE_SW` group on the selected 33 mm board. The
+[MAX17048 TDFN pin diagram](https://www.analog.com/media/en/technical-documentation/data-sheets/MAX17048-MAX17049.pdf#page=6)
+and the existing gauge capture contract identify CELL and VDD on pins
+2 and 3. The exact previously recorded PDF remains unavailable locally.
+This comparison keeps the captured switch topology, pad assignment, I²C
+isolation and all device settings.
+
+Use the surface backbone with the known supply window reserved, ordinary
+0.20 mm track and only the established via spans. Require no original
+copper retirement, all prior groups and copper after refill, six matching
+opens, no orphans and no new DRC findings before selection.
+
+Compare the charger-temperature route separately using the same geometry
+rules, from TH1.1 to the existing U41.1/TP34.1 group. Keep TH1's location,
+the charger thresholds and all qualifications fixed. Murata's
+[part-number list](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-ntc-2508.ashx?cvid=20250930011345000000&la=en#page=2)
+identifies the specified part. The exact delivery drawing remains needed
+for selection. The route comparison only builds on the existing captured
+contacts.
+
+The first charger-temperature route exhausts 3,035 states. Compare bent
+rear leads from the existing TH1.1 pad within 2 mm, using 0.025 mm samples
+and full B/In4 capture and hole checks. Keep the placement fixed.
+
+The 2 mm screen reaches 4,432 rear lead samples with zero geometrically
+clear captures. The densest foreign copper includes In4 COL_02_R,
+COL_00_B, COL_02_B and ROW_SEL_05. Expand the fixed-pad lead search to
+3.5 mm to check whether an exterior capture is accessible before
+considering any change to those conductors.
+
+The 3.5 mm screen reaches 8,295 rear lead samples and still finds zero
+positions with full copper clearance. No footprint move or charger
+configuration change is selected.
+
+For USB corridor planning, inventory the four existing rear-side data
+pads separately for finite rear leads and supported B/In4 access within
+1.0 mm. This read-only screen does not choose a differential spacing or
+impedance. Those depend on the controlled stack and reference geometry.
+
+The first screen finds zero access alternatives at R45.2, six at R46.2,
+and 61 and 693 at U32.2 and U32.6, respectively. Expand the resistor-side
+screen to 2 mm and compare whether any two alternatives can coexist
+without crossing lead copper or violating hole-to-hole clearance.
+
+The larger resistor-side screen still finds zero at R45.2 and six at
+R46.2. The existing USB_DN_MCU In4 segment from (43.2, 8.95) to
+(47.3, 8.95) mm overlaps all 238 reachable R45.2 capture positions.
+For planning only, compute the possible capture positions conditional
+on moving that exact track. Keep it on the board and in the connectivity
+model. Use the result to decide whether a coupled pair layout is
+worth testing.
+
+The conditional screen identifies 100 geometrically available R45.2
+captures. Both the pad-centered R45.2 candidate at (46.75, 8.75) mm
+and the offset R46.2 candidate at (49.55, 8.75) mm contact their own
+pads directly. Their centers are 2.80 mm apart. Reserve both capture
+envelopes and compare an additive In3/In4 alternate between the two
+ends of the USB_DN_MCU obstruction, leaving the original conductor
+in place. Allow up to two supported adjacent microvias and at most
+10 mm of added copper. Any subsequent replacement requires a paired
+electrical and controlled-stack review.
+
+The local In3/In4 alternate exhausts 10,105 states. The existing
+USB_DN_MCU trace stays in place and no differential join is selected.
+Compare the same contacts with a rear-side B/In4 alternate and both
+capture envelopes still reserved.
+
+The rear comparison exhausts 9,845 states. As a geometry inventory,
+compare R45 offsets of up to 0.50 mm at fixed orientation. Require both
+lands to clear foreign copper, the original connected pad to retain
+direct contact with existing copper, and the moved resistor to clear
+nearby courtyards before considering the access geometry.
+
+All 81 placements clear the neighboring courtyards. Forty-one retain
+R45.1's direct contact with the existing trace. Only the original
+placement clears the foreign copper and retains that contact. A new
+USB escape therefore needs a coupled local copper and placement study.
+
+The forward gauge route reaches the one-million-state bound and returns
+to the seven-open board. Compare the reverse direction from the existing
+switched group toward U35 without changing those constraints.
+
+The reverse search also reaches one million states without joining the
+groups. The selected checkpoint still has seven opens.

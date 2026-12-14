@@ -85,3 +85,11 @@ provided the verified access inputs for the two links.
   no ground return changes. Three refills, the exact 104-finding DRC
   ledger and an exact inverse support selection.
   [Heartbeat checkpoint](decisions/0451-heartbeat-seen-on-33mm-outline.md)
+- The SCLK pad capture works on the seven-open board. Neither direction
+  of the fine bridge search reached a join.
+  [Clock comparison](decisions/0451-heartbeat-seen-on-33mm-outline.md)
+- The R45.2 USB escape is obstructed by an existing In4 trace. The
+  tested local bypasses and small placement shifts did not resolve it.
+  The fixed thermistor has no capture in the tested area, and both
+  gauge searches reached their bounds.
+  [Routing evidence](decisions/0452-switched-gauge-routing-from-seven.md)

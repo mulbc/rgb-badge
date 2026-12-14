@@ -34,3 +34,12 @@ survive before searching from the physical SCLK capture.
 The original-resolution SCLK comparison retains every seven-open group
 and exhausts 8,261 states. Compare 0.025 mm sampling from the same
 capture, with an In2 preference and the same scoped recipe.
+
+The fine forward search exhausts 32,262 states, again preserving seven
+opens and every required group and conductor on rollback. Compare the
+fine search in reverse, starting from the attached controller group and
+keeping the physical driver capture as the destination.
+
+The fine reverse search reaches its 750,000-state bound. It leaves
+unexplored paths and returns to the seven-open input with the earlier
+routes intact.
