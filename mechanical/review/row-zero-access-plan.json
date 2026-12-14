@@ -1,0 +1,176 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "added_copper": [
+    {
+      "signature": [
+        "via",
+        "ROW_SEL_00",
+        76050000,
+        9700000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "141c6e65-f6dd-5844-b986-af19ef65e156",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        75700000,
+        10650000,
+        76050000,
+        9700000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "1397eb7c-d0fe-57b1-9f28-0661947d1bc8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        76050000,
+        9700000,
+        76625000,
+        9300000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "eff4b6d6-479c-5f9d-ba42-11470ac197b4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        76625000,
+        9300000,
+        76800000,
+        9200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "1ca0ba1f-f754-5f24-8907-4a1f7929da3f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        76800000,
+        9200000,
+        76975000,
+        9200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "b22c003e-049f-51b0-a2d9-32a7ee4d1bca",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        76975000,
+        9200000,
+        77100000,
+        9225000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "a33cb7b9-189f-534d-ab78-af06fdf8f4d2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        77100000,
+        9225000,
+        77750000,
+        9650000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "431880d2-55b4-5f77-a703-a31d7d2b7edd",
+      "via_type": null
+    }
+  ],
+  "complete_signal_join": false,
+  "conductor_mm": 2.9935122827696614,
+  "fabrication_release_allowed": false,
+  "masked_single_item_controls": [
+    "a33cb7b9-189f-534d-ab78-af06fdf8f4d2",
+    "b22c003e-049f-51b0-a2d9-32a7ee4d1bca"
+  ],
+  "new_only_fault_rejections": [
+    "1397eb7c-d0fe-57b1-9f28-0661947d1bc8",
+    "141c6e65-f6dd-5844-b986-af19ef65e156",
+    "1ca0ba1f-f754-5f24-8907-4a1f7929da3f",
+    "431880d2-55b4-5f77-a703-a31d7d2b7edd",
+    "eff4b6d6-479c-5f9d-ba42-11470ac197b4"
+  ],
+  "old_leaf_present": "987a9505-c355-5306-a183-4fa4d5ec0b07",
+  "original_contacts": [
+    {
+      "added_uuid": "1397eb7c-d0fe-57b1-9f28-0661947d1bc8",
+      "layer": "In2.Cu",
+      "pad": null,
+      "source_uuid": "5d3aaf69-1bc8-5939-b073-655a6af272f7"
+    },
+    {
+      "added_uuid": "1397eb7c-d0fe-57b1-9f28-0661947d1bc8",
+      "layer": "In2.Cu",
+      "pad": null,
+      "source_uuid": "987a9505-c355-5306-a183-4fa4d5ec0b07"
+    },
+    {
+      "added_uuid": "1397eb7c-d0fe-57b1-9f28-0661947d1bc8",
+      "layer": "In2.Cu",
+      "pad": null,
+      "source_uuid": "a4481a52-a5b8-5d1f-a36d-bea996ba00f6"
+    },
+    {
+      "added_uuid": "141c6e65-f6dd-5844-b986-af19ef65e156",
+      "layer": "In2.Cu",
+      "pad": null,
+      "source_uuid": "987a9505-c355-5306-a183-4fa4d5ec0b07"
+    },
+    {
+      "added_uuid": "431880d2-55b4-5f77-a703-a31d7d2b7edd",
+      "layer": "In1.Cu",
+      "pad": null,
+      "source_uuid": "7d3b2ec8-5b97-52ea-8553-232a0bfded61"
+    },
+    {
+      "added_uuid": "431880d2-55b4-5f77-a703-a31d7d2b7edd",
+      "layer": "In1.Cu",
+      "pad": null,
+      "source_uuid": "ee04b90e-491d-581e-b556-c31831009bed"
+    }
+  ],
+  "paired_fault_rejections": [
+    [
+      "a33cb7b9-189f-534d-ab78-af06fdf8f4d2",
+      "1397eb7c-d0fe-57b1-9f28-0661947d1bc8"
+    ],
+    [
+      "b22c003e-049f-51b0-a2d9-32a7ee4d1bca",
+      "1397eb7c-d0fe-57b1-9f28-0661947d1bc8"
+    ]
+  ],
+  "poses": {},
+  "profiles": {
+    ".kicad_dru": "80c92b0cdef868dd0ef0037aa2f63d1266f709a2dd0326094735c75ffbd31a2e",
+    ".kicad_pro": "1141b004ecffd1e7e8e0c30cf21aeae7ce6381093df674998133d226ab9c27fb"
+  },
+  "retired_copper": [],
+  "selected": false,
+  "source_junction_copper": "5d3aaf69-1bc8-5939-b073-655a6af272f7",
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "target_junction_copper": "7d3b2ec8-5b97-52ea-8553-232a0bfded61"
+}

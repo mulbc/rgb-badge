@@ -2069,3 +2069,13 @@ The additive CHARGER_EN2 alternative study follows [ADR0437](decisions/0437-addi
 The additive MODE_BOOT_N bypass comparison follows [ADR0438](decisions/0438-additive-boot-signal-layer-bypass.md); all original Cu/groups and the complete six-physical-pad boot/default-off topology remain intact.
 
 The ignored coupled boot/column/LAT comparison follows [ADR0439](decisions/0439-coupled-boot-column-signal-replacement.md). Only the exact original MODE_BOOT_N leaf and previously authorized COL_05_B leaf may be replaced; all197 original pad groups,all20243 other original Cu,six physical boot pads and every prior safety/selection gate remain mandatory.
+
+The ignored proposed-only USB supply jumper layer exchange follows [ADR0440](decisions/0440-proposed-usb-return-bottom-exchange.md). No original conductor or component moves; complete original battery/USB/GND and all197 groups/20245 Cu must survive together before an eight-open successor is considered.
+
+The ignored fine upper USB supply access comparison follows [ADR0441](decisions/0441-fine-upper-usb-endpoint-access.md), within ADR0428's unchanged conductor/via bounds. Partial endpoints must preserve every current input group; only complete restoration of all original groups/Cu can support an eight-open successor.
+
+The ignored additive row-zero control alternative follows [ADR0442](decisions/0442-additive-row-zero-control-bridge.md). All original Cu/groups/parts and the Q0/gate/pulldown/default-off topology remain intact; no original row-control retirement is authorized by that study.
+
+The ignored coupled row-control/column/LAT comparison follows [ADR0443](decisions/0443-coupled-row-control-column-access.md). Only its three exact named signal tracks may be replaced; all197 original pad groups,all20242 other original Cu,unchanged row/boot/default-off topology and every complete eight-open/qualification gate remain mandatory.
+
+The ignored trimmed column input and fresh latch continuation follow [ADR0444](decisions/0444-trim-unused-column-access-before-latch.md). Its23-outer routing bound accounts for the qualified boot/row accesses while keeping all physical rules,three named original replacements,all197 original groups/all20242 retained source Cu and complete eight-open acceptance unchanged.
