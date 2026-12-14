@@ -2085,3 +2085,7 @@ The [parallel row-3 anode screen](decisions/0445-additive-row-three-anode-bridge
 The [row-3/latch CAD comparison](decisions/0446-row-three-bypass-latch-core-comparison.md) allows one exact equal-layer, equal-width row trace substitution in memory. Retain all other original row conductors and the complete switched-row topology. Independent electrical review is required before selecting a route that changes the row current path.
 
 The [front-only latch bridge comparison](decisions/0447-front-latch-bridge-with-qualified-endpoints.md) uses 25 exact outer accesses and six cores at verified endpoints, with no bridge drilling. Complete original connectivity, all existing spacing rules and the eight-open acceptance checks apply.
+
+The [routing closure tracker](routing-closure-todos.md) lists the nine selected opens and their acceptance evidence. The [shared U1 clock corridor comparison](decisions/0448-shared-u1-clock-corridor-placement-comparison.md) extends the ignored placement screen while keeping the original connectivity, clearance and safety requirements.
+
+The [shared display-control access comparison](decisions/0449-shared-display-control-access.md) applies those requirements to the combined endpoint recipes before bridge search.

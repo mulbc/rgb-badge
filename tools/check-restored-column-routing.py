@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
-"""Independently reconstruct the column routing trial in memory."""
+"""Independently reconstruct additive and scoped routing trials in memory."""
 import argparse
 import json
 import runpy
@@ -24,10 +24,38 @@ def load_latch_endpoints():
     left['added_copper'] += right['added_copper']
     left['current_copper_items'] = right['combined_copper_items']
     left['endpoint_ports'] = {
-        'U1': ('27', [79400000, 9700000]),
-        'R4': ('1', right['module_front_capture_iu']),
+        ('U1', '27'): (79400000, 9700000),
+        ('R4', '1'): right['module_front_capture_iu'],
     }
     return left
+
+
+def load_display_control_endpoints():
+    folder = source.ROOT / 'mechanical/review'
+    recipes = [
+        ('clear', '4dc8c81c5965db1ec73a8ad1dd52f14d19f089d6b966077b17efc2d12ebfe77e',
+         (13250000, 2200000), (103400000, 20500000)),
+        ('seen', '1eabe1c427263623f1919e8f9b93de4c237a3bb3c97f59d827cdfca95e29c1c2',
+         (10250000, 2200000), (112800000, 25600000)),
+    ]
+    added = {}
+    ports = {}
+    for name, digest, origin, destination in recipes:
+        path = folder / f'{name}-front-access-plan.json'
+        assert source.sha(path) == digest
+        recipe = json.loads(path.read_text())
+        assert recipe['source_sha256'] == source.BOARD_SHA
+        assert recipe['native_opens'] == recipe['physical_opens'] == 9
+        assert not any(recipe[key] for key in ('retired_copper', 'selected',
+                                              'complete_signal_join', 'fabrication_release_allowed'))
+        for row in recipe['added_copper']:
+            assert added.setdefault(row['uuid'], row) == row
+        for key, position in [('source_port', origin), ('target_port', destination)]:
+            reference, number = recipe[key]
+            ports[reference, number] = position
+    assert len(added) == 46 and len(ports) == 4
+    return dict(added_copper=list(added.values()), retired_copper=[],
+                current_copper_items=20291, endpoint_ports=ports)
 
 
 def verify(plan, capture_count):
@@ -72,6 +100,14 @@ def verify(plan, capture_count):
     source.hole_audit(trial, added)
     pads, groups, original_attached = source.components(old)
     assert len(groups) == 197 and len(original_attached) == 20245
+    endpoint_faces = {}
+    for (reference, number), position in plan.get('endpoint_ports', {}).items():
+        part = trial.FindFootprintByReference(reference)
+        pad = next(item for item in part.Pads() if item.GetNumber() == number)
+        front, = [uid for uid, row in added.items() if
+                  row['signature'] == ['via', pad.GetNetname(), *position,
+                                       'F.Cu', 'In1.Cu', 300000, 100000]]
+        endpoint_faces[pad.m_Uuid.AsString()] = front
     for _ in range(3):
         pcb.ZONE_FILLER(trial).Fill(trial.Zones())
         trial.BuildConnectivity()
@@ -85,13 +121,8 @@ def verify(plan, capture_count):
         for name, count in [('COL_05_B', 17), ('ROW_SEL_00', 3), ('MODE_BOOT_N', 6)]:
             members = {uid for uid, pad in current_pads.items() if pad.GetNetname() == name}
             assert len(members) == count and lookup[next(iter(members))][0] == members
-        ports = plan.get('endpoint_ports', {})
-        for reference, (number, position) in ports.items():
-            part = trial.FindFootprintByReference(reference)
-            pad = next(item for item in part.Pads() if item.GetNumber() == number)
-            front = next(uid for uid, row in added.items() if
-                         row['signature'] == ['via', 'LED_LAT', *position, 'F.Cu', 'In1.Cu', 300000, 100000])
-            assert front in lookup[pad.m_Uuid.AsString()][1]
+        for pad, front in endpoint_faces.items():
+            assert front in lookup[pad][1]
         source.original_via_faces(trial)
         source.ground_faces(trial)
     assert source.sha(source.OUTPUT) == source.BOARD_SHA
@@ -102,9 +133,15 @@ def verify(plan, capture_count):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--latch-endpoints', action='store_true', help='Check both verified latch endpoint accesses')
-    if parser.parse_args().latch_endpoints:
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--latch-endpoints', action='store_true', help='Check both verified latch endpoint accesses')
+    mode.add_argument('--display-control-endpoints', action='store_true',
+                      help='Check the combined clear and seen endpoint accesses')
+    args = parser.parse_args()
+    if args.latch_endpoints:
         verify(load_latch_endpoints(), capture_count=31)
+    elif args.display_control_endpoints:
+        verify(load_display_control_endpoints(), capture_count=26)
     else:
         checks = runpy.run_path(str(source.ROOT / 'tools/check-restored-column-routing-plan.py'))
         verify(checks['load_plan'](), capture_count=18)

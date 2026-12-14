@@ -1,0 +1,123 @@
+<!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
+
+# ADR0448: Screen U1 placement for a shared clock escape
+
+Status: RAM feasibility comparison.
+
+ADR0432 tested translations up to 0.075 mm with the original copper
+fixed. Compare translations up to 1 mm in either axis on a 0.125 mm grid
+using the same exact RTQ E footprint and orientation. The screen records
+actual moved-pad overlaps, courtyard collisions and the original
+conductors contacted by each live pad. Rank the nearest poses by the
+number of foreign copper conflicts and lost direct copper contacts.
+For poses without foreign pad or courtyard conflicts, screen the three
+clock escapes together using full supported via captures and physical
+spacing. Keep the USB data contacts and adjacent copper fixed.
+
+Read-only conflict diagnostics may identify specific candidate conductors
+for later rerouting. An actual reroute or part move in a successor requires
+a separate exact geometry record, restoration of every original live group,
+and the original design-rule, safety and selection checks. The placement
+comparison leaves the selected board, power controls and all part values
+intact.
+
+The 289-pose comparison includes the original position. All 288 nonzero
+translations retain foreign copper conflicts. The minimum-conflict
+translation (0, +0.125 mm) has 46 pad-to-copper conflicts involving 45
+distinct items and loses one direct IREFGND contact. The original pose
+has zero external pad conflicts and 60 direct contacts across 54 pads.
+
+Keep U1 fixed for the next comparison. Search bent bottom-layer leads
+from the three actual clock pads on a 0.025 mm grid within 2.0 mm of each
+pad. Compare the selected source and the verified ADR0444 restored-column
+input, with full B/In4 via captures and actual physical hole spacing.
+Record exact blockers and shared via choices. This is a read-only access
+screen. All original copper and existing source exceptions remain scoped
+by their respective decisions.
+
+The selected input has zero clear B/In4 choices for all three clocks.
+The restored-column input has one usable existing LAT access, 145
+individually clear SCLK choices and no GCLK choice. These are bounded
+local results, not completed routes. GCLK's principal In4 obstructions
+are two retained COL_15_B segments. Preserve both.
+
+Start the SCLK routing comparison with the clear supported B/In4
+microvia at the existing U1.28 pad center (83.25, 8.90) mm. Refill the
+ADR0444 restored-column input and confirm that all 197 original groups
+and all 20,242 retained conductors survive. Search from the actual pad
+group to the existing controller-side SCLK group. Use ordinary 0.20 mm
+copper, full captures, the existing hole and edge rules, and the same
+geometric and via bounds as the latch comparison. Preserve the three
+previously scoped replacements and the open LAT access. No new
+original copper replacement is authorized by this SCLK comparison.
+
+The exact SCLK pad-centered capture passes full copper and drill checks
+and an independent nine-open refill on the restored-column input.
+The first complete SCLK search exhausts 8,261 states. A fixed-position
+GCLK collision inventory finds the smallest conditional
+COL_15_B-only obstruction set at (82.775, 8.60) mm. Four retained In4
+segments block that capture. The inventory omits nothing from the
+board and does not establish that these four segments can be replaced.
+
+Compare SCLK on the independently checked ADR0446 row-bypass input
+using the same pad-centered capture and the unchanged original
+groups, retained source copper, and physical and acceptance limits.
+The separately reviewed row-path exception remains confined to RAM.
+Check the fine grid at 0.025 mm. No new source-geometry exception.
+
+Compare an additive In4 COL_15_B bypass between retained contacts at
+(82.85, 8.15) and (77.85, 8.25) mm. These bound the four contiguous
+obstructions identified above. Reserve clearance around the prospective
+GCLK via at (82.775, 8.60) mm. Use ordinary 0.20 mm track, no new holes,
+and at most 10 mm of added copper. Verify that the alternate independently
+joins its contacts and preserves each original group. The four original
+segments stay present in this additive comparison. Any later replacement
+requires its own scoped continuity and electrical review.
+
+The In4-only parallel column path exhausts 892 states. Compare a short
+In3/In4 alternate on the restored-column input, beginning and ending on
+the same In4 contacts. Allow at most two supported outer microvias while
+retaining the original traces. Limit the new parallel path to 10 mm.
+Verify the original groups and old faces after refill. Carry forward a
+path only after checking that it leaves the GCLK capture and hole clear.
+
+The In3/In4 parallel COL_15_B comparison also exhausts 892 states
+without a route. The finer SCLK search with the row bypass reaches
+the controller group after 188,246 states, but it divides VLED,
+ground, USB supply and protected-battery groups. Its driver-side
+path also reuses the exact (79.40, 9.70) LAT front stack. Those
+paths cannot coexist and the full SCLK proposal is rejected.
+
+Compare SCLK with the verified driver-side LAT recipe present as
+real copper. Require the exact pad-centered SCLK capture to pass
+together with every existing LAT capture, original group and
+retained copper item before searching. This reserves the existing
+LAT access during the next search and does not adopt either
+rejected full route.
+
+The combined fixed recipes fail capture clearance. The existing
+proposed LAT In4 lead d876e5da-a05d-4c6d-bcae-cf7bad0bb0ab blocks
+all 315 sampled SCLK positions. Compare replacing only that proposed
+lead and its approach stub aadbeeaf-1c87-48ca-9b4c-c43c5d4b51ce.
+Keep the remaining exact LAT recipe and exact U1.28 via. Search
+ordinary 0.20 mm In4 copper between the real LAT via centers
+(83.75, 8.90) and (81.40, 8.799999) mm. The modified recipe must
+independently preserve all original groups, attach all proposed
+copper, and retain both clock accesses through three fills.
+
+The In4-only proposed LAT lead exchange exhausts 373 states. Also
+compare the same real ports on In3/In4 with at most two additional
+supported adjacent accesses and all original drill/copper rules.
+Keep both proposed clock captures and all original copper outside
+the separately scoped ADR0446 exceptions intact.
+
+The In3/In4 exchange also exhausts 373 states. It reaches no usable
+transition from the LAT In4 pocket. Compare the same proposed lead
+replacement on B/In4/In3, beginning on either existing LAT via face
+and permitting at most two new supported adjacent accesses. The SCLK
+capture and both LAT via centers stay fixed.
+
+The three-layer exchange exhausts 661 states without connecting the
+LAT ports. The sampled fixed position cannot share the two exact
+accesses through this lead replacement. Keep the separate endpoint
+evidence for future placement comparisons.

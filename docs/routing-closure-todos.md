@@ -1,0 +1,77 @@
+<!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
+
+# Coupon Rev A routing closure TODOs
+
+Current selected board: [heartbeat routing study](../hardware/coupon/rev-a/staging/led-heartbeat-routing-trial-114mm.kicad_pcb).
+Baseline: nine KiCad and nine independently counted opens, 197 original
+pad groups, 20,245 attached copper items, and 104 inherited design-rule
+findings. Mark a connection complete only after a selected successor passes
+the acceptance checks below. Record partial trials separately.
+
+## 1. Make room for the three U1 signals — in progress
+
+- [x] Map the existing U1 contacts and compare small U1 moves. All 288
+  sampled nonzero offsets collided with foreign copper.
+- [ ] Find a shared escape corridor at the existing U1 position. Keep
+  the USB pair corridor available.
+- [ ] Close U1.27 `LED_LAT`. Reuse the verified latch endpoints as comparison
+  evidence. Full bridge trials have cut supply groups or reached search bounds.
+- [ ] Close U1.28 `LED_SCLK`.
+- [ ] Close U1.29 `LED_GCLK`.
+
+Prior evidence: [clock pocket and placement tests](development/clock-seen-routing-continuation-2026-12-08.md)
+and [latch endpoint and bridge tests](decisions/0447-front-latch-bridge-with-qualified-endpoints.md).
+
+## 2. Close the two display-control links — in progress
+
+- [x] Verify that both endpoint recipes coexist with all original groups.
+
+- [ ] Reserve a surface corridor for both links without cutting the
+  measured USB supply and protected-battery connections.
+- [ ] Close `DISPLAY_CLEAR_OK` from U50.2 to the U49.2 group.
+- [ ] Close `HEARTBEAT_SEEN` from U50.6 to U49.3.
+- [ ] Refill and verify all original groups after each join.
+
+The [clear endpoint plan](../mechanical/review/clear-front-access-plan.json)
+and [seen endpoint plan](../mechanical/review/seen-front-access-plan.json)
+are verified access inputs. Both full signal joins remain open.
+
+## 3. Close the USB data pair — corridor reservation starts in item 1
+
+- [ ] Verify a continuous reference and the intended pair geometry against
+  the controlled stack and connector fit requirements.
+- [ ] Close `USB_D+` from R46.2 to U32.2 and `USB_D-` from R45.2 to U32.6
+  in the same routing trial.
+- [ ] Verify the pair, return path, skew, and impedance before selection.
+
+## 4. Close the gauge supply and charger temperature input — reference checks pending
+
+- [ ] Verify the exact MAX17048/MAX17049 and Murata NCU15XH103F60RC references
+  against the existing pin and pad assignments.
+- [ ] Close `+BAT_GAUGE_SW` while retaining the gauge switch topology.
+- [ ] Close `CHARGER_TS` from TH1.1 to the U41.1/TP34.1 group while
+  preserving thermistor qualification and placement requirements.
+
+## Acceptance for each selected successor
+
+- [ ] KiCad and the independent physical count agree on fewer opens.
+- [ ] Every earlier pad group and all retained original conductors survive
+  refill. Each proposed source exception is explicitly scoped and reversible.
+- [ ] The design-rule comparison adds no findings. Replay, inverse, fault,
+  and visual checks pass before selection.
+- [ ] Commit and push the selected result and its validation evidence.
+  Independent Gate A remains required before fabrication.
+
+## Work log
+
+- Baseline recorded from the selected nine-open board. The first new
+  comparison is a wider read-only U1 placement and contact inventory.
+- The restored column geometry gives U1.28 a pad-centered SCLK via that
+  preserves all original groups. The proposed LAT lead blocks that via
+  and every other sampled SCLK landing. The first two lead exchanges
+  each exhausted 373 states. GCLK still has no usable capture.
+  [Clock routing comparison](decisions/0448-shared-u1-clock-corridor-placement-comparison.md)
+- A third LAT lead exchange also exhausted its search after 661 states.
+  The two display-control endpoint recipes coexist across three fills
+  with all original connections preserved and nine opens.
+  [Display-control comparison](decisions/0449-shared-display-control-access.md)

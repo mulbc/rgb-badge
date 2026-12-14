@@ -1,5 +1,8 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+The [routing closure checklist](docs/routing-closure-todos.md) tracks the
+nine remaining connections and the evidence required to select each successor.
+
 The [boot/column continuation](docs/development/boot-column-routing-continuation-2026-12-09.md) freezes a qualified seven-item additive boot bypass with all original groups/Cu/parts retained. The separately scoped coupled signal replacement remains an ignored access study;the selected source stays9 opens.
 
 The [row-zero alternative](docs/development/row-zero-routing-alternative-2026-12-09.md) freezes a qualified seven-item additive control bridge with exact104,replays/inverse and all source groups/Cu/parts preserved. Its separately scoped coupled column access remains an unselected ten-open RAM input;the selected board stays9 opens.
