@@ -197,6 +197,8 @@ Source: requirements interview completed 2026-09-05
 
 **MEC-001 revision, 2026-10-14 (ADR 0033):** The owner accepted 4 mm more PCB length for the working final-badge design. The 114 × 32.5 mm PCB target requires a 118 × 35 × 11 mm outer-case limit in this layout direction. Native placement has not established routing or enclosure fit; the case, USB opening, mass and battery stack remain verification work.
 
+**Working PCB outline, 2026-12-14 (ADR 0450)** — The enclosure will be designed around the finished PCB. The 114 × 33 mm coupon outline is authorized for routing selection after validation. MEC-001 still applies. Verify the available internal width at the actual board supports, connector and actuator access, and the battery and diffuser stack before mechanical release.
+
 **DSP-002/007/008 revision, 2026-10-18 (ADR 0034):** The owner accepted 2.2 mm horizontal pitch and uniform 0° orientation for the coupon's 1515 half. Its vertical pitch and both axes of the 1010 half remain 1.95 mm. The final badge's maximum 1.95 mm pitch is unchanged. The coupon halves therefore no longer provide an equal-pitch optical comparison.
 
 | ID | Requirement | Verification | Applies to |

@@ -1,5 +1,13 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+**2026-12-14 selected — eight opens.** The [114 × 33 mm KiCad checkpoint](staging/led-clear-routing-trial-114x33mm.kicad_pcb)
+closes DISPLAY_CLEAR_OK and restores the local ground return. Three refills
+preserve every earlier group and all 20,245 source conductors. KiCad and
+the physical count match at eight opens, with the same 104 DRC findings.
+Use this working routing source for continuation. Actual enclosure fit,
+the final stack and independent Gate A remain pending.
+[Selection and rollback evidence](../../../docs/decisions/0450-adopt-33mm-routing-outline.md)
+
 **2026-12-08 selected —9 opens:** The [complete heartbeat join](../../../docs/development/heartbeat-routing-2026-12-08.md) preserves all198 prior groups/all20072 attached original Cu and483 fixed parts. Native/physical9, exact inherited104, stable replays, three byte-exact inverse refills/nine empty zone XORs,55 fault/drill controls,63 source commands and24 visual panels pass. Continue from `led-heartbeat-routing-trial-114mm`. Zero opens and all qualification/541 historical centre-via/Gate A holds remain unfinished; fabrication is prohibited.
 
 **2026-12-07 selected —10 opens:** The [complete reset join](../../../docs/development/esp-reset-routing-2026-12-07.md) preserves all199 prior groups/all19845 attached source Cu and483 fixed parts. Native/physical10, exact inherited104, stable replays, three byte-exact inverse refills/nine empty zone XORs,53 fault/drill controls,61 source commands and24 visual panels pass. Continue from `led-esp-reset-routing-trial-114mm`. Zero opens and all qualification/541 historical centre-via/Gate A holds remain unfinished; fabrication is prohibited.

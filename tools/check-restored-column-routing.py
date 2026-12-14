@@ -58,18 +58,29 @@ def load_display_control_endpoints():
                 current_copper_items=20291, endpoint_ports=ports)
 
 
-def widen_lower_edge(board):
+def move_lower_edge(board, old_y, new_y):
     moved = 0
     for edge in board.GetDrawings():
         if edge.GetLayer() != pcb.Edge_Cuts:
             continue
         for point, setter in [(edge.GetStart(), edge.SetStart), (edge.GetEnd(), edge.SetEnd)]:
-            if point.y == 32500000:
-                setter(pcb.VECTOR2I(point.x, 33000000))
+            if point.y == old_y:
+                setter(pcb.VECTOR2I(point.x, new_y))
                 moved += 1
     outline = pcb.SHAPE_POLY_SET()
     assert moved == 4 and board.GetBoardPolygonOutlines(outline, False)
-    assert (outline.BBox().GetWidth(), outline.BBox().GetHeight()) == (114000000, 33000000)
+    assert (outline.BBox().GetWidth(), outline.BBox().GetHeight()) == (114000000, new_y)
+
+
+def load_wider_clear_study():
+    path = source.ROOT / 'mechanical/review/wider-clear-routing-study.json'
+    assert source.sha(path) == '383788e8fa6555e09c78fe8e385b9c36183aa794fe838f0d88983e3189031a39'
+    plan = json.loads(path.read_text())
+    assert plan['source_sha256'] == source.BOARD_SHA
+    assert plan['native_opens'] == plan['physical_opens'] == 8
+    assert plan['completed_net'] == 'DISPLAY_CLEAR_OK' and not plan['retired_copper']
+    assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
+    return plan
 
 
 def verify(plan, capture_count):
@@ -80,7 +91,7 @@ def verify(plan, capture_count):
     trial = pcb.LoadBoard(str(source.OUTPUT))
     if 'outline_mm' in plan:
         assert plan['outline_mm'] == [114, 33]
-        widen_lower_edge(trial)
+        move_lower_edge(trial, 32500000, 33000000)
     signature = source.helper()['signature']
     held = []
     for track in list(trial.GetTracks()):
@@ -152,6 +163,7 @@ def verify(plan, capture_count):
         assert source.sha(source.OUTPUT.with_suffix(suffix)) == digest
     print(f'Three refills at {expected_opens} opens preserve every original pad group '
           f'and {20245-len(retired)} retained conductors')
+    return trial
 
 
 def main():
@@ -168,14 +180,7 @@ def main():
     elif args.display_control_endpoints:
         verify(load_display_control_endpoints(), capture_count=26)
     elif args.wider_clear_study:
-        path = source.ROOT / 'mechanical/review/wider-clear-routing-study.json'
-        assert source.sha(path) == '383788e8fa6555e09c78fe8e385b9c36183aa794fe838f0d88983e3189031a39'
-        plan = json.loads(path.read_text())
-        assert plan['source_sha256'] == source.BOARD_SHA
-        assert plan['native_opens'] == plan['physical_opens'] == 8
-        assert plan['completed_net'] == 'DISPLAY_CLEAR_OK' and not plan['retired_copper']
-        assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
-        verify(plan, capture_count=28)
+        verify(load_wider_clear_study(), capture_count=28)
     else:
         checks = runpy.run_path(str(source.ROOT / 'tools/check-restored-column-routing-plan.py'))
         verify(checks['load_plan'](), capture_count=18)

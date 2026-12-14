@@ -174,6 +174,5 @@ KiCad's Python interpreter to repeat the geometry and connectivity checks.
 
 The study keeps the 114 mm length and extends just the lower long edge
 by 0.50 mm. The existing case envelope allows 2 mm total across the
-short dimension before walls and tolerances. Fit, the electrical return
-review and board selection remain open under ADR 0033. The selected
-114 × 32.50 mm board still has nine opens.
+short dimension before walls and tolerances. [ADR 0450](0450-adopt-33mm-routing-outline.md)
+records the later routing adoption and the remaining physical fit work.

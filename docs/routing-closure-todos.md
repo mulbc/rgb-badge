@@ -2,9 +2,9 @@
 
 # Coupon Rev A routing closure TODOs
 
-Current selected board: [heartbeat routing study](../hardware/coupon/rev-a/staging/led-heartbeat-routing-trial-114mm.kicad_pcb).
-Baseline: nine KiCad and nine independently counted opens, 197 original
-pad groups, 20,245 attached copper items, and 104 inherited design-rule
+Current selected board: [114 × 33 mm clear-signal checkpoint](../hardware/coupon/rev-a/staging/led-clear-routing-trial-114x33mm.kicad_pcb).
+Baseline: eight KiCad and eight independently counted opens, 196 original
+pad groups, 20,465 attached copper items, and 104 inherited design-rule
 findings. Mark a connection complete only after a selected successor passes
 the acceptance checks below. Record partial trials separately.
 
@@ -28,13 +28,13 @@ and [latch endpoint and bridge tests](decisions/0447-front-latch-bridge-with-qua
 
 - [ ] Reserve a surface corridor for both links without cutting the
   measured USB supply and protected-battery connections.
-- [ ] Close `DISPLAY_CLEAR_OK` from U50.2 to the U49.2 group.
+- [x] Close `DISPLAY_CLEAR_OK` from U50.2 to the U49.2 group.
 - [ ] Close `HEARTBEAT_SEEN` from U50.6 to U49.3.
 - [ ] Refill and verify all original groups after each join.
 
 The [clear endpoint plan](../mechanical/review/clear-front-access-plan.json)
 and [seen endpoint plan](../mechanical/review/seen-front-access-plan.json)
-are verified access inputs. Both full signal joins remain open.
+provided the verified access inputs for the two links.
 
 ## 3. Close the USB data pair — corridor reservation starts in item 1
 
@@ -77,6 +77,7 @@ are verified access inputs. Both full signal joins remain open.
   [Display-control comparison](decisions/0449-shared-display-control-access.md)
 - The 114 × 33 mm study closes DISPLAY_CLEAR_OK and restores the split
   ground branch. It reproduces eight opens, zero orphans and the exact
-  104 inherited DRC findings. Case fit and candidate selection remain
-  open. The selected 114 × 32.50 mm board still has nine opens.
+  104 inherited DRC findings. The owner confirmed the enclosure will be
+  designed around the finished PCB. The wider outline is now the working
+  routing source and enclosure fit remains open.
   [Outline comparison and validated replay](decisions/0449-shared-display-control-access.md)
