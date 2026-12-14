@@ -46,3 +46,22 @@ Combined ceilings27 outer/11 core;the battery return itself has at most
 thirteen outer/four core including the frozen left return. No new B Cu,
 through/centre microvia,original retirement or source/current/rule change.
 All preserved USB/GND/input/original group/Cu and complete8 gates remain.
+
+Compare the same supported upper return with a 0.025 mm grid and dense
+sampling of the individually witnessed battery polygons near the supply
+cut. Limit the routing window to X62–88/Y24–31.8 mm and keep the previous
+route length, drill, source continuity and eight-open acceptance limits.
+The finer grid tests endpoints that the earlier sparse plane sampling
+did not consider. No protected-rail settings or component geometry change.
+
+Also compare the fine local window with the existing supported B/In4
+access option, in reverse direction. Permit no more than two new
+offset cores and six new outer microvias across the full layer set.
+Only actual original-group and current-group witnesses count as
+endpoints. The unchanged 9.9 mm additional return limit applies.
+
+The local fine-grid runs have 875 and 1,210 witnessed endpoint grid
+samples. The upper forward comparison exhausts 473,462 states. The
+reverse comparison with bottom access exhausts 90,595 states. Neither
+reconnects the split battery group. Both return to the nine-open input
+with USB and ground preserved. No board is selected.

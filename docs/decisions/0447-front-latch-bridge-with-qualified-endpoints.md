@@ -54,3 +54,21 @@ R4.1 front connections, and all original groups over three nine-open refills.
 The six-layer endpoint graph with via counts and the broad supply exclusion
 exhausts 1,212,340 states. A comparison with the narrower ADR0446 reservation
 keeps the same physical and source acceptance requirements.
+
+In the bounded route search, keep a separate state for each grid
+position, layer, and pair of outer and core via counts. An earlier
+one-state-per-position search could discard an approach with more
+remaining vias in favor of one that reached the same point at lower
+cost. Compare both directions with the existing four-outer, two-core
+limits and focused supply reservation. Native geometry, refill and
+eight-open acceptance remain unchanged.
+
+The reverse search with separate via counts reaches its two-million-state
+bound. Compare a search that expands from both endpoints and joins only
+when the combined route stays within the same via limits. Check spacing
+between vias across the two halves before attempting the native refill.
+The same focused supply reservation and original-group acceptance apply.
+
+Both single-direction searches reach 2,000,000 expansions using separate
+states for the counted vias. Neither reaches a complete latch join.
+The result is a bounded negative, rather than a proof of disconnection.
