@@ -75,3 +75,24 @@ captures in X70–80/Y28–32.5 around the lower-edge supply neck. The prior
 proposed bridges through this strip cut original supplies. This search
 restriction protects that known area while preserving the original full
 native continuity and geometry acceptance criteria.
+
+The broad X70–80/Y28–32.5 reservation exhausts 1,556,029 front-preferred
+states and 1,559,187 bottom-preferred states. The separate fine unrestricted
+comparison after the row substitution joins LAT geometrically but cuts
+VLED, ground, USB supply and protected-battery groups. It is rejected.
+
+Refine the search reservation to X71.5–76.8/Y29.5–32.5, the lower-edge
+area containing the earlier USB and battery repair contacts. Keep the
+same full source preservation after refill. The smaller reservation is
+a search hypothesis; it does not waive any actual plane split.
+
+Native refill comparisons on the rejected bridge isolate two adjacent
+prefix changes. With the first 144 additions the USB group survives.
+Adding In3 element fff664d9-08d7-42ce-a79a-69f4785d4e8f from
+(72.05, 30.15) to (72.10, 30.20) mm disconnects seven USB-supply pads.
+The battery group survives the first 148 additions. Adding In4 element
+26f11e59-5baf-4bdc-8b35-b595e213c9bf from (72.40, 30.35) to
+(72.70, 30.65) disconnects three protected-battery pads. These are
+interactions with the preceding route geometry.
+Compare a focused X71.8–73.0/Y29.8–32.5 exclusion for new In3/In4 copper
+and captures, retaining the complete physical and source acceptance checks.

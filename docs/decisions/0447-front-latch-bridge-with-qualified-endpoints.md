@@ -50,3 +50,7 @@ KiCad Python runtime to reconstruct the two published plans together.
 The independent check verifies exact source geometry and retained copper,
 all 31 full via captures, physical drill spacing, the actual U1.27 and
 R4.1 front connections, and all original groups over three nine-open refills.
+
+The six-layer endpoint graph with via counts and the broad supply exclusion
+exhausts 1,212,340 states. A comparison with the narrower ADR0446 reservation
+keeps the same physical and source acceptance requirements.
