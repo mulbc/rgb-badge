@@ -2079,3 +2079,7 @@ The ignored additive row-zero control alternative follows [ADR0442](decisions/04
 The ignored coupled row-control/column/LAT comparison follows [ADR0443](decisions/0443-coupled-row-control-column-access.md). Only its three exact named signal tracks may be replaced; all197 original pad groups,all20242 other original Cu,unchanged row/boot/default-off topology and every complete eight-open/qualification gate remain mandatory.
 
 The ignored trimmed column input and fresh latch continuation follow [ADR0444](decisions/0444-trim-unused-column-access-before-latch.md). Its23-outer routing bound accounts for the qualified boot/row accesses while keeping all physical rules,three named original replacements,all197 original groups/all20242 retained source Cu and complete eight-open acceptance unchanged.
+
+The [parallel row-3 anode screen](decisions/0445-additive-row-three-anode-bridge-screen.md) retains the existing row trace, row current limits, and default-off behavior. The study may add only a fully checked parallel path between the existing contacts.
+
+The [row-3/latch CAD comparison](decisions/0446-row-three-bypass-latch-core-comparison.md) allows one exact equal-layer, equal-width row trace substitution in memory. Retain all other original row conductors and the complete switched-row topology. Independent electrical review is required before selecting a route that changes the row current path.
