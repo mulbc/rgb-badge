@@ -49,3 +49,25 @@ The finer 0.025 mm R80 return exhausts 14,850 states with 1,713 source
 and 4,005 target samples. The eight-open USB trial still has the
 original R80 branch disconnected. The selected board reproduces seven
 opens, all 104 inherited DRC findings, and an exact inverse.
+
+Terminating directly at the existing R45.1 pad contact also exhausts
+the guarded forward and reverse searches. Screen a short relocation
+around the original R45 pose, conditional on replacing only its
+existing rear pad-1 tail. Keep the MCU-side via, the In4 conductor,
+the footprint, both pad nets and the partner resistor fixed. Require
+clear lands, courtyards, a real pad-1 connection to the retained via,
+and a fully clear pad-2 capture. This is a geometry inventory. No
+original copper is removed for the comparison.
+
+The conditional screen evaluates 6,936 poses. It finds no pose that
+retains the pad-1 lead, clears the surrounding copper and provides a
+usable pad-2 capture with the existing In4 trace in place.
+
+The earlier bypass search retains only one route history at each
+grid point. Compare a search that keeps separate histories for each
+via count at the same point. This can recover a candidate path if
+the cheaper arrival used more vias. Keep the existing plane cut and
+both resistor captures reserved. Require the same full refill checks.
+
+The via-count comparison exhausts 249,475 states without finding
+an alternate. The selected USB and power copper remains intact.

@@ -42,6 +42,53 @@ configuration change is selected.
 The follow-up 5 mm rear lead screen reaches 11,901 samples. It still
 finds no clear capture from the unchanged TH1.1 placement.
 
+The 8 mm screen reaches the same 11,901 samples, with centers confined
+to X53.75–55.825 and Y11.25–16.30 mm. The 5 mm result already covers
+the reachable rear pocket.
+
+A minimum-conflict inventory of that pocket finds individual In4
+column tracks that block otherwise clear candidates. The shortest
+nearby option is TH1.1 at (54.250, 15.425) mm, where only the long
+COL_00_B track b4783df0-cb0d-57af-8feb-258a3a9f8615 conflicts.
+Reserve the capture and check an additive alternate between two real
+points on that track, (53.30, 15.25) and (55.30, 15.25) mm. Require
+all original groups and no orphans after refill. Keep the original
+track, thermistor placement and charger settings during this test.
+
+The alternate reaches both points after 1,534 states with 2.228 mm
+of track and two outer microvias. Three refills preserve seven opens,
+all original groups and zero orphans. In memory, replace only the
+2 mm interval under the proposed capture. Recreate the two unchanged
+outer lengths from the same source track, then add the TH1 access.
+Check the original column group and every other source group before
+searching the charger bridge. Physical thermal qualification remains
+pending.
+
+The local replacement and TH1 microvia preserve all 195 groups across
+three refills. The forward charger search exhausts 400 states.
+Compare other capture points inside the same restored interval for
+clearance to both B/In4 and In3/In4. A second supported microvia
+could open a different escape layer without another column change.
+
+The verified COL_00_B detour leaves one B/In4 landing and no clear
+In3 face. Conditional screens on the original board identify two other
+stack-capable positions, (55.375, 16.200) and (55.125, 12.300) mm.
+They are blocked respectively by single In4 tracks on COL_01_R and
+COL_04_R. Compare short additive alternates on the seven-open board
+using those two reservations separately. Keep the existing conductors
+until each alternate passes native continuity.
+
+Neither stacked option yields an additive bypass at either endpoint
+span. A separate local screen on the verified COL_00_B input reaches
+211 In4 centers with zero clear In3 transitions. From the existing
+TH1 via, the 0.025 mm bridge search exhausts 1,540 states. The reverse
+comparison reaches 750,000 states. The
+[thermistor access replay](../../mechanical/review/th1-column-access-study.json)
+remains available with seven opens, 20612 retained original
+conductors and every original pad group intact. Run
+`tools/check-restored-column-routing.py --th1-access-study` with
+KiCad's Python to verify it across three refills.
+
 For USB corridor planning, inventory the four existing rear-side data
 pads separately for finite rear leads and supported B/In4 access within
 1.0 mm. This read-only screen does not choose a differential spacing or
@@ -96,3 +143,7 @@ groups. The selected checkpoint still has seven opens.
 A forward comparison permitting 5 mm local inner-layer legs, while
 reserving the measured lower-edge supply window, reaches the
 900,000-state bound and also returns to seven opens.
+
+The finer 0.025 mm gauge comparison with an In2 preference and a
+restricted X43–111 mm window also reaches 900,000 states. It leaves
+the original two gauge-supply groups intact and seven opens.

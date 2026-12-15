@@ -99,3 +99,7 @@ provided the verified access inputs for the two links.
   reaches the controller but splits VLED. Both studies remain unselected.
   [USB replacement evidence](decisions/0453-usb-coupled-escape-comparison.md)
   [Clock comparison](decisions/0451-heartbeat-seen-on-33mm-outline.md)
+- A local COL_00_B detour gives TH1.1 a verified B/In4 capture while
+  preserving every original group. The charger link remains open and
+  the capture is an unselected study.
+  [Thermistor access replay](../mechanical/review/th1-column-access-study.json)

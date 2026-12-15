@@ -138,6 +138,14 @@ def verify(plan, capture_count, parent=source.OUTPUT):
                   row['signature'] == ['via', pad.GetNetname(), *position,
                                        'F.Cu', 'In1.Cu', 300000, 100000]]
         endpoint_faces[pad.m_Uuid.AsString()] = front
+    if 'known_capture' in plan:
+        capture = plan['known_capture']
+        part = trial.FindFootprintByReference(capture['reference'])
+        pad = next(item for item in part.Pads() if item.GetNumber() == capture['pad'])
+        via = items[capture['uuid']]
+        assert capture['uuid'] in added and isinstance(via, pcb.PCB_VIA)
+        assert via.GetNetCode() == pad.GetNetCode()
+        endpoint_faces[pad.m_Uuid.AsString()] = capture['uuid']
     expected_opens = plan.get('physical_opens', 9)
     completed_net = plan.get('completed_net')
     for _ in range(3):
@@ -177,6 +185,8 @@ def main():
                       help='Check the combined clear and seen endpoint accesses')
     mode.add_argument('--wider-clear-study', action='store_true',
                       help='Check the unselected 33 mm clear-signal outline study')
+    mode.add_argument('--th1-access-study', action='store_true',
+                      help='Check the unselected thermistor access on the seven-open board')
     args = parser.parse_args()
     if args.latch_endpoints:
         verify(load_latch_endpoints(), capture_count=31)
@@ -184,6 +194,13 @@ def main():
         verify(load_display_control_endpoints(), capture_count=26)
     elif args.wider_clear_study:
         verify(load_wider_clear_study(), capture_count=28)
+    elif args.th1_access_study:
+        path = source.ROOT / 'mechanical/review/th1-column-access-study.json'
+        assert source.sha(path) == '4de1c5dd664c6f666e231aca5b0aeeca29ae4f534e4e550ec5593842fc0e6846'
+        plan = json.loads(path.read_text())
+        parent = source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb')
+        assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
+        verify(plan, capture_count=3, parent=parent)
     else:
         checks = runpy.run_path(str(source.ROOT / 'tools/check-restored-column-routing-plan.py'))
         verify(checks['load_plan'](), capture_count=18)
