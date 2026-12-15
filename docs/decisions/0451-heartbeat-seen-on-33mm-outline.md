@@ -43,3 +43,17 @@ keeping the physical driver capture as the destination.
 The fine reverse search reaches its 750,000-state bound. It leaves
 unexplored paths and returns to the seven-open input with the earlier
 routes intact.
+
+Rebasing the scoped row alternate from ADR 0446 produces an SCLK path
+in 124,811 states with the lower-edge USB and battery window reserved.
+It disconnects 33 VLED pads and uses 32 SCLK vias including the initial
+capture. The trial is rejected. Compare the same input with a surface
+preference, up to 2 mm of consecutive inner-layer travel and at most
+ten further outer microvias and six offset cores during search.
+
+The bounded comparison exhausts 31,880 states. It preserves the
+seven-open input and leaves the shared clock bridge unfinished.
+
+Two distinct mapped SCLK captures at (83.125, 8.950) and (83.000, 8.800)
+mm also preserve every source group on the restored-column input.
+Their forward searches each exhaust the same 8,261-state corridor.

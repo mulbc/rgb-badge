@@ -39,6 +39,9 @@ The 3.5 mm screen reaches 8,295 rear lead samples and still finds zero
 positions with full copper clearance. No footprint move or charger
 configuration change is selected.
 
+The follow-up 5 mm rear lead screen reaches 11,901 samples. It still
+finds no clear capture from the unchanged TH1.1 placement.
+
 For USB corridor planning, inventory the four existing rear-side data
 pads separately for finite rear leads and supported B/In4 access within
 1.0 mm. This read-only screen does not choose a differential spacing or
@@ -89,3 +92,7 @@ switched group toward U35 without changing those constraints.
 
 The reverse search also reaches one million states without joining the
 groups. The selected checkpoint still has seven opens.
+
+A forward comparison permitting 5 mm local inner-layer legs, while
+reserving the measured lower-edge supply window, reaches the
+900,000-state bound and also returns to seven opens.

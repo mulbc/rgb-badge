@@ -93,3 +93,9 @@ provided the verified access inputs for the two links.
   The fixed thermistor has no capture in the tested area, and both
   gauge searches reached their bounds.
   [Routing evidence](decisions/0452-switched-gauge-routing-from-seven.md)
+- The via-to-via USB replacement clears both proposed resistor captures
+  but severs the existing R80.1 supply branch. Guarded alternatives and
+  additive supply returns did not recover it. The guarded SCLK bridge
+  reaches the controller but splits VLED. Both studies remain unselected.
+  [USB replacement evidence](decisions/0453-usb-coupled-escape-comparison.md)
+  [Clock comparison](decisions/0451-heartbeat-seen-on-33mm-outline.md)
