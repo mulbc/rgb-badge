@@ -147,3 +147,67 @@ reserving the measured lower-edge supply window, reaches the
 The finer 0.025 mm gauge comparison with an In2 preference and a
 restricted X43–111 mm window also reaches 900,000 states. It leaves
 the original two gauge-supply groups intact and seven opens.
+
+## Comparison on the six-open thermistor trial
+
+Continue on the verified [thermistor trial](0454-thermistor-upper-layer-access.md).
+The source group is U35.2/U35.3 with three rear tracks; its nearest
+target pads are C64.1, R101.1 and R102.1. The original target group
+also includes U46.1, SW2.7 and C39.1. The initial fine forward
+search reaches its 900,000-state bound. The fine reverse search
+exhausts 337,390 states.
+
+The longer-leg reverse comparison reaches U35 after 68,785 states.
+Three replayed fills count ten native opens and nine pad-group opens.
+The route splits two ground branches, the USB logic supply and the
+protected battery supply. It leaves three original conductors
+unattached. Keep the six-open input for further comparisons.
+
+The first ground cut in the route prefix is an In2 track between
+(63.650, 9.000) and (64.100, 9.450) mm. The first USB supply cut is
+an In3 track at Y30.200 mm between X71.850 and X72.700 mm. The
+first battery-supply cut is an In3/In4 capture at (75.650, 31.050) mm.
+Physical reserve checks on every segment avoid those three locations
+in a second reverse comparison. That route still splits VLED and
+ground elsewhere. Restrict the next comparisons to the northern
+and southern corridors or disable lateral routing on In1 to protect
+the VLED fill. Preserve the thermistor join and all original
+connections in every accepted result.
+
+The northern corridor exhausts 201,408 states. The southern route
+reaches U35 after 443,142 states and splits VLED, ground and the
+connector's VBUS group. With lateral In1 routing disabled, the
+reverse route reaches U35 after 276,071 states and preserves VLED.
+Its refill isolates five ground pads including TH1.2 and seven USB
+supply pads. The comparison that also reserves all original In2
+ground fill exhausts 56,204 states.
+
+## Five-open gauge replay
+
+A short ground return restores the R24/R89/R90/U39 branch. A
+1.107 mm USB logic supply return restores all seven separated
+USB logic pads. Both additions coexist through refill. The only
+new open at this point is TH1.2. Its ground first breaks when the
+gauge route adds the In2 track between (54.100, 30.550) and
+(54.850, 31.300) mm.
+
+Two comparisons restore TH1.2. The lower-edge gauge reroute is
+0.398 mm shorter and uses three fewer vias than adding a separate
+ground return. It retains both of the earlier return additions.
+Use the lower-edge trial for subsequent routing comparisons.
+
+The [gauge bridge study](../../mechanical/review/gauge-five-open-bridge-study.json)
+adds 207 tracks, 12 adjacent microvias and seven offset core vias
+on top of the six-open trial. It adds no further source retirements.
+The switched gauge supply has 98.489 mm of new track and connects
+all eight pads. The three CHARGER_TS pads, the complete original
+ground and USB supply groups, and both original lower-edge stitch
+faces remain connected. All 21,089 conductors attach to live pads.
+
+Run `tools/check-restored-column-routing.py --gauge-bridge-study`
+with KiCad's Python interpreter. Three fills and native DRC agree
+on five opens and the exact 104 inherited findings. The inverse
+restores the original seven opens, copper declarations and filled
+polygons. The selected checkpoint remains at seven opens while
+electrical review covers the new gauge supply and logic supply
+paths and the thermistor trial's existing review items.

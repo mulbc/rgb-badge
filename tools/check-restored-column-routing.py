@@ -151,7 +151,9 @@ def verify(plan, capture_count, parent=source.OUTPUT):
         assert via.GetNetCode() == pad.GetNetCode()
         endpoint_faces.append((pad.m_Uuid.AsString(), capture['uuid']))
     expected_opens = plan.get('physical_opens', 9)
-    completed_net = plan.get('completed_net')
+    completed_nets = dict(plan.get('completed_nets', {}))
+    if plan.get('completed_net'):
+        completed_nets[plan['completed_net']] = plan.get('completed_net_pads', 4)
     for _ in range(3):
         pcb.ZONE_FILLER(trial).Fill(trial.Zones())
         trial.BuildConnectivity()
@@ -167,9 +169,9 @@ def verify(plan, capture_count, parent=source.OUTPUT):
             assert len(members) == count and lookup[next(iter(members))][0] == members
         for pad, front in endpoint_faces:
             assert front in lookup[pad][1]
-        if completed_net:
-            members = {uid for uid, pad in current_pads.items() if pad.GetNetname() == completed_net}
-            assert len(members) == plan.get('completed_net_pads', 4)
+        for net, pad_count in completed_nets.items():
+            members = {uid for uid, pad in current_pads.items() if pad.GetNetname() == net}
+            assert len(members) == pad_count
             assert lookup[next(iter(members))][0] == members
         source.original_via_faces(trial)
         source.ground_faces(trial)
@@ -181,12 +183,26 @@ def verify(plan, capture_count, parent=source.OUTPUT):
     return trial
 
 
-def verify_th1_bridge(parent):
+def verify_power_bridges(parent, include_gauge=False):
     plan_path = source.ROOT / 'mechanical/review/th1-six-open-bridge-study.json'
-    assert source.sha(plan_path) == '2f0fbca4136c70fff9733ad2cb8aa61726ee11fb757f0912342638e1ef1e602c'
+    th1_digest = '2f0fbca4136c70fff9733ad2cb8aa61726ee11fb757f0912342638e1ef1e602c'
+    assert source.sha(plan_path) == th1_digest
     plan = json.loads(plan_path.read_text())
     assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
-    trial = verify(plan, capture_count=16, parent=parent)
+    capture_count = 16
+    trial_name = 'th1-six-open-trial'
+    if include_gauge:
+        gauge_path = plan_path.with_name('gauge-five-open-bridge-study.json')
+        assert source.sha(gauge_path) == '19dc3fdfaf1bac1f13952c3490839cdd6115b2365122be667735447bd5d2371b'
+        gauge = json.loads(gauge_path.read_text())
+        assert gauge['parent_study_sha256'] == th1_digest
+        assert not any(gauge[key] for key in ('selected', 'fabrication_release_allowed'))
+        plan['added_copper'] += gauge['added_copper']
+        for key in ('current_copper_items', 'physical_opens', 'completed_nets'):
+            plan[key] = gauge[key]
+        capture_count = 35
+        trial_name = 'gauge-five-open-trial'
+    trial = verify(plan, capture_count=capture_count, parent=parent)
 
     ground = next(zone for zone in trial.Zones()
                   if zone.GetNetname() == 'GND' and zone.GetLayer() == pcb.In2_Cu)
@@ -199,7 +215,7 @@ def verify_th1_bridge(parent):
 
     build = parent.parent.parent / 'build/th1-bridge-replay'
     build.mkdir(parents=True, exist_ok=True)
-    output = build / 'th1-six-open-trial.kicad_pcb'
+    output = build / (trial_name + '.kicad_pcb')
     assert pcb.SaveBoard(str(output), trial)
     for suffix in source.PROFILES:
         shutil.copyfile(parent.with_suffix(suffix), output.with_suffix(suffix))
@@ -217,7 +233,7 @@ def verify_th1_bridge(parent):
 
     cli = '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
     ledgers = []
-    for board_path, opens in ((parent, 7), (output, 6)):
+    for board_path, opens in ((parent, 7), (output, plan['physical_opens'])):
         report_path = build / (board_path.stem + '.drc.json')
         subprocess.run([cli, 'pcb', 'drc', '--format', 'json', '--output',
                         str(report_path), str(board_path)], check=True)
@@ -227,7 +243,7 @@ def verify_th1_bridge(parent):
             finding['items'].sort(key=lambda item: json.dumps(item, sort_keys=True))
         ledgers.append(sorted(json.dumps(item, sort_keys=True) for item in report['violations']))
     assert len(ledgers[0]) == 104 and ledgers[0] == ledgers[1]
-    print(f'Six-open trial, both original In2 ground faces and 104 inherited findings verified at {output}')
+    print(f'Both original In2 ground faces and 104 inherited findings verified at {output}')
 
     original = pcb.LoadBoard(str(parent))
     inverse = pcb.LoadBoard(str(output))
@@ -248,7 +264,7 @@ def verify_th1_bridge(parent):
         delta = pcb.SHAPE_POLY_SET(zone.GetFilledPolysList(layer))
         delta.BooleanXor(inverse_zones[zone.m_Uuid.AsString()].GetFilledPolysList(layer))
         assert not delta.OutlineCount(), f'Inverse fill changed at {zone.m_Uuid.AsString()}'
-    inverse_path = build / 'th1-inverse.kicad_pcb'
+    inverse_path = build / (trial_name + '-inverse.kicad_pcb')
     assert pcb.SaveBoard(str(inverse_path), inverse)
     assert source.serialized_copper(inverse_path) == old_copper
     assert source.fixed_structure(inverse_path) == source.fixed_structure(parent)
@@ -269,6 +285,8 @@ def main():
                       help='Check both unselected thermistor core contacts')
     mode.add_argument('--th1-bridge-study', action='store_true',
                       help='Replay and run DRC on the six-open thermistor trial')
+    mode.add_argument('--gauge-bridge-study', action='store_true',
+                      help='Replay and run DRC on the five-open thermistor and gauge trial')
     args = parser.parse_args()
     if args.latch_endpoints:
         verify(load_latch_endpoints(), capture_count=31)
@@ -291,8 +309,9 @@ def main():
         assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
         trial = verify(plan, capture_count=8, parent=parent)
         source.new_copper_clearance(trial, dict(poses={}, added_copper=plan['added_copper']))
-    elif args.th1_bridge_study:
-        verify_th1_bridge(source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb'))
+    elif args.th1_bridge_study or args.gauge_bridge_study:
+        parent = source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb')
+        verify_power_bridges(parent, include_gauge=args.gauge_bridge_study)
     else:
         checks = runpy.run_path(str(source.ROOT / 'tools/check-restored-column-routing-plan.py'))
         verify(checks['load_plan'](), capture_count=18)

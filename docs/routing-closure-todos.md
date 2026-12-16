@@ -49,6 +49,9 @@ provided the verified access inputs for the two links.
 - [ ] Verify the exact MAX17048/MAX17049 and Murata NCU15XH103F60RC references
   against the existing pin and pad assignments.
 - [ ] Close `+BAT_GAUGE_SW` while retaining the gauge switch topology.
+  - [x] Connect all eight pads in the five-open trial and verify the
+    gauge, USB supply and ground groups through three refills.
+  - [ ] Review the gauge and restored logic supply paths for selection.
 - [ ] Close `CHARGER_TS` from TH1.1 to the U41.1/TP34.1 group while
   preserving thermistor qualification and placement requirements.
   - [x] Replay both offset core contacts on the seven-open board.
@@ -112,5 +115,10 @@ provided the verified access inputs for the two links.
 - CHARGER_TS closes in the six-open trial. The original ground groups
   and stitch contacts survive, with zero orphans and the same 104 DRC
   findings. The seven-open board remains selected during electrical
-  review. Use the trial for additive gauge routing.
+  review.
   [Thermistor bridge evidence](decisions/0454-thermistor-upper-layer-access.md)
+- The gauge trial closes `+BAT_GAUGE_SW` and retains `CHARGER_TS`.
+  Native and pad-group counts both give five opens, with no orphan
+  copper and the same 104 DRC findings. Use this trial to continue
+  the clock and USB routing comparisons.
+  [Gauge bridge evidence](decisions/0452-switched-gauge-routing-from-seven.md)

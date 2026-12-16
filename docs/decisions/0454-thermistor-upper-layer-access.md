@@ -138,7 +138,8 @@ The In3 ground-return comparison exhausts 25,463 states. Replacing the
 proposed signal segment near the lower edge resolves both dangling vias.
 Route CHARGER_TS on In2 through the existing lower-edge lane. The
 new section clears the original In2 ground polygons on both stitch
-faces. No original ground copper is moved.
+faces. The nearest new copper is 0.60 mm from the board edge.
+No original ground copper is moved.
 
 The [six-open bridge study](../../mechanical/review/th1-six-open-bridge-study.json)
 contains the exact recipe. It replaces four original tracks on
@@ -165,3 +166,27 @@ and the long charger temperature-sense connection. The
 and [series land and package guidance](https://www.mouser.com/pdfDocs/ncu15.pdf)
 support the existing part identification. Murata's controlled
 delivery specification is still needed for the release review.
+
+The existing TH1 lands are 0.40 × 0.50 mm on 0.85 mm centers, giving
+a 0.45 mm inner gap. The project footprint description says
+0.45 mm lands and a 0.40 mm gap. The series drawing gives a 0.40 mm
+gap and a 0.40–0.50 mm land length. Compare a 0.45 × 0.50 mm land
+at each existing center in the ignored six-open trial. Retain
+placement, pads' nets and all routing. Treat the comparison as
+layout evidence until the controlled drawing and electrical review
+support any footprint change.
+
+The land comparison keeps six opens and all original groups through
+three refills. Native DRC initially flags only the footprint library
+mismatch. With the same land sizes in a local trial library, the DRC
+ledger matches the 104 inherited findings exactly.
+
+For electrical review, the rectangular copper calculation at 20 °C
+uses `R = ρL/(wt)`, a nominal width of 0.20 mm and either 17.5 µm
+or 35 µm assumed finished copper. The added row length contributes
+6.76 mΩ or 3.38 mΩ respectively. The new CHARGER_TS track contributes
+0.341 Ω or 0.170 Ω respectively, or 26.6 µV or 13.3 µV at the
+78 µA upper bias from the TI data sheet. These are trace-only
+estimates. Finished copper dimensions, vias, return voltage,
+switching noise and thermal behavior require review.
+[Copper resistivity reference](https://www.govinfo.gov/content/pkg/GOVPUB-C13-0623ad8ee79f1b1d92b7a3d7465714eb/pdf/GOVPUB-C13-0623ad8ee79f1b1d92b7a3d7465714eb.pdf#page=7).
