@@ -51,6 +51,12 @@ provided the verified access inputs for the two links.
 - [ ] Close `+BAT_GAUGE_SW` while retaining the gauge switch topology.
 - [ ] Close `CHARGER_TS` from TH1.1 to the U41.1/TP34.1 group while
   preserving thermistor qualification and placement requirements.
+  - [x] Replay both offset core contacts on the seven-open board.
+  - [x] Trace the ground losses in the complete signal trial.
+  - [x] Close the signal in the six-open trial while retaining TH1.2
+    ground and both lower-edge stitch contacts. Replay passes three
+    refills, exact inherited DRC and an inverse.
+  - [ ] Complete electrical review and select the successor.
 
 ## Acceptance for each selected successor
 
@@ -103,3 +109,8 @@ provided the verified access inputs for the two links.
   preserving every original group. The charger link remains open and
   the capture is an unselected study.
   [Thermistor access replay](../mechanical/review/th1-column-access-study.json)
+- CHARGER_TS closes in the six-open trial. The original ground groups
+  and stitch contacts survive, with zero orphans and the same 104 DRC
+  findings. The seven-open board remains selected during electrical
+  review. Use the trial for additive gauge routing.
+  [Thermistor bridge evidence](decisions/0454-thermistor-upper-layer-access.md)

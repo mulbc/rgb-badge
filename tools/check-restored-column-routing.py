@@ -4,6 +4,8 @@
 import argparse
 import json
 import runpy
+import shutil
+import subprocess
 import pcbnew as pcb
 import routing_heartbeat as source
 
@@ -130,22 +132,24 @@ def verify(plan, capture_count, parent=source.OUTPUT):
     pads, groups, original_attached = source.components(old)
     assert len(groups) == plan.get('original_groups', 197)
     assert len(original_attached) == plan.get('original_copper', 20245)
-    endpoint_faces = {}
+    endpoint_faces = []
     for (reference, number), position in plan.get('endpoint_ports', {}).items():
         part = trial.FindFootprintByReference(reference)
         pad = next(item for item in part.Pads() if item.GetNumber() == number)
         front, = [uid for uid, row in added.items() if
                   row['signature'] == ['via', pad.GetNetname(), *position,
                                        'F.Cu', 'In1.Cu', 300000, 100000]]
-        endpoint_faces[pad.m_Uuid.AsString()] = front
+        endpoint_faces.append((pad.m_Uuid.AsString(), front))
+    captures = plan.get('known_captures', [])
     if 'known_capture' in plan:
-        capture = plan['known_capture']
+        captures = [*captures, plan['known_capture']]
+    for capture in captures:
         part = trial.FindFootprintByReference(capture['reference'])
         pad = next(item for item in part.Pads() if item.GetNumber() == capture['pad'])
         via = items[capture['uuid']]
         assert capture['uuid'] in added and isinstance(via, pcb.PCB_VIA)
         assert via.GetNetCode() == pad.GetNetCode()
-        endpoint_faces[pad.m_Uuid.AsString()] = capture['uuid']
+        endpoint_faces.append((pad.m_Uuid.AsString(), capture['uuid']))
     expected_opens = plan.get('physical_opens', 9)
     completed_net = plan.get('completed_net')
     for _ in range(3):
@@ -161,7 +165,7 @@ def verify(plan, capture_count, parent=source.OUTPUT):
         for name, count in [('COL_05_B', 17), ('ROW_SEL_00', 3), ('MODE_BOOT_N', 6)]:
             members = {uid for uid, pad in current_pads.items() if pad.GetNetname() == name}
             assert len(members) == count and lookup[next(iter(members))][0] == members
-        for pad, front in endpoint_faces.items():
+        for pad, front in endpoint_faces:
             assert front in lookup[pad][1]
         if completed_net:
             members = {uid for uid, pad in current_pads.items() if pad.GetNetname() == completed_net}
@@ -177,6 +181,80 @@ def verify(plan, capture_count, parent=source.OUTPUT):
     return trial
 
 
+def verify_th1_bridge(parent):
+    plan_path = source.ROOT / 'mechanical/review/th1-six-open-bridge-study.json'
+    assert source.sha(plan_path) == '2f0fbca4136c70fff9733ad2cb8aa61726ee11fb757f0912342638e1ef1e602c'
+    plan = json.loads(plan_path.read_text())
+    assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
+    trial = verify(plan, capture_count=16, parent=parent)
+
+    ground = next(zone for zone in trial.Zones()
+                  if zone.GetNetname() == 'GND' and zone.GetLayer() == pcb.In2_Cu)
+    ground_fill = ground.GetFilledPolysList(pcb.In2_Cu)
+    items = {track.m_Uuid.AsString(): track for track in trial.GetTracks()}
+    for uid in plan['preserved_in2_ground_vias']:
+        via = items[uid]
+        face = pcb.SHAPE_CIRCLE(via.GetPosition(), via.GetWidth(pcb.In2_Cu) // 2)
+        assert ground_fill.Collide(face, 0), f'Existing In2 ground contact lost at {uid}'
+
+    build = parent.parent.parent / 'build/th1-bridge-replay'
+    build.mkdir(parents=True, exist_ok=True)
+    output = build / 'th1-six-open-trial.kicad_pcb'
+    assert pcb.SaveBoard(str(output), trial)
+    for suffix in source.PROFILES:
+        shutil.copyfile(parent.with_suffix(suffix), output.with_suffix(suffix))
+    library_table = (parent.parent / 'fp-lib-table').read_text()
+    (build / 'fp-lib-table').write_text(
+        library_table.replace('${KIPRJMOD}/../footprints/', '${KIPRJMOD}/../../footprints/'))
+    assert source.fixed_structure(output) == source.fixed_structure(parent)
+    old_copper = source.serialized_copper(parent)
+    new_copper = source.serialized_copper(output)
+    retired = {row['uuid'] for row in plan['retired_copper']}
+    added = {row['uuid'] for row in plan['added_copper']}
+    assert old_copper.keys() - new_copper.keys() == retired
+    assert new_copper.keys() - old_copper.keys() == added
+    assert all(old_copper[uid] == new_copper[uid] for uid in old_copper.keys() - retired)
+
+    cli = '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
+    ledgers = []
+    for board_path, opens in ((parent, 7), (output, 6)):
+        report_path = build / (board_path.stem + '.drc.json')
+        subprocess.run([cli, 'pcb', 'drc', '--format', 'json', '--output',
+                        str(report_path), str(board_path)], check=True)
+        report = json.loads(report_path.read_text())
+        assert len(report['unconnected_items']) == opens
+        for finding in report['violations']:
+            finding['items'].sort(key=lambda item: json.dumps(item, sort_keys=True))
+        ledgers.append(sorted(json.dumps(item, sort_keys=True) for item in report['violations']))
+    assert len(ledgers[0]) == 104 and ledgers[0] == ledgers[1]
+    print(f'Six-open trial, both original In2 ground faces and 104 inherited findings verified at {output}')
+
+    original = pcb.LoadBoard(str(parent))
+    inverse = pcb.LoadBoard(str(output))
+    removed = [track for track in inverse.GetTracks() if track.m_Uuid.AsString() in added]
+    assert len(removed) == len(added)
+    for track in removed:
+        inverse.Remove(track)
+    add = runpy.run_path(str(source.ROOT / 'tools/generate-gauge-supply-routing.py'))['add']
+    for row in plan['retired_copper']:
+        add(inverse, dict(row, via_type=None))
+    inverse_zones = {zone.m_Uuid.AsString(): zone for zone in inverse.Zones()}
+    assert inverse_zones.keys() == {zone.m_Uuid.AsString() for zone in original.Zones()}
+    pcb.ZONE_FILLER(inverse).Fill(inverse.Zones())
+    inverse.BuildConnectivity()
+    assert inverse.GetConnectivity().GetUnconnectedCount(False) == 7
+    for zone in original.Zones():
+        layer = zone.GetLayer()
+        delta = pcb.SHAPE_POLY_SET(zone.GetFilledPolysList(layer))
+        delta.BooleanXor(inverse_zones[zone.m_Uuid.AsString()].GetFilledPolysList(layer))
+        assert not delta.OutlineCount(), f'Inverse fill changed at {zone.m_Uuid.AsString()}'
+    inverse_path = build / 'th1-inverse.kicad_pcb'
+    assert pcb.SaveBoard(str(inverse_path), inverse)
+    assert source.serialized_copper(inverse_path) == old_copper
+    assert source.fixed_structure(inverse_path) == source.fixed_structure(parent)
+    print('Inverse restores the original seven opens, copper declarations and filled polygons')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -187,6 +265,10 @@ def main():
                       help='Check the unselected 33 mm clear-signal outline study')
     mode.add_argument('--th1-access-study', action='store_true',
                       help='Check the unselected thermistor access on the seven-open board')
+    mode.add_argument('--th1-dual-core-study', action='store_true',
+                      help='Check both unselected thermistor core contacts')
+    mode.add_argument('--th1-bridge-study', action='store_true',
+                      help='Replay and run DRC on the six-open thermistor trial')
     args = parser.parse_args()
     if args.latch_endpoints:
         verify(load_latch_endpoints(), capture_count=31)
@@ -201,6 +283,16 @@ def main():
         parent = source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb')
         assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
         verify(plan, capture_count=3, parent=parent)
+    elif args.th1_dual_core_study:
+        path = source.ROOT / 'mechanical/review/th1-dual-core-access-study.json'
+        assert source.sha(path) == '59f3fcd170aa04476597340ca261e02979022c34becdec3db70b720eb39237f8'
+        plan = json.loads(path.read_text())
+        parent = source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb')
+        assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
+        trial = verify(plan, capture_count=8, parent=parent)
+        source.new_copper_clearance(trial, dict(poses={}, added_copper=plan['added_copper']))
+    elif args.th1_bridge_study:
+        verify_th1_bridge(source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb'))
     else:
         checks = runpy.run_path(str(source.ROOT / 'tools/check-restored-column-routing-plan.py'))
         verify(checks['load_plan'](), capture_count=18)

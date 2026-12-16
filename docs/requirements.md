@@ -2091,3 +2091,9 @@ The [front-only latch bridge comparison](decisions/0447-front-latch-bridge-with-
 The [routing closure tracker](routing-closure-todos.md) lists the nine selected opens and their acceptance evidence. The [shared U1 clock corridor comparison](decisions/0448-shared-u1-clock-corridor-placement-comparison.md) extends the ignored placement screen while keeping the original connectivity, clearance and safety requirements.
 
 The [shared display-control access comparison](decisions/0449-shared-display-control-access.md) applies those requirements to the combined endpoint recipes before bridge search.
+
+The [dual-core thermistor study](decisions/0454-thermistor-upper-layer-access.md)
+retains the fixed TH1 and charger placement. A complete bridge must
+preserve the TH1.2 return, the original lower-edge ground stitch and
+all earlier pad groups and retained copper. The changed row anode path
+requires electrical review before selection.

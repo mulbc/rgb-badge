@@ -3,6 +3,12 @@
 The [routing closure checklist](docs/routing-closure-todos.md) tracks the
 seven remaining connections and the evidence required to select each successor.
 
+**2026-12-16 routing trial — six opens.** The [thermistor bridge comparison](docs/decisions/0454-thermistor-upper-layer-access.md)
+connects TH1.1 to the charger while preserving every earlier pad group,
+the two lower-edge ground contacts and the 104 inherited DRC findings.
+Use the verified trial for additive routing comparisons. The selected
+seven-open checkpoint remains the source pending electrical review.
+
 **2026-12-14 selected — seven opens.** The [heartbeat sense checkpoint](docs/decisions/0451-heartbeat-seen-on-33mm-outline.md)
 closes HEARTBEAT_SEEN and preserves the complete eight-open board. Continue
 from `led-seen-routing-trial-114x33mm`.
