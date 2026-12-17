@@ -120,3 +120,22 @@ dangling-via findings. Both data nets remain open. The separate
 connector-side screen found 61 possible B/In4 captures on U32.2 and
 693 on U32.6. Those are individual launch choices and require a
 joint route and verification.
+
+On the verified placement, the source-side B/In4/In3 comparison
+exhausts 22,626 states for D+ and 189 for D−. The D− route reaches
+only a small pocket around R45. A 0.0125 mm screen with the
+temporary vias removed finds nine alternate R45 rear launches.
+None reaches In3 through either an aligned or an offset microvia.
+The wider position and rotation comparisons likewise find no R45
+pose in the sampled data corridor that also reaches the retained
+MCU-side group under the plane guards, including when starting
+from multiple actual contacts on that group.
+
+A wider six-layer search reaches both D+ pads, but the candidate
+splits the APP, USB and protected-battery supplies. Local additive
+returns restore the APP and C50/C51 branches in individual trials.
+Replaying both returns still leaves the original R78 and
+protected-battery groups split. Moving the proposed D+ copper
+around the measured lower-edge interruptions also leaves supply
+splits. Keep these comparison boards unselected. The verified
+paired-resistor trial still has four opens.

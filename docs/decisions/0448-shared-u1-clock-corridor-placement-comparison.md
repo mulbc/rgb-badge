@@ -139,3 +139,10 @@ contacts, with the exact GCLK capture reserved. Preserve all
 other original groups and copper and keep component placement
 and rules fixed. A successful trial must restore the original
 column topology before a full GCLK bridge is tested.
+
+Three separate GCLK capture locations were compared with clearance
+reserved only on the occupied B/In4 via faces. The additive
+COL_15_B search included B through In2 and exhausted 25,718,
+25,793 and 25,933 states. None restores the column connection
+around its proposed GCLK capture. Existing clock and column
+copper stays intact on the routed study.
