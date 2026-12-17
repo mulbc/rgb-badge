@@ -140,3 +140,8 @@ provided the verified access inputs for the two links.
   still needs a route to the module, and its forward search exhausts
   252 states.
   [Offset latch access](decisions/0447-front-latch-bridge-with-qualified-endpoints.md)
+- The combined USB and LAT access replay leaves four opens, preserves
+  the same original groups, and adds no findings with the temporary
+  launch copper omitted. With all three launches populated, the only
+  additional findings are the three dangling inner via faces.
+  Replay with `tools/check-usb-paired-access-study.py --include-latch`.

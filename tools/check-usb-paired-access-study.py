@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
 """Replay the unselected paired USB resistor access trial."""
+import argparse
 from collections import Counter
 import json
 import runpy
@@ -59,11 +60,13 @@ def verify_groups(old, trial, retired, captures):
         source.ground_faces(trial)
 
 
-def verify_variant(parent, plan, baseline, with_captures):
+def verify_variant(parent, plan, baseline, with_captures, latch=None):
     old = pcb.LoadBoard(str(parent))
     trial = pcb.LoadBoard(str(parent))
     move_resistors(trial, plan['poses'])
     name = 'usb-paired-access-captures' if with_captures else 'usb-paired-access'
+    if latch:
+        name += '-with-latch'
     path = parent.with_name(name + '.kicad_pcb')
     assert pcb.SaveBoard(str(path), trial)
     expected_structure = source.fixed_structure(path)
@@ -72,9 +75,10 @@ def verify_variant(parent, plan, baseline, with_captures):
         shutil.copyfile(parent.with_suffix(ext), path.with_suffix(ext))
 
     sign = source.helper()['signature']
-    retired = {row['uuid']: row for row in plan['retired_copper']}
+    retired_rows = plan['retired_copper'] + (latch['retired_copper'] if latch else [])
+    retired = {row['uuid']: row for row in retired_rows}
     removed = [track for track in trial.GetTracks() if track.m_Uuid.AsString() in retired]
-    assert len(removed) == len(retired) == 3
+    assert len(removed) == len(retired) == len(retired_rows) == (4 if latch else 3)
     for track in removed:
         row = retired[track.m_Uuid.AsString()]
         assert list(sign(trial, track)) == row['signature']
@@ -82,16 +86,24 @@ def verify_variant(parent, plan, baseline, with_captures):
     captures = []
     added = {}
     add = runpy.run_path(str(source.ROOT / 'tools/generate-gauge-supply-routing.py'))['add']
-    for row in plan['added_copper']:
+    optional_nets = set(plan['capture_pads'])
+    additions = plan['added_copper']
+    if latch:
+        optional_nets.add('LED_LAT')
+        additions = additions + latch['added_copper']
+    for row in additions:
         net = row['signature'][1]
+        if not with_captures and net in optional_nets:
+            continue
         if net in plan['capture_pads']:
-            if not with_captures:
-                continue
             assert row['via_type'] == 1
             captures.append((*plan['capture_pads'][net], net, row['uuid']))
+        if latch and row['uuid'] == latch['lat_inner_capture']:
+            assert row['via_type'] == 1 and net == 'LED_LAT'
+            captures.append(('U1', '27', net, row['uuid']))
         add(trial, row)
         added[row['uuid']] = row
-    assert len(captures) == (2 if with_captures else 0)
+    assert len(captures) == (len(optional_nets) if with_captures else 0)
     source.hole_audit(trial, added)
     source.new_copper_clearance(trial, dict(poses=plan['poses'], added_copper=added.values()))
     verify_groups(old, trial, retired.keys(), captures)
@@ -138,6 +150,10 @@ def verify_variant(parent, plan, baseline, with_captures):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--include-latch', action='store_true',
+                        help='Compare the USB study combined with the offset latch access')
+    args = parser.parse_args()
     project = source.ROOT
     folder = project / 'mechanical/review'
     study = folder / 'usb-paired-resistor-access-study.json'
@@ -145,14 +161,21 @@ def main():
     plan = json.loads(study.read_text())
     assert not plan['selected'] and not plan['fabrication_release_allowed']
     assert source.sha(folder / 'sclk-four-open-bridge-study.json') == plan['parent_study_sha256']
+    latch = None
+    if args.include_latch:
+        latch_path = folder / 'latch-offset-inner-access-study.json'
+        assert source.sha(latch_path) == 'd456692946133f7a9a7716408238360461e514e54c65bed4d747bbee8e9b16f4'
+        latch = json.loads(latch_path.read_text())
+        assert latch['parent_study_sha256'] == plan['parent_study_sha256']
+        assert not latch['selected'] and not latch['fabrication_release_allowed']
     bridge = runpy.run_path(str(project / 'tools/check-restored-column-routing.py'))
     bridge['verify_bridge_study'](
         source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb'), include_sclk=True)
     parent = project / 'hardware/coupon/rev-a/build/th1-bridge-replay/sclk-four-open-trial.kicad_pcb'
     baseline, _ = drc(parent)
     assert sum(baseline.values()) == 104
-    verify_variant(parent, plan, baseline, with_captures=False)
-    verify_variant(parent, plan, baseline, with_captures=True)
+    verify_variant(parent, plan, baseline, with_captures=False, latch=latch)
+    verify_variant(parent, plan, baseline, with_captures=True, latch=latch)
 
 
 if __name__ == '__main__':
