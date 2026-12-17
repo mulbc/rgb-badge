@@ -6,6 +6,13 @@ Date: 2026-12-14
 
 Status: Ignored RAM comparison.
 
+On the five-open gauge trial, the two previously complete latch
+variants overlap the new gauge route near X42–44.7 mm. Compare a
+local replacement of only the affected proposed latch segments
+between their actual held endpoints. Keep the gauge route, all
+original copper outside the existing clock exceptions, the
+verified latch accesses and the original electrical settings.
+
 The U1-facing capture at (79.40, 9.70) and module-facing capture at
 (33.25, 7.55) each have a real physical connection to their respective
 latch group. The combined endpoint input passes three nine-open refills

@@ -17,6 +17,10 @@ the acceptance checks below. Record partial trials separately.
 - [ ] Close U1.27 `LED_LAT`. Reuse the verified latch endpoints as comparison
   evidence. Full bridge trials have cut supply groups or reached search bounds.
 - [ ] Close U1.28 `LED_SCLK`.
+  - [x] Connect all three SCLK pads in the four-open trial and verify
+    all 42 VLED pads, the original via faces and the exact DRC ledger.
+  - [ ] Review the clock timing and altered VLED and row paths for
+    selection.
 - [ ] Close U1.29 `LED_GCLK`.
 
 Prior evidence: [clock pocket and placement tests](development/clock-seen-routing-continuation-2026-12-08.md)
@@ -119,6 +123,9 @@ provided the verified access inputs for the two links.
   [Thermistor bridge evidence](decisions/0454-thermistor-upper-layer-access.md)
 - The gauge trial closes `+BAT_GAUGE_SW` and retains `CHARGER_TS`.
   Native and pad-group counts both give five opens, with no orphan
-  copper and the same 104 DRC findings. Use this trial to continue
-  the clock and USB routing comparisons.
+  copper and the same 104 DRC findings.
   [Gauge bridge evidence](decisions/0452-switched-gauge-routing-from-seven.md)
+- The SCLK trial retains both power-related joins and the original
+  VLED copper. It leaves `LED_LAT`, `LED_GCLK`, `USB_D+` and
+  `USB_D-` open. Continue the remaining comparisons on this trial.
+  [Clock bridge evidence](decisions/0451-heartbeat-seen-on-33mm-outline.md)

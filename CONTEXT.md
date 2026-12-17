@@ -3,6 +3,10 @@
 The [routing closure checklist](docs/routing-closure-todos.md) tracks the
 seven remaining connections and the evidence required to select each successor.
 
+**2026-12-16 routing trial — four opens.** The [SCLK bridge](docs/decisions/0451-heartbeat-seen-on-33mm-outline.md#four-open-sclk-replay)
+preserves both previous joins, all original pad groups and the full DRC
+ledger. Continue with LAT, GCLK and the USB pair on this trial.
+
 **2026-12-16 routing trial — five opens.** The [switched gauge bridge](docs/decisions/0452-switched-gauge-routing-from-seven.md)
 connects all eight gauge-supply pads and retains the charger temperature
 sense connection, original groups and exact inherited DRC ledger. Continue

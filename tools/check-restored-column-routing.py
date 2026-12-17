@@ -183,7 +183,7 @@ def verify(plan, capture_count, parent=source.OUTPUT):
     return trial
 
 
-def verify_power_bridges(parent, include_gauge=False):
+def verify_bridge_study(parent, include_gauge=False, include_sclk=False):
     plan_path = source.ROOT / 'mechanical/review/th1-six-open-bridge-study.json'
     th1_digest = '2f0fbca4136c70fff9733ad2cb8aa61726ee11fb757f0912342638e1ef1e602c'
     assert source.sha(plan_path) == th1_digest
@@ -191,9 +191,10 @@ def verify_power_bridges(parent, include_gauge=False):
     assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
     capture_count = 16
     trial_name = 'th1-six-open-trial'
-    if include_gauge:
+    if include_gauge or include_sclk:
         gauge_path = plan_path.with_name('gauge-five-open-bridge-study.json')
-        assert source.sha(gauge_path) == '19dc3fdfaf1bac1f13952c3490839cdd6115b2365122be667735447bd5d2371b'
+        gauge_digest = '19dc3fdfaf1bac1f13952c3490839cdd6115b2365122be667735447bd5d2371b'
+        assert source.sha(gauge_path) == gauge_digest
         gauge = json.loads(gauge_path.read_text())
         assert gauge['parent_study_sha256'] == th1_digest
         assert not any(gauge[key] for key in ('selected', 'fabrication_release_allowed'))
@@ -202,6 +203,18 @@ def verify_power_bridges(parent, include_gauge=False):
             plan[key] = gauge[key]
         capture_count = 35
         trial_name = 'gauge-five-open-trial'
+    if include_sclk:
+        clock_path = plan_path.with_name('sclk-four-open-bridge-study.json')
+        assert source.sha(clock_path) == '437dae5cebb9df114c32c8063dbf52a7921e93debc1e7c1d1d0833d313573156'
+        clock = json.loads(clock_path.read_text())
+        assert clock['parent_study_sha256'] == gauge_digest
+        assert not any(clock[key] for key in ('selected', 'fabrication_release_allowed'))
+        for key in ('added_copper', 'retired_copper', 'known_captures'):
+            plan[key] += clock[key]
+        for key in ('current_copper_items', 'physical_opens', 'completed_nets'):
+            plan[key] = clock[key]
+        capture_count = 93
+        trial_name = 'sclk-four-open-trial'
     trial = verify(plan, capture_count=capture_count, parent=parent)
 
     ground = next(zone for zone in trial.Zones()
@@ -212,6 +225,12 @@ def verify_power_bridges(parent, include_gauge=False):
         via = items[uid]
         face = pcb.SHAPE_CIRCLE(via.GetPosition(), via.GetWidth(pcb.In2_Cu) // 2)
         assert ground_fill.Collide(face, 0), f'Existing In2 ground contact lost at {uid}'
+    if include_sclk:
+        vled = next(zone for zone in trial.Zones()
+                    if zone.GetNetname() == 'VLED' and zone.GetLayer() == pcb.In1_Cu)
+        via = items[clock['vled_in1_face']]
+        face = pcb.SHAPE_CIRCLE(via.GetPosition(), via.GetWidth(pcb.In1_Cu) // 2)
+        assert vled.GetFilledPolysList(pcb.In1_Cu).Collide(face, 0)
 
     build = parent.parent.parent / 'build/th1-bridge-replay'
     build.mkdir(parents=True, exist_ok=True)
@@ -287,6 +306,8 @@ def main():
                       help='Replay and run DRC on the six-open thermistor trial')
     mode.add_argument('--gauge-bridge-study', action='store_true',
                       help='Replay and run DRC on the five-open thermistor and gauge trial')
+    mode.add_argument('--sclk-bridge-study', action='store_true',
+                      help='Replay and run DRC on the four-open SCLK trial')
     args = parser.parse_args()
     if args.latch_endpoints:
         verify(load_latch_endpoints(), capture_count=31)
@@ -309,9 +330,10 @@ def main():
         assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
         trial = verify(plan, capture_count=8, parent=parent)
         source.new_copper_clearance(trial, dict(poses={}, added_copper=plan['added_copper']))
-    elif args.th1_bridge_study or args.gauge_bridge_study:
+    elif args.th1_bridge_study or args.gauge_bridge_study or args.sclk_bridge_study:
         parent = source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb')
-        verify_power_bridges(parent, include_gauge=args.gauge_bridge_study)
+        verify_bridge_study(parent, include_gauge=args.gauge_bridge_study,
+                            include_sclk=args.sclk_bridge_study)
     else:
         checks = runpy.run_path(str(source.ROOT / 'tools/check-restored-column-routing-plan.py'))
         verify(checks['load_plan'](), capture_count=18)

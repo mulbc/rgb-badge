@@ -112,3 +112,54 @@ travel disabled, the forward graph exhausts 111,812 states. Both roll
 back to seven opens. The separate four-track local exchange finds a
 3.036 mm detour with two vias but still leaves 17 KiCad and 15
 physical opens. All remain unselected.
+
+## Clock comparison from the five-open gauge trial
+
+The verified SCLK capture and the separate latch endpoints replay on
+the [five-open gauge trial](0452-switched-gauge-routing-from-seven.md).
+The earlier complete SCLK path clears the new thermistor and gauge
+copper but still divides VLED. Moving its proposed In1 run at the lower
+edge outboard of the VLED fill reduces the result from 15 native and
+13 pad-group opens to 12 native and 10 pad-group opens. It retains
+both previously completed signals. Other In1 spans and via transitions
+also divide the plane.
+
+Compare additive VLED returns between actual separated pad groups and
+filled-plane contacts on this ignored trial. Keep every original
+conductor except the already scoped clock-access substitutions. Use
+the ordinary spacing and established via rules. Keep the existing
+power reservation, current limits, placements, and hardware enables.
+This is a continuity comparison. Selection would still require the
+electrical review for each changed supply path.
+
+Six additive VLED returns reconnect all 42 pads. Two further
+connections restore the two floating original copper branches.
+Three refills confirm four matching opens and no orphan copper.
+Native DRC adds five dangling-end findings. Compare local repairs
+at the original VLED via, the COL_05_B stub and both ROW_SEL_00
+contacts. Keep those original items. The unused newly proposed LAT
+via may be omitted from this trial because it was added as an
+endpoint comparison and does not complete LAT.
+
+## Four-open SCLK replay
+
+The row and column repairs reconnect the original stubs. A final
+clock detour reserves the existing In1 VLED path to the via at
+(78.800, 27.250) mm and restores its plane contact. The exact
+[SCLK bridge study](../../mechanical/review/sclk-four-open-bridge-study.json)
+adds 543 tracks, 52 adjacent microvias and six offset core vias over
+the five-open trial. It includes 107.907 mm of SCLK track and
+27.337 mm of VLED return copper. It replaces only the four additional
+tracks scoped for the SCLK access. SCLK connects U1.28 to U3.20
+and R3.1.
+
+Run `tools/check-restored-column-routing.py --sclk-bridge-study`
+with KiCad's Python interpreter. Three refills preserve all 195
+original pad groups and 20,605 retained original conductors.
+All 21,686 conductors attach to live pads. Native DRC retains
+exactly the 104 inherited findings. The inverse restores the
+original seven opens, copper declarations and filled polygons.
+
+Use the four-open trial to compare the remaining latch, GCLK and
+USB routes. The SCLK timing and added VLED and changed row current
+paths still require electrical review before selection.
