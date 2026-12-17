@@ -135,3 +135,8 @@ provided the verified access inputs for the two links.
   Both resistor-side USB captures are now available for the joint
   route to U32.
   [Paired resistor access study](decisions/0453-usb-coupled-escape-comparison.md)
+- Moving only the proposed SCLK via opened an offset LAT escape to In3.
+  Three refills preserve SCLK and every earlier group. The LAT capture
+  still needs a route to the module, and its forward search exhausts
+  252 states.
+  [Offset latch access](decisions/0447-front-latch-bridge-with-qualified-endpoints.md)

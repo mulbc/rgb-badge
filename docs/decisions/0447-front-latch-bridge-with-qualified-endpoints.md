@@ -117,3 +117,18 @@ The 0.10 mm two-ended comparison exhausts 1,093,936 states. The input
 reconstructs nine native and physical opens, with no original-group
 splits or orphan conductors. No complete latch closure was produced
 by the via-count or two-ended comparisons.
+
+## Offset inner-layer access with the four-open SCLK trial
+
+Moving the proposed SCLK B/In4 via from (83.250, 8.900) mm to
+(83.050, 8.675) mm and adding a short In4 lead restores its original
+three-pad group. The original U1 placement and original column copper
+stay in place. LAT now leaves U1.27 at (83.725, 8.650) mm and turns
+through In4 to an offset In4/In3 via at (83.500, 8.925) mm.
+
+The [replay recipe](../../mechanical/review/latch-offset-inner-access-study.json)
+preserves earlier groups through three refills at four opens and
+retains all 104 inherited findings. The temporary LAT In3 via adds
+one dangling-via finding pending its trace to the module. A
+six-layer search from this capture exhausts 252 states, so the
+complete LAT connection remains open.

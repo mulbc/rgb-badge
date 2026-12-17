@@ -183,7 +183,7 @@ def verify(plan, capture_count, parent=source.OUTPUT):
     return trial
 
 
-def verify_bridge_study(parent, include_gauge=False, include_sclk=False):
+def verify_bridge_study(parent, include_gauge=False, include_sclk=False, include_latch=False):
     plan_path = source.ROOT / 'mechanical/review/th1-six-open-bridge-study.json'
     th1_digest = '2f0fbca4136c70fff9733ad2cb8aa61726ee11fb757f0912342638e1ef1e602c'
     assert source.sha(plan_path) == th1_digest
@@ -191,7 +191,7 @@ def verify_bridge_study(parent, include_gauge=False, include_sclk=False):
     assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
     capture_count = 16
     trial_name = 'th1-six-open-trial'
-    if include_gauge or include_sclk:
+    if include_gauge or include_sclk or include_latch:
         gauge_path = plan_path.with_name('gauge-five-open-bridge-study.json')
         gauge_digest = '19dc3fdfaf1bac1f13952c3490839cdd6115b2365122be667735447bd5d2371b'
         assert source.sha(gauge_path) == gauge_digest
@@ -203,7 +203,7 @@ def verify_bridge_study(parent, include_gauge=False, include_sclk=False):
             plan[key] = gauge[key]
         capture_count = 35
         trial_name = 'gauge-five-open-trial'
-    if include_sclk:
+    if include_sclk or include_latch:
         clock_path = plan_path.with_name('sclk-four-open-bridge-study.json')
         assert source.sha(clock_path) == '437dae5cebb9df114c32c8063dbf52a7921e93debc1e7c1d1d0833d313573156'
         clock = json.loads(clock_path.read_text())
@@ -215,6 +215,27 @@ def verify_bridge_study(parent, include_gauge=False, include_sclk=False):
             plan[key] = clock[key]
         capture_count = 93
         trial_name = 'sclk-four-open-trial'
+    if include_latch:
+        latch_path = plan_path.with_name('latch-offset-inner-access-study.json')
+        assert source.sha(latch_path) == 'd456692946133f7a9a7716408238360461e514e54c65bed4d747bbee8e9b16f4'
+        latch = json.loads(latch_path.read_text())
+        assert latch['parent_study_sha256'] == source.sha(clock_path)
+        assert not any(latch[key] for key in ('selected', 'fabrication_release_allowed'))
+        retired_latch, = latch['retired_copper']
+        assert retired_latch in plan['added_copper']
+        plan['added_copper'].remove(retired_latch)
+        plan['added_copper'] += latch['added_copper']
+        plan['known_captures'] = [row for row in plan['known_captures']
+                                  if row['uuid'] != retired_latch['uuid']]
+        clock_capture, = [row['uuid'] for row in latch['added_copper']
+                          if row['signature'][:2] == ['via', 'LED_SCLK']]
+        plan['known_captures'] += [
+            dict(reference='U1', pad='28', uuid=clock_capture),
+            dict(reference='U1', pad='27', uuid=latch['lat_inner_capture']),
+        ]
+        plan['current_copper_items'] += len(latch['added_copper']) - 1
+        capture_count = 95
+        trial_name = 'latch-offset-inner-access'
     trial = verify(plan, capture_count=capture_count, parent=parent)
 
     ground = next(zone for zone in trial.Zones()
@@ -225,7 +246,7 @@ def verify_bridge_study(parent, include_gauge=False, include_sclk=False):
         via = items[uid]
         face = pcb.SHAPE_CIRCLE(via.GetPosition(), via.GetWidth(pcb.In2_Cu) // 2)
         assert ground_fill.Collide(face, 0), f'Existing In2 ground contact lost at {uid}'
-    if include_sclk:
+    if include_sclk or include_latch:
         vled = next(zone for zone in trial.Zones()
                     if zone.GetNetname() == 'VLED' and zone.GetLayer() == pcb.In1_Cu)
         via = items[clock['vled_in1_face']]
@@ -260,6 +281,10 @@ def verify_bridge_study(parent, include_gauge=False, include_sclk=False):
         assert len(report['unconnected_items']) == opens
         for finding in report['violations']:
             finding['items'].sort(key=lambda item: json.dumps(item, sort_keys=True))
+        if include_latch and board_path == output:
+            pending, = [row for row in report['violations'] if row['type'] == 'via_dangling'
+                        and [item['uuid'] for item in row['items']] == [latch['lat_inner_capture']]]
+            report['violations'].remove(pending)
         ledgers.append(sorted(json.dumps(item, sort_keys=True) for item in report['violations']))
     assert len(ledgers[0]) == 104 and ledgers[0] == ledgers[1]
     print(f'Both original In2 ground faces and 104 inherited findings verified at {output}')
@@ -308,6 +333,8 @@ def main():
                       help='Replay and run DRC on the five-open thermistor and gauge trial')
     mode.add_argument('--sclk-bridge-study', action='store_true',
                       help='Replay and run DRC on the four-open SCLK trial')
+    mode.add_argument('--latch-offset-inner-access', action='store_true',
+                      help='Replay the latch access through the relocated SCLK capture')
     args = parser.parse_args()
     if args.latch_endpoints:
         verify(load_latch_endpoints(), capture_count=31)
@@ -330,10 +357,11 @@ def main():
         assert not any(plan[key] for key in ('selected', 'fabrication_release_allowed'))
         trial = verify(plan, capture_count=8, parent=parent)
         source.new_copper_clearance(trial, dict(poses={}, added_copper=plan['added_copper']))
-    elif args.th1_bridge_study or args.gauge_bridge_study or args.sclk_bridge_study:
+    elif args.th1_bridge_study or args.gauge_bridge_study or args.sclk_bridge_study or args.latch_offset_inner_access:
         parent = source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb')
         verify_bridge_study(parent, include_gauge=args.gauge_bridge_study,
-                            include_sclk=args.sclk_bridge_study)
+                            include_sclk=args.sclk_bridge_study,
+                            include_latch=args.latch_offset_inner_access)
     else:
         checks = runpy.run_path(str(source.ROOT / 'tools/check-restored-column-routing-plan.py'))
         verify(checks['load_plan'](), capture_count=18)

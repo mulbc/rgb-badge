@@ -1,0 +1,237 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "added_copper": [
+    {
+      "signature": [
+        "via",
+        "LED_SCLK",
+        83050000,
+        8675000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "483d2fde-cdbd-5dc3-b0f6-40803416a3be",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        83725000,
+        8650000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "6cd0f702-cbbd-5ed8-a9c8-321c7000337e",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "LED_SCLK",
+        83050000,
+        8675000,
+        83035000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "358fa462-b99c-51f9-8a0d-781fb5e79a1c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83725000,
+        8650000,
+        83700000,
+        8675000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "1b55a172-6b89-58e0-ab3a-12bda5ede3ba",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83700000,
+        8675000,
+        83675000,
+        8700000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "670575b8-ab28-57c9-8b84-c89480ae3c2c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83675000,
+        8700000,
+        83650000,
+        8725000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "60439ba9-66ed-5923-8611-cf27efd01090",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83650000,
+        8725000,
+        83625000,
+        8750000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "83274c03-13f5-5948-a672-2b25598e3577",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83625000,
+        8750000,
+        83600000,
+        8775000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "2f878c08-d2fd-5c8e-9978-60c56f18d695",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83600000,
+        8775000,
+        83575000,
+        8800000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "0158e8bc-4811-5a48-8cab-0fb037ae6e27",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83575000,
+        8800000,
+        83550000,
+        8825000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "499c45bd-646b-5c70-98ea-eb0c1cb5870c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83550000,
+        8825000,
+        83525000,
+        8850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "1bc7b6aa-af8f-5a3c-af51-8ed68fc907f3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83525000,
+        8850000,
+        83500000,
+        8875000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e80069a3-37cc-5a92-a0d0-17d686f684c2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83500000,
+        8875000,
+        83475000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e0e5ac49-d928-53b6-a98f-437226730fd7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83475000,
+        8900000,
+        83500000,
+        8925000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "96c6074c-e0a6-5485-9e36-6803b8946bb1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        83500000,
+        8925000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "b4c8a128-56b0-5333-a30c-c1674c715cb1",
+      "via_type": 1
+    }
+  ],
+  "fabrication_release_allowed": false,
+  "lat_inner_capture": "b4c8a128-56b0-5333-a30c-c1674c715cb1",
+  "native_opens": 4,
+  "parent_study_sha256": "437dae5cebb9df114c32c8063dbf52a7921e93debc1e7c1d1d0833d313573156",
+  "physical_opens": 4,
+  "retired_copper": [
+    {
+      "signature": [
+        "via",
+        "LED_SCLK",
+        83250000,
+        8900000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "dd862556-5018-5e09-8019-f4bba42b2b8e",
+      "via_type": 1
+    }
+  ],
+  "selected": false
+}
