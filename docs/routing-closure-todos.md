@@ -145,3 +145,8 @@ provided the verified access inputs for the two links.
   launch copper omitted. With all three launches populated, the only
   additional findings are the three dangling inner via faces.
   Replay with `tools/check-usb-paired-access-study.py --include-latch`.
+- The alternate front-side R45 access reaches In2 while retaining
+  the original MCU-side trace tip and all earlier groups. Both USB
+  data nets remain open. Replay with
+  `tools/check-usb-paired-access-study.py --front-r45 --include-latch`.
+  [Front R45 comparison](decisions/0453-usb-coupled-escape-comparison.md)

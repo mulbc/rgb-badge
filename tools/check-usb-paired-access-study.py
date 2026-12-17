@@ -13,6 +13,7 @@ import routing_heartbeat as source
 
 CLI = '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
 STUDY_SHA = '250ede265a1f020ebdfa15f92273bb9a2e348a1be64ec474077e4ac9e3f3ba8b'
+FRONT_STUDY_SHA = '7e24d75d067dbfaa22e787072ee647e2e521efc11030bf999e714ad1e6ef7b2c'
 
 
 def move_resistors(board, poses, reverse=False):
@@ -20,10 +21,22 @@ def move_resistors(board, poses, reverse=False):
     for ref, pose in poses.items():
         footprint = board.FindFootprintByReference(ref)
         before, after = pose['before'], pose['position_iu']
+        final_angle = pose['orientation_degrees']
+        initial_angle = pose.get('before_orientation_degrees', final_angle)
         if reverse:
             before, after = after, before
+            initial_angle, final_angle = final_angle, initial_angle
         assert list(footprint.GetPosition()) == before
-        assert footprint.GetOrientationDegrees() == pose['orientation_degrees']
+        assert footprint.GetOrientationDegrees() == initial_angle
+        if pose.get('front_side'):
+            initial_layer, final_layer = pcb.B_Cu, pcb.F_Cu
+            if reverse:
+                initial_layer, final_layer = final_layer, initial_layer
+            assert footprint.GetLayer() == initial_layer
+            footprint.Flip(footprint.GetPosition(), pcb.FLIP_DIRECTION_LEFT_RIGHT)
+            footprint.SetOrientationDegrees(final_angle)
+            assert footprint.GetLayer() == final_layer
+            assert all(pad.IsOnLayer(final_layer) for pad in footprint.Pads())
         footprint.SetPosition(pcb.VECTOR2I(*after))
 
 
@@ -64,7 +77,9 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     old = pcb.LoadBoard(str(parent))
     trial = pcb.LoadBoard(str(parent))
     move_resistors(trial, plan['poses'])
-    name = 'usb-paired-access-captures' if with_captures else 'usb-paired-access'
+    name = 'usb-front-access' if plan['poses']['R45'].get('front_side') else 'usb-paired-access'
+    if with_captures:
+        name += '-captures'
     if latch:
         name += '-with-latch'
     path = parent.with_name(name + '.kicad_pcb')
@@ -87,6 +102,7 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     added = {}
     add = runpy.run_path(str(source.ROOT / 'tools/generate-gauge-supply-routing.py'))['add']
     optional_nets = set(plan['capture_pads'])
+    capture_tips = plan.get('capture_tips', {})
     additions = plan['added_copper']
     if latch:
         optional_nets.add('LED_LAT')
@@ -95,7 +111,7 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
         net = row['signature'][1]
         if not with_captures and net in optional_nets:
             continue
-        if net in plan['capture_pads']:
+        if net in plan['capture_pads'] and row['uuid'] == capture_tips.get(net, row['uuid']):
             assert row['via_type'] == 1
             captures.append((*plan['capture_pads'][net], net, row['uuid']))
         if latch and row['uuid'] == latch['lat_inner_capture']:
@@ -132,6 +148,14 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     for row in retired.values():
         add(inverse, row)
     move_resistors(inverse, plan['poses'], reverse=True)
+    for ref, pose in plan['poses'].items():
+        if not pose.get('front_side'):
+            continue
+        # A side change can normalize field angles for readability.
+        original_fields = {field.m_Uuid.AsString(): field.GetTextAngle()
+                           for field in old.FindFootprintByReference(ref).GetFields()}
+        for field in inverse.FindFootprintByReference(ref).GetFields():
+            field.SetTextAngle(original_fields[field.m_Uuid.AsString()])
     pcb.ZONE_FILLER(inverse).Fill(inverse.Zones())
     inverse.BuildConnectivity()
     assert inverse.GetConnectivity().GetUnconnectedCount(False) == 4
@@ -153,11 +177,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--include-latch', action='store_true',
                         help='Compare the USB study combined with the offset latch access')
+    parser.add_argument('--front-r45', action='store_true',
+                        help='Replay the alternate access with R45 on the front')
     args = parser.parse_args()
     project = source.ROOT
     folder = project / 'mechanical/review'
-    study = folder / 'usb-paired-resistor-access-study.json'
-    assert source.sha(study) == STUDY_SHA
+    if args.front_r45:
+        study = folder / 'usb-front-r45-access-study.json'
+        assert source.sha(study) == FRONT_STUDY_SHA
+    else:
+        study = folder / 'usb-paired-resistor-access-study.json'
+        assert source.sha(study) == STUDY_SHA
     plan = json.loads(study.read_text())
     assert not plan['selected'] and not plan['fabrication_release_allowed']
     assert source.sha(folder / 'sclk-four-open-bridge-study.json') == plan['parent_study_sha256']

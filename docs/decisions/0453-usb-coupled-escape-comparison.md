@@ -166,3 +166,39 @@ It finds 7,020 poses with front-side clearances and both local
 F/In1 captures. The separate 0.05 mm surface search finds no
 legal route from any of their sampled data-land edges to the
 front corridor at x = 55 mm. No front placement is selected.
+
+A separate front-side R45 comparison keeps the same part and land
+assignments, keeps R46 at its verified trial position, and preserves
+the original MCU-side trace tip. Verify access through supported
+adjacent F/In1 and In1/In2 study vias. Both data nets, all existing
+power groups, and the earlier design-rule ledger must pass together
+before any selection. The new stack geometry remains subject to
+fabricator qualification.
+
+Of the front placements, 6,650 clear both aligned transitions to
+In2, and ten also reach both the retained MCU-side copper and
+the sampled data corridor in separate searches. Three subsequent
+MCU-side routes pass the native copper and hole checks. Each
+leaves seven opens through three refills because it splits the
+original APP and USB groups. The only new DRC findings are the
+two temporary data launches. The APP interruption first occurs on
+the In4 segment from (44.800, 10.350) to (43.450, 11.700) mm.
+The USB interruption first occurs on the In3 segment from
+(39.800, 11.950) to (39.800, 11.050) mm. The front placement
+remains an unselected comparison.
+
+A D+ search on the verified rear placement reserves sampled
+copper paths between 228 original contacts across 44 polygons
+on the affected APP, USB and protected-battery zones. It exhausts
+1,055,551 states without connecting R46.2 to U32.2. All three
+pre-existing supplies remain intact on the verified four-open trial.
+
+Reusing the verified MCU-side In4 prefix through (45.250, 9.750)
+mm and reserving the mapped APP and USB paths yields a front
+placement at (39.500, 7.100) mm, rotated 90°. R46 stays at
+(47.750, 6.650) mm. Three native refills preserve all earlier
+groups and original faces with four opens and zero orphan copper.
+The exact DRC difference is the two temporary data launches.
+The front [access recipe](../../mechanical/review/usb-front-r45-access-study.json)
+retains the original MCU-side trace tip and leaves both complete
+data routes for the combined comparison.
