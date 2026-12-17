@@ -146,3 +146,9 @@ COL_15_B search included B through In2 and exhausted 25,718,
 25,793 and 25,933 states. None restores the column connection
 around its proposed GCLK capture. Existing clock and column
 copper stays intact on the routed study.
+
+The wider six-layer additive COL_15_B comparison preserves the
+same GCLK capture at (82.450, 8.230) mm. The forward graph exhausts
+33,692 states. The reverse search reaches its 425,001-state
+bound. Neither finds a replacement connection through the
+retained column contacts.

@@ -139,3 +139,30 @@ protected-battery groups split. Moving the proposed D+ copper
 around the measured lower-edge interruptions also leaves supply
 splits. Keep these comparison boards unselected. The verified
 paired-resistor trial still has four opens.
+
+The finer paired-resistor comparison retains every geometrically
+clear launch at each 0.05 mm placement and tests all four cardinal
+R45 orientations. A total of 3,061 paired positions clear the
+data-corridor and R46 screens. None reaches a real R45.1 land
+edge from the retained MCU copper within this routing window.
+Removing the temporary power-plane reservation also leaves
+the 0° and 180° placement sets without an MCU-side path.
+This comparison removes no original power copper.
+
+Both D+ searches biased toward the upper and middle board reached
+their 1,100,001-state bounds. A local D+ detour that excludes both
+lower-edge supply regions exhausted 169,215 states. These searches
+found no route that could enter the refill comparison.
+
+Extending the R45 placement search to use the full board height
+exposes a new route family near the top edge. The first native
+clearance check rejected its In2 segment because the obstacle
+window had excluded an existing GND via at (42.950, 1.300) mm.
+The full-window comparison must include that via and the other
+top-edge copper before testing supply continuity through refill.
+
+The read-only front placement comparison screens 63,488 R45 poses.
+It finds 7,020 poses with front-side clearances and both local
+F/In1 captures. The separate 0.05 mm surface search finds no
+legal route from any of their sampled data-land edges to the
+front corridor at x = 55 mm. No front placement is selected.
