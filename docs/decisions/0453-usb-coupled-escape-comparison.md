@@ -71,3 +71,52 @@ both resistor captures reserved. Require the same full refill checks.
 
 The via-count comparison exhausts 249,475 states without finding
 an alternate. The selected USB and power copper remains intact.
+
+On the four-open SCLK trial, the same USB escape clears the new
+copper. It still disconnects R80.1 and its five retained conductors.
+An actual In4 APP path runs from the branch via near
+(48.435, 9.943) mm to original copper near (47.725, 9.400) mm.
+Compare replacement of only the proposed USB_DN_MCU tail while
+reserving that path and keeping both data captures. Require all
+original groups and copper through refill. Controlled stack and
+paired electrical review remain required.
+
+## Paired relocation trial
+
+The owner authorized comparing R45 and R46 at new positions in a
+separate trial. Keep the exact resistors, footprints, pad numbers and
+nets. Start with both at their existing orientation and relative
+spacing. Compare local moves with only the two rear pad-1 tails
+removed in memory. The retained MCU-side contacts are at
+(47.350, 8.900) and (49.750, 8.250) mm. Preserve the rest of both
+MCU nets, the R80 supply branch and all earlier groups and retained
+copper. Require both revised links, both data captures, the native
+hole and clearance checks, and the full refill comparison. For a
+complete data-pair route, verify both joins together and review
+their differential geometry against the controlled stack.
+
+The placed pair has capture candidates, but the original R45
+rear contact is confined to a 212-point pocket in the 0.05 mm
+search. No sampled pair had both revised rear leads. Compare
+moving only the original USB_DN_MCU endpoint via at
+(47.350, 8.900) mm together with its already scoped rear tail.
+Start the replacement at the exact retained In4 conductor tip
+and restore the new R45.1 contact with an established B/In4
+via. Keep the R46 MCU-side via and all APP copper in place.
+
+The paired relocation found a usable layout at (47.250, 10.050) mm
+for R45 and (47.750, 6.650) mm for R46, with both at the original
+180° orientation. The replacement R45 MCU-side lead avoids two
+measured In4 APP fill paths. Both MCU-side nets retain their prior
+pad groups, including the R80 supply branch on its original copper.
+Only the two recorded rear tails and the R45 B/In4 via are retired.
+The original R46 via remains in service.
+
+The trial without temporary data vias has four opens by both counts,
+zero orphan copper, and the same 104 DRC findings through three
+refills. Adding the trial data vias at (47.000, 10.300) mm for R45.2
+and (47.250, 6.650) mm for R46.2 adds only the two expected
+dangling-via findings. Both data nets remain open. The separate
+connector-side screen found 61 possible B/In4 captures on U32.2 and
+693 on U32.6. Those are individual launch choices and require a
+joint route and verification.

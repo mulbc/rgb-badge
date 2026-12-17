@@ -121,3 +121,21 @@ The three-layer exchange exhausts 661 states without connecting the
 LAT ports. The sampled fixed position cannot share the two exact
 accesses through this lead replacement. Keep the separate endpoint
 evidence for future placement comparisons.
+
+## GCLK on the four-open SCLK trial
+
+The finer pad-area screen still finds no usable GCLK capture.
+It identifies five exact In4 COL_15_B obstructions near
+(82.450, 8.230) mm. Compare an additive alternate between
+the existing In4 contacts within that local interval with
+the proposed capture reserved. Keep the original column path
+and the completed SCLK, gauge and thermistor routes in place.
+Any replacement requires a separate full replay and review.
+
+An in-memory separation at the five obstructions leaves one
+COL_15_B pad and nine retained conductors in a separate group.
+Compare reconnecting that actual group through its existing
+contacts, with the exact GCLK capture reserved. Preserve all
+other original groups and copper and keep component placement
+and rules fixed. A successful trial must restore the original
+column topology before a full GCLK bridge is tested.

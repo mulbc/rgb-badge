@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+"""Replay the unselected paired USB resistor access trial."""
+from collections import Counter
+import json
+import runpy
+import shutil
+import subprocess
+
+import pcbnew as pcb
+import routing_heartbeat as source
+
+CLI = '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
+STUDY_SHA = '250ede265a1f020ebdfa15f92273bb9a2e348a1be64ec474077e4ac9e3f3ba8b'
+
+
+def move_resistors(board, poses, reverse=False):
+    assert poses.keys() == {'R45', 'R46'}
+    for ref, pose in poses.items():
+        footprint = board.FindFootprintByReference(ref)
+        before, after = pose['before'], pose['position_iu']
+        if reverse:
+            before, after = after, before
+        assert list(footprint.GetPosition()) == before
+        assert footprint.GetOrientationDegrees() == pose['orientation_degrees']
+        footprint.SetPosition(pcb.VECTOR2I(*after))
+
+
+def drc(path):
+    output = path.with_suffix('.drc.json')
+    subprocess.run([CLI, 'pcb', 'drc', '--format', 'json', '--output',
+                    str(output), str(path)], check=True)
+    report = json.loads(output.read_text())
+    assert len(report['unconnected_items']) == 4
+    findings = report['violations']
+    for row in findings:
+        row['items'].sort(key=lambda item: json.dumps(item, sort_keys=True))
+    return Counter(json.dumps(row, sort_keys=True) for row in findings), findings
+
+
+def verify_groups(old, trial, retired, captures):
+    old_pads, groups, original_copper = source.components(old)
+    assert len(groups) == 192 and len(original_copper) == 21686
+    for _ in range(3):
+        pcb.ZONE_FILLER(trial).Fill(trial.Zones())
+        trial.BuildConnectivity()
+        pads, current, attached = source.components(trial)
+        assert pads.keys() == old_pads.keys()
+        lookup = {uid: (group, copper) for group, (_, copper) in current.items() for uid in group}
+        for group, (anchor, copper) in groups.items():
+            connected, retained = lookup[anchor]
+            assert group <= connected and copper - retired <= retained, old_pads[anchor].GetNetname()
+        for ref, pin, net, via in captures:
+            pad = next(q for q in trial.FindFootprintByReference(ref).Pads() if q.GetNumber() == pin)
+            assert pad.GetNetname() == net and via in lookup[pad.m_Uuid.AsString()][1]
+        assert attached == {track.m_Uuid.AsString() for track in trial.GetTracks()}
+        assert trial.GetConnectivity().GetUnconnectedCount(False) == len(current) - 188 == 4
+        source.original_via_faces(trial)
+        source.ground_faces(trial)
+
+
+def verify_variant(parent, plan, baseline, with_captures):
+    old = pcb.LoadBoard(str(parent))
+    trial = pcb.LoadBoard(str(parent))
+    move_resistors(trial, plan['poses'])
+    name = 'usb-paired-access-captures' if with_captures else 'usb-paired-access'
+    path = parent.with_name(name + '.kicad_pcb')
+    assert pcb.SaveBoard(str(path), trial)
+    expected_structure = source.fixed_structure(path)
+    for ext, digest in source.PROFILES.items():
+        assert source.sha(parent.with_suffix(ext)) == digest
+        shutil.copyfile(parent.with_suffix(ext), path.with_suffix(ext))
+
+    sign = source.helper()['signature']
+    retired = {row['uuid']: row for row in plan['retired_copper']}
+    removed = [track for track in trial.GetTracks() if track.m_Uuid.AsString() in retired]
+    assert len(removed) == len(retired) == 3
+    for track in removed:
+        row = retired[track.m_Uuid.AsString()]
+        assert list(sign(trial, track)) == row['signature']
+        trial.Remove(track)
+    captures = []
+    added = {}
+    add = runpy.run_path(str(source.ROOT / 'tools/generate-gauge-supply-routing.py'))['add']
+    for row in plan['added_copper']:
+        net = row['signature'][1]
+        if net in plan['capture_pads']:
+            if not with_captures:
+                continue
+            assert row['via_type'] == 1
+            captures.append((*plan['capture_pads'][net], net, row['uuid']))
+        add(trial, row)
+        added[row['uuid']] = row
+    assert len(captures) == (2 if with_captures else 0)
+    source.hole_audit(trial, added)
+    source.new_copper_clearance(trial, dict(poses=plan['poses'], added_copper=added.values()))
+    verify_groups(old, trial, retired.keys(), captures)
+
+    assert pcb.SaveBoard(str(path), trial)
+    assert source.fixed_structure(path) == expected_structure
+    old_copper, new_copper = map(source.serialized_copper, (parent, path))
+    assert old_copper.keys() - new_copper.keys() == retired.keys()
+    assert new_copper.keys() - old_copper.keys() == added.keys()
+    assert all(new_copper[uid] == old_copper[uid] for uid in old_copper.keys() - retired.keys())
+    ledger, findings = drc(path)
+    if with_captures:
+        extra_ids = {capture[-1] for capture in captures}
+        extra = [row for row in findings if row['type'] == 'via_dangling' and
+                 len(row['items']) == 1 and row['items'][0]['uuid'] in extra_ids]
+        assert {row['items'][0]['uuid'] for row in extra} == extra_ids
+        assert ledger == baseline + Counter(json.dumps(row, sort_keys=True) for row in extra)
+    else:
+        assert ledger == baseline
+
+    inverse = pcb.LoadBoard(str(path))
+    removed_additions = [track for track in inverse.GetTracks() if track.m_Uuid.AsString() in added]
+    assert len(removed_additions) == len(added)
+    for track in removed_additions:
+        inverse.Remove(track)
+    for row in retired.values():
+        add(inverse, row)
+    move_resistors(inverse, plan['poses'], reverse=True)
+    pcb.ZONE_FILLER(inverse).Fill(inverse.Zones())
+    inverse.BuildConnectivity()
+    assert inverse.GetConnectivity().GetUnconnectedCount(False) == 4
+    original_zones = {zone.m_Uuid.AsString(): zone for zone in old.Zones()}
+    for zone in inverse.Zones():
+        layer = zone.GetLayer()
+        delta = pcb.SHAPE_POLY_SET(zone.GetFilledPolysList(layer))
+        delta.BooleanXor(original_zones[zone.m_Uuid.AsString()].GetFilledPolysList(layer))
+        assert not delta.OutlineCount()
+    inverse_path = path.with_name(name + '-inverse.kicad_pcb')
+    assert pcb.SaveBoard(str(inverse_path), inverse)
+    assert source.serialized_copper(inverse_path) == old_copper
+    assert source.fixed_structure(inverse_path) == source.fixed_structure(parent)
+    print(f'{name}: three refills at four opens, exact retained groups, '
+          f'{sum(ledger.values())} findings and exact inverse', flush=True)
+
+
+def main():
+    project = source.ROOT
+    folder = project / 'mechanical/review'
+    study = folder / 'usb-paired-resistor-access-study.json'
+    assert source.sha(study) == STUDY_SHA
+    plan = json.loads(study.read_text())
+    assert not plan['selected'] and not plan['fabrication_release_allowed']
+    assert source.sha(folder / 'sclk-four-open-bridge-study.json') == plan['parent_study_sha256']
+    bridge = runpy.run_path(str(project / 'tools/check-restored-column-routing.py'))
+    bridge['verify_bridge_study'](
+        source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb'), include_sclk=True)
+    parent = project / 'hardware/coupon/rev-a/build/th1-bridge-replay/sclk-four-open-trial.kicad_pcb'
+    baseline, _ = drc(parent)
+    assert sum(baseline.values()) == 104
+    verify_variant(parent, plan, baseline, with_captures=False)
+    verify_variant(parent, plan, baseline, with_captures=True)
+
+
+if __name__ == '__main__':
+    main()

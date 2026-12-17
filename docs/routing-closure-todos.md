@@ -129,3 +129,9 @@ provided the verified access inputs for the two links.
   VLED copper. It leaves `LED_LAT`, `LED_GCLK`, `USB_D+` and
   `USB_D-` open. Continue the remaining comparisons on this trial.
   [Clock bridge evidence](decisions/0451-heartbeat-seen-on-33mm-outline.md)
+- Moving R45 and R46 in a separate trial preserved both MCU-side
+  links and the original R80 supply branch. Three refills still give
+  four opens. The clean trial matches the inherited DRC ledger.
+  Both resistor-side USB captures are now available for the joint
+  route to U32.
+  [Paired resistor access study](decisions/0453-usb-coupled-escape-comparison.md)

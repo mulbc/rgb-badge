@@ -13,6 +13,32 @@ between their actual held endpoints. Keep the gauge route, all
 original copper outside the existing clock exceptions, the
 verified latch accesses and the original electrical settings.
 
+The four-open SCLK trial has 24 usable B/In4 latch capture positions
+and no In3 exit in the two tested pockets. The smallest obstructions
+include the original MODE_BOOT_N In3 lead and the original legacy
+via at (84.100, 8.950) mm. Compare an additive boot connection
+between existing In1 and In3 contacts with the proposed latch capture
+reserved. Leave the original boot copper and every existing
+connection in place during the comparison. This authorizes no
+change to boot behavior or to the original boot stack.
+
+The additive boot comparison exhausts 8,589 states. A 5 µm
+capture inventory finds six positions near (83.705, 9.260) mm
+where the remaining copper obstructions are one In4 COL_05_R
+track and one In3 COL_05_G track. Compare separate additive
+detours on their existing layers around one such latch position.
+Keep the two original tracks present until both alternatives
+clear the capture envelope and preserve the complete board
+connectivity. Any interval replacement must separately pass
+the hole, copper, refill and original-group checks.
+
+The in-memory separation leaves one pad isolated on each of
+COL_05_R and COL_05_G, with all other original groups preserved.
+Compare reconnecting those actual groups through their existing
+contacts while holding the candidate latch stack. Before any
+full latch route, require both column groups, all retained
+conductors and the verified SCLK connection to coexist.
+
 The U1-facing capture at (79.40, 9.70) and module-facing capture at
 (33.25, 7.55) each have a real physical connection to their respective
 latch group. The combined endpoint input passes three nine-open refills
