@@ -163,3 +163,7 @@ provided the verified access inputs for the two links.
   `tools/check-usb-paired-access-study.py --connector-edge --include-latch`.
   Restore the measured ground interruption on both resistor approaches
   before combining the four lead ends.
+- The R45 lead now reaches the lower edge with both original
+  ground paths restored. Replay it alongside both U32 leads with
+  `tools/check-usb-paired-access-study.py --r45-edge --include-latch`.
+  The fourth edge lead still has to preserve the APP supply.

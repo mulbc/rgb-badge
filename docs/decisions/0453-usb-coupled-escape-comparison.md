@@ -251,3 +251,13 @@ checks of the proposed straight spans and four turns find
 no overlap with the existing back copper or with each other.
 The outline and reference path remain subjects for the
 separate comparison.
+
+The [R45 edge approach](../../mechanical/review/usb-r45-lower-edge-access-study.json)
+reaches (45.000, 32.250) mm on B.Cu. An additive return to
+In2 reconnects eight original ground conductors. A second
+return reconnects R5.2 and R103.2. The verified combination
+with both U32 leads reproduces four opens, all earlier groups
+and zero orphan copper through three refills. The two unused
+provisional R45 launch vias are omitted from this comparison.
+The three USB edge track tips and the temporary R46 capture
+are its only additional findings.
