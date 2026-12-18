@@ -1,0 +1,181 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-03",
+  "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+  "selected": false,
+  "pcb_written": false,
+  "fabrication_release_allowed": false,
+  "native_opens": 14,
+  "physical_opens": 14,
+  "original_groups_preserved": 202,
+  "retained_attached_source_copper": 19161,
+  "new_copper": 0,
+  "study_outcome": "two_bounded_searches_no_join",
+  "source_endpoints": 360,
+  "target_endpoints": 4359,
+  "evidence": [
+    {
+      "name": "outer-route",
+      "path": "hardware/coupon/rev-a/build/gauge-14-discovery/outer-route.json",
+      "sha256": "02edacc3654bb7ee3421eb9d20e47d6b4ba24cf124b3ed6bbf812bae76aed887",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "+BAT_GAUGE_SW"
+        ],
+        "board_sha256": null,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "grid_mm": 0.025,
+        "heuristic": "weighted_empty_grid_layer_costs",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 44869800,
+        "kicad_version": "10.0.6",
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 400000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 30239,
+          "native_clear_masked_points": 18751,
+          "native_edge_queries": 30239,
+          "native_point_queries": 227214
+        },
+        "new_microvias": 0,
+        "open_edges": 0,
+        "original_groups": 202,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 14,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": false,
+        "routes": [
+          {
+            "expanded_nodes": 400001,
+            "net": "+BAT_GAUGE_SW",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U35",
+              "2"
+            ]
+          }
+        ],
+        "search_tool_sha256": "6ed401f6fc2f077495d1f41ea5b74a6e56c2dd272f65d146a7c12ac42dcec02e",
+        "search_weight": 1.0,
+        "selected": false,
+        "source_reference": "U35",
+        "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+        "split_source_groups": [],
+        "status": "IGNORED_ADR0091_ROUTING_SEARCH",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tracks_and_vias": 19161,
+        "unattached_source_copper": [],
+        "width_mm": 0.2
+      }
+    },
+    {
+      "name": "outer-route-reverse",
+      "path": "hardware/coupon/rev-a/build/gauge-14-discovery/outer-route-reverse.json",
+      "sha256": "dccf5ac2a4aacbe8099ca81beebaa3fa9aa51106cf53f152cc1e7173e65bd24b",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "+BAT_GAUGE_SW"
+        ],
+        "board_sha256": null,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "grid_mm": 0.025,
+        "heuristic": "weighted_empty_grid_layer_costs",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 44869800,
+        "kicad_version": "10.0.6",
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 400000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 15364,
+          "native_clear_masked_points": 8403,
+          "native_edge_queries": 15364,
+          "native_point_queries": 72059
+        },
+        "new_microvias": 0,
+        "open_edges": 14,
+        "original_groups": 202,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 14,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": true,
+        "routes": [
+          {
+            "expanded_nodes": 400001,
+            "net": "+BAT_GAUGE_SW",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U35",
+              "2"
+            ]
+          }
+        ],
+        "search_tool_sha256": "d9ea94341061e84e546c02fc7907c0ae8e7188c09864cdae1affc2a805539a19",
+        "search_weight": 2.0,
+        "selected": false,
+        "source_reference": "U35",
+        "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+        "split_source_groups": [],
+        "status": "IGNORED_ADR0091_ROUTING_SEARCH",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tracks_and_vias": 19161,
+        "unattached_source_copper": [],
+        "width_mm": 0.2
+      }
+    },
+    {
+      "name": "source-count-audit",
+      "path": "hardware/coupon/rev-a/build/gauge-14-discovery/source-count-audit.json",
+      "sha256": "f004a48e5c34937a1d77be86e0ac9dd7c895c3547a22a1b7eb93d5ef1840c4ac",
+      "result": {
+        "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+        "raw_search_report_sha256": "02edacc3654bb7ee3421eb9d20e47d6b4ba24cf124b3ed6bbf812bae76aed887",
+        "native_opens": 14,
+        "physical_opens": 14,
+        "source_groups": 202,
+        "source_attached_copper": 19161,
+        "raw_search_open_edges_was_stale": true,
+        "raw_search_open_edges_is_not_progress": true,
+        "selected": false,
+        "pcb_written": false,
+        "fabrication_release_allowed": false
+      }
+    }
+  ],
+  "manufacturer_pin_package_recheck_pending": true
+}

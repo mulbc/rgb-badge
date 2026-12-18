@@ -1,0 +1,255 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "source_sha256": "c6cc1c5b589d6abbaa90c0ce6b805ec58e2ac8336d4c515854d7d279d40d66ec",
+  "profiles": {
+    ".kicad_pro": "1141b004ecffd1e7e8e0c30cf21aeae7ce6381093df674998133d226ab9c27fb",
+    ".kicad_dru": "80c92b0cdef868dd0ef0037aa2f63d1266f709a2dd0326094735c75ffbd31a2e"
+  },
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "poses": {
+    "R12": {
+      "position_iu": [
+        75900000,
+        12800000
+      ],
+      "orientation_degrees": 0,
+      "layer": "B.Cu"
+    }
+  },
+  "retired_copper": [
+    {
+      "uuid": "074449de-8b8d-5b72-82ff-e882badd68f5",
+      "signature": [
+        "via",
+        "VLED",
+        42750000,
+        5750000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1
+    },
+    {
+      "uuid": "2372d8bf-5587-53ee-90ab-67d251dd0cf6",
+      "signature": [
+        "track",
+        "VLED",
+        42750000,
+        5750000,
+        40900000,
+        5750000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "27f91469-cc9f-585a-9af4-cafd6dfd473c",
+      "signature": [
+        "via",
+        "VLED",
+        42750000,
+        5750000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1
+    }
+  ],
+  "source_retirement_contacts": {
+    "074449de-8b8d-5b72-82ff-e882badd68f5": {
+      "In4.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "27f91469-cc9f-585a-9af4-cafd6dfd473c",
+            "signature": [
+              "via",
+              "VLED",
+              42750000,
+              5750000,
+              "In3.Cu",
+              "In4.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      },
+      "B.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "fae45b9f-d5ca-522b-9fb0-6239d86bac46",
+            "pad": [
+              "R12",
+              "1"
+            ]
+          }
+        ],
+        "filled_polygons": []
+      }
+    },
+    "2372d8bf-5587-53ee-90ab-67d251dd0cf6": {
+      "In3.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "061f3f6c-048d-52ec-8bcb-3842223bae8c",
+            "signature": [
+              "track",
+              "VLED",
+              45250000,
+              5750000,
+              40900000,
+              5750000,
+              "In3.Cu",
+              200000
+            ]
+          },
+          {
+            "uuid": "27f91469-cc9f-585a-9af4-cafd6dfd473c",
+            "signature": [
+              "via",
+              "VLED",
+              42750000,
+              5750000,
+              "In3.Cu",
+              "In4.Cu",
+              300000,
+              100000
+            ]
+          },
+          {
+            "uuid": "51735bcf-573a-5e9e-8a4b-b2d47261ac3a",
+            "signature": [
+              "via",
+              "VLED",
+              40900000,
+              5750000,
+              "In2.Cu",
+              "In3.Cu",
+              300000,
+              100000
+            ]
+          },
+          {
+            "uuid": "b8757edd-6a14-58f5-86ac-1a0a3646eac6",
+            "signature": [
+              "via",
+              "VLED",
+              40900000,
+              5750000,
+              "In2.Cu",
+              "In3.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      }
+    },
+    "27f91469-cc9f-585a-9af4-cafd6dfd473c": {
+      "In3.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "061f3f6c-048d-52ec-8bcb-3842223bae8c",
+            "signature": [
+              "track",
+              "VLED",
+              45250000,
+              5750000,
+              40900000,
+              5750000,
+              "In3.Cu",
+              200000
+            ]
+          },
+          {
+            "uuid": "2372d8bf-5587-53ee-90ab-67d251dd0cf6",
+            "signature": [
+              "track",
+              "VLED",
+              42750000,
+              5750000,
+              40900000,
+              5750000,
+              "In3.Cu",
+              200000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      },
+      "In4.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "074449de-8b8d-5b72-82ff-e882badd68f5",
+            "signature": [
+              "via",
+              "VLED",
+              42750000,
+              5750000,
+              "In4.Cu",
+              "B.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      }
+    }
+  },
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "ROW_GATE_06",
+        76400000,
+        12800000,
+        75750000,
+        14500000,
+        "B.Cu",
+        200000
+      ],
+      "via_type": null,
+      "uuid": "8ce6e6cf-42d5-5fb4-a09b-f83e5391f72c"
+    }
+  ],
+  "retained_power_contact_uuid": "ecd29b64-ffa1-5981-89c5-95ab74b13989",
+  "expected_native_opens": 18,
+  "expected_physical_opens": 18,
+  "expected_original_groups_preserved": 207,
+  "expected_current_groups": 206,
+  "expected_retained_attached_source_copper": 19475,
+  "expected_copper_items": 19476,
+  "expected_main_ground_pads": 197,
+  "expected_main_vled_pads": 41,
+  "expected_main_usb_pads": 32,
+  "expected_gate_pads": 4,
+  "expected_historical_unsupported_centre_microvias": 550,
+  "discovery_sha256": "f56d4204cfcd800219b0a3bc42bb947a399f25d759b9bfd3fee3aa84944a81ba",
+  "first_rejected_plan_sha256": "febb1157e6cd0cf557c5df591369fc8e382a13fb7d62e6639f31063280b46eea",
+  "source_stack_catalogue_sha256": "6ec0c73bc2431a547a425234bf06165d1ab5211f545a0dd4d7af4ab208ddec31",
+  "second_rejected_plan_sha256": "feec3b092c896644044ab54d4be80ef1057b811badcba1e0b78e523071d0b877",
+  "source_branch_catalogue_sha256": "064e27966def57e873b69f2ee730e9af441a262fea0de2ee2b111c29a8fba0e2",
+  "retained_overlap_track": {
+    "uuid": "061f3f6c-048d-52ec-8bcb-3842223bae8c",
+    "signature": [
+      "track",
+      "VLED",
+      45250000,
+      5750000,
+      40900000,
+      5750000,
+      "In3.Cu",
+      200000
+    ]
+  },
+  "exact_same_width_collinear_capsule_subset": true
+}

@@ -1,0 +1,118 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-01",
+  "status": "PASS_CAD_CONTINUITY_ONLY",
+  "source_sha256": "03e74104c51811a18d558cdc7bd28513f9f1fcb5058ef8a7c7f62f612d8a252d",
+  "board_sha256": "8ca8973d57861df767efb6a6074d0f5d1b93e22daf4ccf5e9e859211998fb78d",
+  "plan_sha256": "8e5bebfbb8971488d11b39d374641f9c2f275136cb5baa1fb63fabf50b871d77",
+  "board": "hardware/coupon/rev-a/staging/led-front-row-cell-routing-trial-114mm.kicad_pcb",
+  "native_opens": 20,
+  "physical_opens": 20,
+  "original_groups_preserved": 210,
+  "current_groups": 208,
+  "nets": 188,
+  "retained_attached_source_copper": 19256,
+  "retired_copper": 111,
+  "added_copper": 219,
+  "copper_items": 19475,
+  "parts": 483,
+  "moved_parts": [
+    "PAIR05",
+    "R10",
+    "R26"
+  ],
+  "main_ground_pads": 197,
+  "main_vled_pads": 40,
+  "main_usb_pads": 32,
+  "row_pads": 18,
+  "selector_pads": 3,
+  "gate_pads": 4,
+  "orphan_copper": 0,
+  "intrinsic_findings": 104,
+  "pair05_intrinsic_pairs_transformed": 6,
+  "external_finding_waivers": 0,
+  "prototype_stable_refills": 4,
+  "independent_replays": [
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/replay-b.kicad_pcb",
+      "sha256": "8ca8973d57861df767efb6a6074d0f5d1b93e22daf4ccf5e9e859211998fb78d",
+      "stable_refills": 3
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/replay-c.kicad_pcb",
+      "sha256": "8ca8973d57861df767efb6a6074d0f5d1b93e22daf4ccf5e9e859211998fb78d",
+      "stable_refills": 3
+    }
+  ],
+  "inverse_hashes": [
+    "03e74104c51811a18d558cdc7bd28513f9f1fcb5058ef8a7c7f62f612d8a252d",
+    "03e74104c51811a18d558cdc7bd28513f9f1fcb5058ef8a7c7f62f612d8a252d",
+    "03e74104c51811a18d558cdc7bd28513f9f1fcb5058ef8a7c7f62f612d8a252d"
+  ],
+  "inverse_nine_integer_zone_xors_empty": true,
+  "source_checks": 44,
+  "fault_rejections": 46,
+  "hole_controls": 8,
+  "courtyard_controls": 2,
+  "actual_native_disconnection_controls": 7,
+  "visual_review_complete": true,
+  "kicad_version": "10.0.6",
+  "historical_unsupported_centre_microvias": 550,
+  "new_outer_microvias": 7,
+  "new_supported_mechanical_centre_vias": 1,
+  "new_centre_microvias": 0,
+  "profiles_unchanged": true,
+  "evidence": [
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/prototype-a.json",
+      "sha256": "19c60bcd0ab05a5b5a5ecb9415cec664a07fe5eead9756a44de80ac1f5ef4aea"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/current-audit.json",
+      "sha256": "cbc19c4ef0f7db72ef9b05112267ec19080692345ec3a26dd35e1b0f61465808"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/current-drc.json",
+      "sha256": "ab2284bb2b0cc27c82dd48d61fccccc312cf9ede997e23f10f8cad2cc434a094"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/canonical-audit.json",
+      "sha256": "0e5b084389de6e050e21eab8643555420d5e88454f6dcc0939764a850417c4bb"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/canonical-drc.json",
+      "sha256": "9f18ba34bef9a6a3ea6fa653841187cd2b4bacc4d2c2ef0ebb547b5169142341"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/prototype-a-drc-comparison.json",
+      "sha256": "ec2425b9d4b2a7284aa02f106e3d2267e54f8e265981b14e86a7696f59553a41"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/faults/results.json",
+      "sha256": "075614d6cead7e00a9b8d046357174c9b5aacbea438b5f138e6744d1907d4157"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/source-checks.json",
+      "sha256": "4193deb603d474b93c267e0e1bffe2fda5dfa002b5578796e8bb4886a41046f6"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/front-row-cell-routing/visual-review-manifest.json",
+      "sha256": "4974b30f3e8d55923a1f6caa25cee9f4b1fda0b0ddc1351762e597ece5e2898e"
+    }
+  ],
+  "fabrication_release_allowed": false,
+  "zero_open_goal_complete": false,
+  "hosted_validation": {
+    "commit": "5eed6668ed67ac302043687103641f6e814934e1",
+    "checks": [
+      {
+        "url": "https://github.com/mulbc/rgb-badge/actions/runs/46663378807",
+        "conclusion": "success"
+      },
+      {
+        "url": "https://github.com/mulbc/rgb-badge/actions/runs/46663354641",
+        "conclusion": "success"
+      }
+    ]
+  }
+}

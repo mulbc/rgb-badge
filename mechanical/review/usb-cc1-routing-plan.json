@@ -1,0 +1,5846 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-04",
+  "source_sha256": "88baa513344070a03a8d993b23ac318a14b6916b3f5b3f6002bf82be1e5788a7",
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "poses": {},
+  "retired_copper": [],
+  "profiles": {
+    ".kicad_pro": "1141b004ecffd1e7e8e0c30cf21aeae7ce6381093df674998133d226ab9c27fb",
+    ".kicad_dru": "80c92b0cdef868dd0ef0037aa2f63d1266f709a2dd0326094735c75ffbd31a2e"
+  },
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        106025000,
+        15600000,
+        106075000,
+        15550000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "43e86211-35e5-448e-a145-3f7c3eacfae7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        106000000,
+        15600000,
+        106025000,
+        15600000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "62d8e744-2682-4dac-a5b8-781aaa3ab9de",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105875000,
+        15725000,
+        106000000,
+        15600000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "fcfed308-9a09-428c-92f9-df18cf1e32b9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105875000,
+        15750000,
+        105875000,
+        15725000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "28e0070d-1280-48b2-93c3-e3b4ea444865",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105825000,
+        15800000,
+        105875000,
+        15750000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "d5f59d5a-39aa-4c71-8acb-b22a10c870dc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105825000,
+        15850000,
+        105825000,
+        15800000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "2c28f88f-a921-4cda-bdc3-cdad395e2b32",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105800000,
+        15875000,
+        105825000,
+        15850000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "6de94b67-e4c8-473d-9808-1d67ee612cf4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105800000,
+        16225000,
+        105800000,
+        15875000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "b7aefec8-542b-4dcd-9f36-1c580751b411",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105575000,
+        16450000,
+        105800000,
+        16225000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "3925d114-7ad7-47cd-9287-d3c292484186",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105125000,
+        16450000,
+        105575000,
+        16450000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "48fd04bb-30a4-408f-9fd6-489bb508457e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105075000,
+        16400000,
+        105125000,
+        16450000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "38579128-3d2a-43ee-899e-593b2c3339f2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        105050000,
+        16400000,
+        105075000,
+        16400000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "fd5ff60f-4824-4986-b204-9cec1c401513",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        104925000,
+        16275000,
+        105050000,
+        16400000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "237f10e9-d361-44b6-aa48-59a82602da58",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        104925000,
+        16250000,
+        104925000,
+        16275000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "cc9c7c9b-3d71-4b51-b96a-d1f800282f07",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        104875000,
+        16200000,
+        104925000,
+        16250000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "fd130d18-4960-4061-92dd-380a488cbd89",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        104875000,
+        16175000,
+        104875000,
+        16200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "84947fe1-4482-45e5-955c-e002a5a443f9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        104850000,
+        16150000,
+        104875000,
+        16175000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "2ea00fc4-a26b-43ac-8191-6269c4c56088",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        87350000,
+        16150000,
+        104850000,
+        16150000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "1f3ad9fd-1f0a-4577-942b-8abebac9c1b4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        87300000,
+        16100000,
+        87350000,
+        16150000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "99ede964-37c5-42ea-881f-2b00152871cb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        87250000,
+        16100000,
+        87300000,
+        16100000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "5a820579-f538-41e2-b6e7-c3f6fe2d686d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        87200000,
+        16050000,
+        87250000,
+        16100000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "8a606302-316d-4cb7-81ca-f2343908dac2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        87175000,
+        16050000,
+        87200000,
+        16050000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "1b91b64c-4690-4b4d-9741-f5abaf1513f6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        87125000,
+        16000000,
+        87175000,
+        16050000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "e9462e3b-bbd1-4c80-a2ef-67652ddbaf2b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84575000,
+        16000000,
+        87125000,
+        16000000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "e83acd80-0e0b-415d-89e3-a2c2d593a256",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84525000,
+        15950000,
+        84575000,
+        16000000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "1df67001-defd-4ac3-9717-3716ae8ade08",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84500000,
+        15950000,
+        84525000,
+        15950000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "7aab1f56-8565-4fb1-97f0-9bf5fcdcd852",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84375000,
+        15825000,
+        84500000,
+        15950000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "4b1f412f-7527-4f8d-9524-bc28be541279",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84375000,
+        15800000,
+        84375000,
+        15825000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "025555a6-594c-4c0f-b0ce-be376ece3143",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84325000,
+        15750000,
+        84375000,
+        15800000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "366b8f66-cb12-400b-9812-19b4d1a9e488",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84325000,
+        15700000,
+        84325000,
+        15750000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "e3689afc-b3a8-46fe-b582-5ee50437a8fb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84300000,
+        15675000,
+        84325000,
+        15700000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "c14e459e-502b-4486-a876-cdd892f95c20",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84300000,
+        15325000,
+        84300000,
+        15675000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "741cc419-93dd-43f8-8c86-85bc789879f9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        84075000,
+        15100000,
+        84300000,
+        15325000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "7ee725a7-2baa-4871-9332-f4a23c010cdc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        80750000,
+        15100000,
+        84075000,
+        15100000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "04aaf1d5-7eb9-484a-94f2-c34124622796",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        80700000,
+        15050000,
+        80750000,
+        15100000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "91f37e5d-f3fd-4a68-862a-87952b23d3fd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        80675000,
+        15050000,
+        80700000,
+        15050000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "b5779430-282f-46bb-a4f0-5c2e7e17f1d4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        80650000,
+        15025000,
+        80675000,
+        15050000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "f669c921-03a4-42b4-97f1-f243cc9103f1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        80625000,
+        15025000,
+        80650000,
+        15025000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "1a16d710-e050-4574-8da5-8a0616c528c5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        80600000,
+        15000000,
+        80625000,
+        15025000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "6f388903-033d-4ecb-aa29-3e1791345b1b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        80575000,
+        15000000,
+        80600000,
+        15000000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "59e02194-4cca-406f-a584-3f58d09f23de",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        79775000,
+        14200000,
+        80575000,
+        15000000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "71e4dd26-516f-4992-80b2-edbf18f52a25",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78675000,
+        14200000,
+        79775000,
+        14200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "c92a35d3-1ad3-497f-a640-5b93a2b07fe1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78625000,
+        14150000,
+        78675000,
+        14200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "3d46673e-6870-46de-9783-6223304e2264",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78600000,
+        14150000,
+        78625000,
+        14150000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "048162c2-20f3-4af5-8a5e-d76e7bc938ed",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78475000,
+        14025000,
+        78600000,
+        14150000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "cb0b53c2-6ce4-4a2b-91ba-1296bf3d21db",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78475000,
+        14000000,
+        78475000,
+        14025000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "48478b84-b49c-4a06-b8b9-56ff099b360b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78425000,
+        13950000,
+        78475000,
+        14000000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "e9f43da5-0d6c-4621-bca5-c95c0c47a6ec",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78425000,
+        13900000,
+        78425000,
+        13950000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "ef082563-3542-4d6e-b57e-85b134aeb3b2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78400000,
+        13875000,
+        78425000,
+        13900000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "51055e4e-a5be-4f37-b727-12ee6f75476d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78400000,
+        13600000,
+        78400000,
+        13875000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "283681c1-3e8d-4bdb-9ebc-74cd365a12ee",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78300000,
+        13500000,
+        78400000,
+        13600000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "f919fd49-d322-4479-a654-657251031e54",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        78225000,
+        13500000,
+        78300000,
+        13500000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "8f9cd94d-b064-4ab5-99ca-17ff07c9639b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        78225000,
+        13500000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "3ce19b6b-3b05-4709-a1d4-a30b7b553537",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77800000,
+        13500000,
+        78225000,
+        13500000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "24cec683-53e4-4277-af8a-7e0cbd0db380",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77775000,
+        13525000,
+        77800000,
+        13500000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "f781bc9b-5781-483f-a837-e6cedc0b1ccb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        77775000,
+        13525000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "431a1937-6fb1-466c-a97c-7e536bf88d2f",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77600000,
+        13350000,
+        77775000,
+        13525000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b0f5ec63-da78-4f02-892b-9ffe623a5bcb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77575000,
+        13350000,
+        77600000,
+        13350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f5eea03e-6901-41fa-9c11-ac83e47ca5ca",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77550000,
+        13325000,
+        77575000,
+        13350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "868f1aa8-6534-4ea0-83ab-246a5f9f5903",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77450000,
+        13325000,
+        77550000,
+        13325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "576546d4-b6c8-4447-b481-e8feeb14c87a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77425000,
+        13300000,
+        77450000,
+        13325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "ba7e820e-5a5a-4aaa-b8f6-b77454c01995",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77325000,
+        13300000,
+        77425000,
+        13300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9bb09e10-ddbe-4431-b3b4-08f62f981923",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77300000,
+        13275000,
+        77325000,
+        13300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f18005f9-c4e2-450a-88dd-86534012f991",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77200000,
+        13275000,
+        77300000,
+        13275000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "28563a2a-d2e0-4359-be23-b85725e14fc7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77175000,
+        13250000,
+        77200000,
+        13275000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "de35cfc9-a51c-4942-b691-0af63cf56f88",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77075000,
+        13250000,
+        77175000,
+        13250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e04a77da-b8e2-4533-8040-9200d4cad987",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        77050000,
+        13225000,
+        77075000,
+        13250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "89749cb9-8826-421c-bd80-b66a9de76ccc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76950000,
+        13225000,
+        77050000,
+        13225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0d048536-740a-40d4-9c17-546aea16c890",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76925000,
+        13200000,
+        76950000,
+        13225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b41579b3-0ac5-4937-a055-aae0913ddfa8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76825000,
+        13200000,
+        76925000,
+        13200000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2ec2ad56-26c0-4fe8-9582-050667be9e40",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76800000,
+        13175000,
+        76825000,
+        13200000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c7b42b30-ec10-4a82-b6cf-6f46a77d818b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76700000,
+        13175000,
+        76800000,
+        13175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2ed07ce2-a939-4008-902a-10ae9b0f870a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76675000,
+        13150000,
+        76700000,
+        13175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "53c36880-94dc-41a9-842d-cd2cd03ecd56",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76575000,
+        13150000,
+        76675000,
+        13150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "de632fc0-1fd7-461a-8c60-6f777d8b309e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76550000,
+        13125000,
+        76575000,
+        13150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "269685f3-e86c-4bf2-b0e6-78014ca129e7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76425000,
+        13125000,
+        76550000,
+        13125000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a0e3955f-dabb-4f58-a20b-3263782c2612",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76400000,
+        13100000,
+        76425000,
+        13125000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b682f2dd-40ae-42fd-90f5-ad0ab1162372",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76300000,
+        13100000,
+        76400000,
+        13100000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "45888cd7-cc3a-4840-950d-bcb8ade5ea2a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76275000,
+        13075000,
+        76300000,
+        13100000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5443d3d2-a3fa-45d0-84ee-341edea986e4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76175000,
+        13075000,
+        76275000,
+        13075000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "197b8aed-74a5-43b8-b7dc-deb5f0e5f65e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76150000,
+        13050000,
+        76175000,
+        13075000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "21805ba5-fc4b-4bc9-ae95-a0f18264fac7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76050000,
+        13050000,
+        76150000,
+        13050000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a3cb16a4-ddb4-4865-bec2-a2e4f32eaefa",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        76025000,
+        13025000,
+        76050000,
+        13050000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b90da440-9dd6-4954-bda1-2f78b627c259",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75925000,
+        13025000,
+        76025000,
+        13025000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "50bad4e2-21ab-4a94-a85b-36087e5e25f9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75900000,
+        13000000,
+        75925000,
+        13025000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "25a31ad2-5306-4743-90c0-72f683148141",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75800000,
+        13000000,
+        75900000,
+        13000000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b3d06b8d-c97c-430d-a861-bb19e9076fd5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75775000,
+        12975000,
+        75800000,
+        13000000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e7a9a803-a280-488c-9887-fc8372396570",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75675000,
+        12975000,
+        75775000,
+        12975000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2ad29476-3098-4d2c-8209-64e61324cdd9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75650000,
+        12950000,
+        75675000,
+        12975000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "aed2a954-aa3c-4e1a-ab54-e0238ccf9131",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75550000,
+        12950000,
+        75650000,
+        12950000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5a4e049b-576e-45eb-9383-b73569924fa5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75525000,
+        12925000,
+        75550000,
+        12950000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e5847807-19a5-454f-aaf0-6670e6bab89c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75425000,
+        12925000,
+        75525000,
+        12925000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a3ac75b8-f9c4-42ed-8081-ee5f83337892",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75400000,
+        12900000,
+        75425000,
+        12925000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "29fc03d4-4604-48c8-80fe-5d98fac50b69",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75300000,
+        12900000,
+        75400000,
+        12900000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a158f511-4534-4826-867b-3ec3f2a8540e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75275000,
+        12875000,
+        75300000,
+        12900000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "650097bc-5cd4-44e2-b77a-c2c75af894e5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75175000,
+        12875000,
+        75275000,
+        12875000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c2e6e107-96e8-4386-a665-3a5aa3b1a762",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75150000,
+        12850000,
+        75175000,
+        12875000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "97f7e428-4036-4653-b50e-2dfcaf419c45",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75050000,
+        12850000,
+        75150000,
+        12850000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "78afc8aa-cfd1-446a-9fbf-7078bf4e2b7b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        75025000,
+        12825000,
+        75050000,
+        12850000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "cfc2a9e6-685f-4ebf-8a6d-a717522d4234",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        74925000,
+        12825000,
+        75025000,
+        12825000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "eb023845-49ff-45f9-9dad-643272616bc8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        74900000,
+        12800000,
+        74925000,
+        12825000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "57537435-7a75-4a00-ae0d-5a4f8cb4eb35",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        74575000,
+        12800000,
+        74900000,
+        12800000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "bde18874-3d4b-43cf-b80e-62f43a735859",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        74550000,
+        12775000,
+        74575000,
+        12800000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d36a7872-41f0-48eb-ac38-b19d836647c3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        74500000,
+        12775000,
+        74550000,
+        12775000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f64bb0bc-968e-4812-842e-842be6984302",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        74475000,
+        12750000,
+        74500000,
+        12775000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "88dbee52-7a25-493f-a894-6dbafefcaf63",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        74275000,
+        12750000,
+        74475000,
+        12750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "13cf93c2-994a-414a-ba92-479d697ad7f5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        74250000,
+        12725000,
+        74275000,
+        12750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e8928715-b925-424a-adef-4ce4c6508ae9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        73825000,
+        12725000,
+        74250000,
+        12725000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8aeaf35c-3ed3-4c49-86fc-9e33e56a7600",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        73800000,
+        12700000,
+        73825000,
+        12725000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "1c7e630a-828f-4ed7-b2fd-44257926cb39",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        73400000,
+        12700000,
+        73800000,
+        12700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5d263c8c-0980-486b-b64d-917f05eb92e0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        73375000,
+        12675000,
+        73400000,
+        12700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "356910fb-4146-411b-9186-2d772ba9f26e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        72950000,
+        12675000,
+        73375000,
+        12675000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2e5f9049-e650-48cf-b9a0-3c2c6a11cf92",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        72925000,
+        12650000,
+        72950000,
+        12675000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5563ff96-cc1d-4b97-8863-a8714f7a7c81",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        72525000,
+        12650000,
+        72925000,
+        12650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "4595d55d-463e-4229-aaf4-e47c7f792745",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        72500000,
+        12625000,
+        72525000,
+        12650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "7a1d642a-6b50-4241-8193-bf3a15b01a20",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        72075000,
+        12625000,
+        72500000,
+        12625000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0c0a9818-4577-4e39-b092-b907532019ff",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        72050000,
+        12600000,
+        72075000,
+        12625000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "fc1cc7c6-f37f-4c41-9ff2-ed0ff583b79b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        71650000,
+        12600000,
+        72050000,
+        12600000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "ad0021be-0678-43dc-b813-086261c0971f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        71625000,
+        12575000,
+        71650000,
+        12600000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "4811446b-dc96-4d3e-b8cf-8a7a07152015",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        71200000,
+        12575000,
+        71625000,
+        12575000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d9b358ff-aa05-45e1-a191-8b635d68c440",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        71175000,
+        12550000,
+        71200000,
+        12575000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "40ea2911-4f2c-4515-b37a-afe5adfbb2d6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        70775000,
+        12550000,
+        71175000,
+        12550000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e5aad407-edf5-4ec8-a712-06e4b1957bdf",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        70750000,
+        12525000,
+        70775000,
+        12550000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c54588e4-9dfa-4b3f-b337-851c7e0ecf48",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        70325000,
+        12525000,
+        70750000,
+        12525000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "ac1d83d1-5efd-4c8a-ab98-1dde5b9043b1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        70300000,
+        12500000,
+        70325000,
+        12525000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "ed2bac27-1c3a-4044-a79c-e2c07124649e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        69900000,
+        12500000,
+        70300000,
+        12500000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "56d4b612-7f22-4d77-96a4-9984ae483182",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        69875000,
+        12475000,
+        69900000,
+        12500000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "230a2929-8d0a-40a3-ab67-9523a5c6a751",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        69450000,
+        12475000,
+        69875000,
+        12475000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "4efb6f5b-4a16-49de-8243-1885660f697e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        69425000,
+        12450000,
+        69450000,
+        12475000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9a7054fb-d359-41da-b9f2-24edb03086ec",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        69025000,
+        12450000,
+        69425000,
+        12450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c3da3753-c319-4590-96a3-e22d5c474302",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        69000000,
+        12425000,
+        69025000,
+        12450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "19bfd2e9-18bc-4ac7-9202-50f8dd9063a8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        68575000,
+        12425000,
+        69000000,
+        12425000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "63747de4-41d9-4a16-87fd-dc946f4d7dd9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        68550000,
+        12400000,
+        68575000,
+        12425000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d4068c96-b26e-4cca-a93d-298b0a1063f0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        68150000,
+        12400000,
+        68550000,
+        12400000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "00c993cd-3800-4977-9dde-9e85d1db6c5e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        68125000,
+        12375000,
+        68150000,
+        12400000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "be376a89-1948-4454-a534-c0c207116593",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        67700000,
+        12375000,
+        68125000,
+        12375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "04e5fe87-6673-413b-a6f1-b86626e6d51c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        67675000,
+        12350000,
+        67700000,
+        12375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "66f0039a-c8cf-430d-ac85-10dea2d72d4e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        67275000,
+        12350000,
+        67675000,
+        12350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "bb31dcef-c891-4912-aae9-c857f7592e0f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        67250000,
+        12325000,
+        67275000,
+        12350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b611942c-6108-4008-b481-9d946db94fb0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        66825000,
+        12325000,
+        67250000,
+        12325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e0868fa0-c277-4d74-9aff-52a7a617c4ab",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        66800000,
+        12300000,
+        66825000,
+        12325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "58211de2-a28b-4030-a12b-e2756f235636",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        66400000,
+        12300000,
+        66800000,
+        12300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "39da260f-7b84-4cd4-83f9-51867189a985",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        66375000,
+        12275000,
+        66400000,
+        12300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8c97ceb2-a2d8-49de-85d4-ec92a33c1c8d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        65950000,
+        12275000,
+        66375000,
+        12275000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "6084a4ab-b9b5-4e03-97da-c22b0c56ca04",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        65925000,
+        12250000,
+        65950000,
+        12275000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9b291d53-c0d5-49cd-8dab-28793e3ca7fc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        65525000,
+        12250000,
+        65925000,
+        12250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "47c50f71-0b4a-4da7-8906-4319cc25bea9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        65500000,
+        12225000,
+        65525000,
+        12250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "baca7dc7-b34f-4b01-b437-6f849757ad4d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        65075000,
+        12225000,
+        65500000,
+        12225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f24c57d7-7c0a-4c11-bc2f-2722754bce88",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        65050000,
+        12200000,
+        65075000,
+        12225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "75230382-2c04-46ce-9b4a-ac4a675a6b48",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        64650000,
+        12200000,
+        65050000,
+        12200000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "599aefc6-b369-4a42-a6e4-883cda99211c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        64625000,
+        12175000,
+        64650000,
+        12200000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8a724af7-5897-4d4d-aa76-70dff1130897",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        64200000,
+        12175000,
+        64625000,
+        12175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "786fa24b-5a4e-41cc-9804-bb24f852a660",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        64175000,
+        12150000,
+        64200000,
+        12175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9ad43b0f-2730-4b15-9531-d6315f10c6c7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        63775000,
+        12150000,
+        64175000,
+        12150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2f5a6662-ebad-466a-a791-d522044d91da",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        63750000,
+        12125000,
+        63775000,
+        12150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b65ce20d-e225-451f-9d2c-f974aa7eac46",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        63325000,
+        12125000,
+        63750000,
+        12125000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e2fcd21b-04f4-4ead-b78c-3911ebaba48b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        63300000,
+        12100000,
+        63325000,
+        12125000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c422db8d-ed27-4e26-8397-bc836ae4b2be",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        62900000,
+        12100000,
+        63300000,
+        12100000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "ccf660f1-fa1d-4718-bbc7-f0d1f916709a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        62875000,
+        12075000,
+        62900000,
+        12100000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a8e95623-bc7e-481b-a26e-465402a7a05b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        62450000,
+        12075000,
+        62875000,
+        12075000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8037b784-b963-407b-8bdd-cd0317eddf87",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        62425000,
+        12050000,
+        62450000,
+        12075000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c1263609-9642-4c2f-8008-95bcfde08823",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        62025000,
+        12050000,
+        62425000,
+        12050000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5709f371-d68d-4eab-989e-140c55049aaa",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        62000000,
+        12025000,
+        62025000,
+        12050000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e297a7bd-64e3-43b6-b112-642bdd4339a2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61575000,
+        12025000,
+        62000000,
+        12025000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "76f1a61e-3b63-4a09-92fa-9e8bd242fad2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61550000,
+        12000000,
+        61575000,
+        12025000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "aa452fa4-04ff-41ee-a72e-ca1d3707b774",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61350000,
+        12000000,
+        61550000,
+        12000000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "328be52a-2e79-4110-b43f-1f5bc50b05a9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61200000,
+        12150000,
+        61350000,
+        12000000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0240a4ad-6ad9-45fb-afe4-b1d851a3361f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        61200000,
+        12150000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "2a1e7cf9-2dd2-470f-9f1b-3a8b6ef0244e",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61350000,
+        12300000,
+        61200000,
+        12150000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "86916f9e-394b-4e10-a557-8e86d89c87f0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61350000,
+        13825000,
+        61350000,
+        12300000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "48cc762c-caba-4af2-a0cb-fcf6fa6ebecb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61325000,
+        13850000,
+        61350000,
+        13825000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "e5edf9a9-bbec-4b40-b3b9-eb8207812d1d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61325000,
+        13900000,
+        61325000,
+        13850000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "a47d7318-c225-426b-afc3-c067af19877c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61300000,
+        13925000,
+        61325000,
+        13900000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "1dfbc0b6-fac4-4b34-b553-dc2673578cc4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61300000,
+        14050000,
+        61300000,
+        13925000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "133070e4-9b28-4244-835f-abb2df9bb4c6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        61000000,
+        14350000,
+        61300000,
+        14050000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "dcf67b48-68a9-49e9-a9ac-421e4c10ac30",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        60725000,
+        14350000,
+        61000000,
+        14350000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "2acf8550-96b9-44e0-aaac-146dfcf60fb2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        60725000,
+        14350000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "b337a756-e40e-4dc1-9589-50be938f1ed1",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        59075000,
+        14350000,
+        60725000,
+        14350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "3f53cff5-0d5f-4975-9415-f5edc5c5f001",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        59025000,
+        14300000,
+        59075000,
+        14350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d8935775-009d-4eaa-a61b-f3e01f958337",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        59000000,
+        14300000,
+        59025000,
+        14300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "958424b5-1200-407e-b3f2-20a88a558e8a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58875000,
+        14175000,
+        59000000,
+        14300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b0bea00d-544a-423e-b17a-fd7fe3a2d71b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58875000,
+        14150000,
+        58875000,
+        14175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "7394d1ce-85b5-4695-8695-d229459ae2cc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58825000,
+        14100000,
+        58875000,
+        14150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "cd7d0c19-bfec-402b-a0ee-53150ff61d06",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58825000,
+        14075000,
+        58825000,
+        14100000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b1a3d1cc-0b5c-44a5-9d05-a3eda1e66741",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58550000,
+        13800000,
+        58825000,
+        14075000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "47532591-4656-47dd-bc4a-1ef44bf20388",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58525000,
+        13800000,
+        58550000,
+        13800000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5355433d-2835-4d10-933b-6f40c3c9087f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58500000,
+        13775000,
+        58525000,
+        13800000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f096c13c-9e09-43b8-aaf0-debe15d88e1b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58100000,
+        13775000,
+        58500000,
+        13775000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8af1f5a5-a453-440c-8117-080aa9d28818",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        58075000,
+        13750000,
+        58100000,
+        13775000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "4e08c71c-e196-4def-b135-f7b3bc1b5726",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        57650000,
+        13750000,
+        58075000,
+        13750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5c6a57e0-a6f4-485f-a442-a1123a6e8ee7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        57625000,
+        13725000,
+        57650000,
+        13750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8bf582bd-8da2-4131-aa75-1a10a7b7077f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        57225000,
+        13725000,
+        57625000,
+        13725000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "73d8e4c0-d83e-4b1b-b97c-fe9bbcdae3ea",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        57200000,
+        13700000,
+        57225000,
+        13725000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a7cb9b68-c645-447a-9bcc-fbeaddf010b3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        56775000,
+        13700000,
+        57200000,
+        13700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a3f7f9b6-bf40-4632-923d-53e30d32ff2a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        56750000,
+        13675000,
+        56775000,
+        13700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e0d192b4-8fcc-4733-97d4-5cb31a135e43",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        56350000,
+        13675000,
+        56750000,
+        13675000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a6af37dd-6937-4742-8560-ce41018815b9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        56325000,
+        13650000,
+        56350000,
+        13675000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "119ef8df-b4f1-4671-bf22-349202fb3022",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        55900000,
+        13650000,
+        56325000,
+        13650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "04bbffe8-47b8-4bf4-88a6-1bb556118324",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        55875000,
+        13625000,
+        55900000,
+        13650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "921e86ba-55ca-4ec3-ac89-76d9fe59c128",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        55475000,
+        13625000,
+        55875000,
+        13625000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9838c521-5729-424f-8c8b-83e7196366c4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        55450000,
+        13600000,
+        55475000,
+        13625000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0617c618-9552-4973-9138-fceb68ce6908",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        55025000,
+        13600000,
+        55450000,
+        13600000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "071a1715-6a04-43f2-9d50-eeb655c2ad62",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        55000000,
+        13575000,
+        55025000,
+        13600000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b6e2863c-c678-47bb-a4b5-78b4bf0238bb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        54600000,
+        13575000,
+        55000000,
+        13575000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "1a8d4896-5dae-4deb-9715-51c981bb46d4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        54575000,
+        13550000,
+        54600000,
+        13575000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "05f570ac-25c6-48a1-b518-b35d8a2654ed",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        54150000,
+        13550000,
+        54575000,
+        13550000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "ee330a23-64db-41ec-a806-541ecc220b2c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        54125000,
+        13525000,
+        54150000,
+        13550000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "879b1bd5-3ce7-4d25-a55e-44583a84d40c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        53725000,
+        13525000,
+        54125000,
+        13525000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "936fda55-eeb8-41e1-afad-f57aa0763f7e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        53700000,
+        13500000,
+        53725000,
+        13525000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "7934fc9b-ba38-4d42-b736-53193514dd55",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        53275000,
+        13500000,
+        53700000,
+        13500000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "365cc523-be41-401b-92a6-098465d2aa1e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        53250000,
+        13475000,
+        53275000,
+        13500000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "87900dbc-33b9-4d84-a52a-ae09f103c92b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        52850000,
+        13475000,
+        53250000,
+        13475000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "16a1e512-480e-4544-9dbb-b5a480d8367d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        52825000,
+        13450000,
+        52850000,
+        13475000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "df1ade62-de4a-4144-9dc7-6ea4e7215803",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        52400000,
+        13450000,
+        52825000,
+        13450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "594c35da-4a44-40dd-bea6-03e4062b3d67",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        52375000,
+        13425000,
+        52400000,
+        13450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "159d8107-5535-43da-bf3f-5b46b547668a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        51975000,
+        13425000,
+        52375000,
+        13425000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0d1984c4-809a-42dc-864c-8b97b8e81bb8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        51950000,
+        13400000,
+        51975000,
+        13425000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8a8c49ec-1828-499e-8e4c-4a45211d43d8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        51525000,
+        13400000,
+        51950000,
+        13400000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "03027be5-a00c-4c72-b91a-b9f210ecf81b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        51500000,
+        13375000,
+        51525000,
+        13400000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8ef8f6e3-68a2-4453-ad74-c9183906821c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        51100000,
+        13375000,
+        51500000,
+        13375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c2e360e2-2918-4d02-8e33-0f6e3084021e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        51075000,
+        13350000,
+        51100000,
+        13375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e39b18a4-554b-4dc2-81ac-212302c19f94",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        50650000,
+        13350000,
+        51075000,
+        13350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "98b76919-115b-4ce2-9ca5-00e3b593d583",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        50625000,
+        13325000,
+        50650000,
+        13350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "77603195-5b8a-470d-ba24-408f7758003b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        50225000,
+        13325000,
+        50625000,
+        13325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b5d2d265-d2ac-4188-8293-17dbef47b4ec",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        50200000,
+        13300000,
+        50225000,
+        13325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a6a10d13-7b85-4544-afc8-f86adf313e4e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        49775000,
+        13300000,
+        50200000,
+        13300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "64c1add8-0d04-431d-acc0-4f46e79758b5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        49750000,
+        13275000,
+        49775000,
+        13300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c4ea6f00-92f0-4ea2-89a3-169785699992",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        49525000,
+        13275000,
+        49750000,
+        13275000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "dfd61ad0-57ab-46b4-b4b0-d2fc5aef0b67",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48925000,
+        13875000,
+        49525000,
+        13275000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5293b0b6-2ccb-4638-b833-5b5f617c1598",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48900000,
+        13875000,
+        48925000,
+        13875000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8c706c83-814b-467c-bc53-9eae582ab851",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48850000,
+        13925000,
+        48900000,
+        13875000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "dcd91e6d-92cb-4a5f-9d41-216f9623e680",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48800000,
+        13925000,
+        48850000,
+        13925000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d02230e9-c178-488c-bab3-ff50a0032d9b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48775000,
+        13950000,
+        48800000,
+        13925000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "549583bc-c056-47d8-a5b0-625aebfa22f4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48525000,
+        13950000,
+        48775000,
+        13950000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "08d7b494-6562-43c7-863f-2d286057a66c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48500000,
+        13925000,
+        48525000,
+        13950000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "31e576e9-8828-4dd5-838d-3c0af9617b23",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48450000,
+        13925000,
+        48500000,
+        13925000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f4e04a79-0241-45ed-9137-edfb40334ec4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48400000,
+        13875000,
+        48450000,
+        13925000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0421b416-7bfd-4013-aa5f-5d3cd73cc408",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48375000,
+        13875000,
+        48400000,
+        13875000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b8874c02-c2cd-48f3-976a-7a617cd4b280",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48150000,
+        13650000,
+        48375000,
+        13875000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2872017f-8b19-4619-920e-e97d7846a006",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48025000,
+        13650000,
+        48150000,
+        13650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "8e76975f-3c80-45ca-9815-f35ee1147a87",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        48000000,
+        13675000,
+        48025000,
+        13650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "87d1469a-7957-418b-80dc-098162e53077",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        47950000,
+        13675000,
+        48000000,
+        13675000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "1209a41a-005c-4c31-9602-8e372064db51",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        47925000,
+        13700000,
+        47950000,
+        13675000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b365cc5b-4ae7-4651-abca-1dd53d977632",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        47675000,
+        13700000,
+        47925000,
+        13700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "36427d3f-2ce6-4a15-b6fc-fec43727ba24",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        47650000,
+        13675000,
+        47675000,
+        13700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "39b559a1-c510-41c2-8959-4694f0fd0b20",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        47600000,
+        13675000,
+        47650000,
+        13675000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d3ca22b8-7379-433b-a320-a4974c81275f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        47550000,
+        13625000,
+        47600000,
+        13675000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "7dce24a0-1e44-4227-b84a-29409f2ed553",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        47525000,
+        13625000,
+        47550000,
+        13625000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "16187e2a-0e8d-4abf-ac85-b9295b995d9d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        47025000,
+        13125000,
+        47525000,
+        13625000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a60cb630-e94d-4334-85d7-b5f7aacecb84",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        46775000,
+        13125000,
+        47025000,
+        13125000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "7ea58ce6-92c1-438c-a32a-040f9bcdf1b9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        46650000,
+        13250000,
+        46775000,
+        13125000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b030110e-a899-425f-a3c2-f128e5036dc3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        46650000,
+        13250000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "3d831750-0601-4cf7-b2df-d678b2e7fa04",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        46650000,
+        12875000,
+        46650000,
+        13250000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "ae04ef04-fc67-44cb-9b99-5e9c316e3686",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        45875000,
+        12100000,
+        46650000,
+        12875000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "6d1d9f27-746e-44ee-b7be-bca5118218fe",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        45875000,
+        12100000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "bb281d01-9e7c-489a-b3a1-fd4c94af10b9",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        45225000,
+        11450000,
+        45875000,
+        12100000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9d215146-652d-4ad4-8d2e-360d19283970",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        43725000,
+        11450000,
+        45225000,
+        11450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e6a25914-9295-4953-a5d5-cf492bb50b4c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        43675000,
+        11500000,
+        43725000,
+        11450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "7dc18912-1824-42fd-aa9b-b87a26a0cbbc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        42575000,
+        11500000,
+        43675000,
+        11500000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2b45730c-7b78-47b6-a4f6-2caff25dcd6a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        42525000,
+        11450000,
+        42575000,
+        11500000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b3c648f6-013a-4526-b8e7-441da47d4379",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        42250000,
+        11450000,
+        42525000,
+        11450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "b7692d75-d9a6-497f-80b0-8411ba2feb1e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        42175000,
+        11375000,
+        42250000,
+        11450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "515b72dc-29c6-4591-a383-466ef62f5226",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        42150000,
+        11375000,
+        42175000,
+        11375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "69e8d040-5347-4445-a61e-16e90c41e8c0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        42100000,
+        11325000,
+        42150000,
+        11375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "711492de-7e0d-417b-82fb-0681f6a54aa0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        42050000,
+        11325000,
+        42100000,
+        11325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e815f06a-a4a4-4655-97fe-06e3e458e2c8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        42025000,
+        11300000,
+        42050000,
+        11325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d154a17e-29d6-44c4-9c63-d28855d925fd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41625000,
+        11300000,
+        42025000,
+        11300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d7803e0e-51a6-4baf-8955-adf42bda09c7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41600000,
+        11325000,
+        41625000,
+        11300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f9478f5b-3b73-4c1f-aff1-81cdde7a4f17",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41550000,
+        11325000,
+        41600000,
+        11325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "fdf1a2bc-127b-420e-aed6-77c91cb1ce11",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41500000,
+        11375000,
+        41550000,
+        11325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "002709ce-52fc-44a2-94dd-29b04b909fcf",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41475000,
+        11375000,
+        41500000,
+        11375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "50422c8e-624b-4b20-b753-3252735986b2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41375000,
+        11475000,
+        41475000,
+        11375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "138ca9e5-d324-46ba-805a-8f1e1cce01b8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41375000,
+        11500000,
+        41375000,
+        11475000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e9cab2ff-c8fd-40f8-adef-11352e1d476e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41325000,
+        11550000,
+        41375000,
+        11500000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "58ca0fab-4d96-40f8-b478-896cdaab8073",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41325000,
+        11600000,
+        41325000,
+        11550000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "6dd4c648-e91a-43b0-890f-ada0f9e1ca5a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        41275000,
+        11650000,
+        41325000,
+        11600000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "16598168-1fa4-40a8-90cf-1ee4ddb3c813",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        40850000,
+        11650000,
+        41275000,
+        11650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "7d34ef3c-2198-49a5-aff0-0d190cec3b07",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        40850000,
+        11650000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "dded7123-3c2b-4ee7-8826-439f9a32a732",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        39650000,
+        11650000,
+        40850000,
+        11650000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "161caf1e-ab69-4b54-8593-926050b79c0e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        39650000,
+        11650000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "a42a5a15-86a5-41f9-9d0a-06fed2fe9a4c",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        39700000,
+        11700000,
+        39650000,
+        11650000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "8af30537-a4fb-4c9c-bdd3-6320942c4611",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        39700000,
+        16850000,
+        39700000,
+        11700000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "d83d75b7-628d-432f-9195-0ef929fa6499",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        38750000,
+        17800000,
+        39700000,
+        16850000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "a2b90a8f-7e58-4064-9c23-d98345a7a798",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        38750000,
+        17800000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "d1f3bc47-50b9-474a-b436-430812bc7ec0",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        38800000,
+        17850000,
+        38750000,
+        17800000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "ec60ca41-17f7-416b-8edd-cd93d092cc74",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        38800000,
+        20850000,
+        38800000,
+        17850000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "63d5a449-2074-453f-9303-5ebdb770579a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        37550000,
+        22100000,
+        38800000,
+        20850000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "323af3fa-6d4c-45bf-9541-b9a65d811d67",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        37550000,
+        22100000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "08c90315-5d8f-4335-8750-e1840105cb22",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        37075000,
+        22575000,
+        37550000,
+        22100000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "3b97f1a2-bd67-407e-a215-cd8a306f1013",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        37075000,
+        22575000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "746a7b14-3c92-4cca-936a-970a33852ace",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36875000,
+        22775000,
+        37075000,
+        22575000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "5cfcbedd-fbf8-43c8-94a0-c2754a17a33b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36850000,
+        22775000,
+        36875000,
+        22775000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "27c49391-29ef-4a2d-995f-3b8dcaa5a473",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36800000,
+        22825000,
+        36850000,
+        22775000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "cc843f94-4f8c-400b-b645-2f33d1cf9103",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36750000,
+        22825000,
+        36800000,
+        22825000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "3a3073eb-6891-451f-98d9-bb49633a6edb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36725000,
+        22850000,
+        36750000,
+        22825000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "e5b13886-80bb-4c2a-b117-7ec2b463255a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36675000,
+        22850000,
+        36725000,
+        22850000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "e7db7e9d-2984-4002-9769-c48997f81742",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36225000,
+        23300000,
+        36675000,
+        22850000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "676c9c78-c6d5-40d4-9403-d2ad54e4284c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36200000,
+        23300000,
+        36225000,
+        23300000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "8f3682ea-111a-42b9-89e8-4cf6c81aed51",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36150000,
+        23350000,
+        36200000,
+        23300000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "bee40f6c-9bcd-4296-a0e2-ab4cc9769cae",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36100000,
+        23350000,
+        36150000,
+        23350000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "1b5925fb-cc5f-4efd-8b16-4d401b8fc29a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        36075000,
+        23375000,
+        36100000,
+        23350000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "777ad2e8-b292-4a2e-9374-e4e5f45b557c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        27775000,
+        23375000,
+        36075000,
+        23375000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "c3f11eae-70a3-4b58-9710-e9d51c6979e9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        27575000,
+        23575000,
+        27775000,
+        23375000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "197d13d0-19f2-41f7-bb2d-917648b4ddfe",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        27575000,
+        23575000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "bb338473-521b-4079-90cc-9056c9ec3f42",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        27250000,
+        23900000,
+        27575000,
+        23575000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "63be7d3e-37b2-4eff-93d1-2c511f87c7f3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        27250000,
+        23900000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "f8d77552-fe83-4067-9618-b00956710289",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "USB_CC1",
+        27250000,
+        23900000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "cb6f88fc-703e-4a61-af2a-1fffef527269",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_CC1",
+        26875000,
+        24425000,
+        27250000,
+        23900000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "c26648a2-c9f2-418f-86f0-1b0764797fc8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        81900000,
+        15550000,
+        81900000,
+        15500000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "7910e1f1-6a86-55a9-b379-f7d115cef84f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VLED",
+        81900000,
+        15550000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "5561dba0-b85b-5274-9c68-41a9f2df7001",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        82350000,
+        15100000,
+        81900000,
+        15550000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "3130e82b-a278-5ab4-83f3-e5c377606b56",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        88075000,
+        16600000,
+        88100000,
+        16600000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "c156edc8-d301-5a33-9ef7-fcff37dfe2e0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VLED",
+        88075000,
+        16600000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "b8564560-9194-5350-a5de-5ad393f06bdd",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        88050000,
+        16600000,
+        88075000,
+        16600000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "a76d616e-68df-5c52-b6fd-d8936a63ed3b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        88025000,
+        16575000,
+        88050000,
+        16600000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "17d481e3-ddef-53e9-ac95-af80277a2448",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        88025000,
+        15975000,
+        88025000,
+        16575000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "608fa08b-2f7e-5027-a5da-74afa3946f37",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        88000000,
+        15950000,
+        88025000,
+        15975000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "3d23877e-f521-5e0f-a38b-9b56a3ec0162",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "VLED",
+        88000000,
+        15700000,
+        88000000,
+        15950000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "e343714e-aef3-5192-8564-9f9270c967d9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "VLED",
+        88000000,
+        15700000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "1b6a2d3d-836e-5faa-aa27-4be1481b89c5",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56150000,
+        15200000,
+        56550000,
+        15500000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "77d47e76-53cc-5f87-a3fc-a3e5440fb5e0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56150000,
+        10550000,
+        56150000,
+        15200000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "01ed04e0-db99-50d9-9895-08158c8e612a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        56175000,
+        10525000,
+        56150000,
+        10550000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "f6368842-8a46-5c08-b254-a70c37db9777",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        54300000,
+        8650000,
+        56175000,
+        10525000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "f9ee67c7-24d7-53b2-bbf2-540970640544",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        53575000,
+        8650000,
+        54300000,
+        8650000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "8779481e-3731-5309-aeab-5d1937d9aa41",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        53150000,
+        8225000,
+        53575000,
+        8650000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "57e54f79-08b3-569e-a4c2-cabce26f07d6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        53125000,
+        8225000,
+        53150000,
+        8225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "2d9db596-79db-5db3-8449-3578c693548a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        53100000,
+        8199999,
+        53125000,
+        8225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "698a9a4b-b4c7-57ad-8291-d03d1853de33",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        52400000,
+        8199999,
+        53100000,
+        8199999,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "72afda2d-cb84-5e06-bf67-0a71b7d09361",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        52375000,
+        8225000,
+        52400000,
+        8199999,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "06655447-fabf-570d-a337-b0e71e5656f6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        52350000,
+        8225000,
+        52375000,
+        8225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "385df1c2-f5ff-5e56-b943-9c257b8422d0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        52275000,
+        8300000,
+        52350000,
+        8225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "62e3d131-c580-54f5-a4e0-b07bb55712a4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        52225000,
+        8300000,
+        52275000,
+        8300000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "60d18f2f-704d-5b2e-a837-b7ab57b36b06",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        52150000,
+        8225000,
+        52225000,
+        8300000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "508f2468-7080-5cc1-9f3b-2d749c2bad1b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        52125000,
+        8225000,
+        52150000,
+        8225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "711b4b23-fc95-5449-8a88-09b5c026af02",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        52100000,
+        8199999,
+        52125000,
+        8225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "b3d099e5-f401-5242-a1d1-31592fd32aad",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        51400000,
+        8199999,
+        52100000,
+        8199999,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "e797a5a2-7929-51b4-b780-ab1d585510ef",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        51375000,
+        8225000,
+        51400000,
+        8199999,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "15ebe974-efc9-5ca0-b58b-1a9b96aae9d7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        51350000,
+        8225000,
+        51375000,
+        8225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "03b29dfa-7bd3-56c2-9625-896cddddff47",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        51300000,
+        8275000,
+        51350000,
+        8225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "cfd16da6-3580-5c9f-be04-ac49db21c111",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        51250000,
+        8275000,
+        51300000,
+        8275000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "4c90a354-5888-5353-8ddd-9b9868890ea2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        49875000,
+        6900000,
+        51250000,
+        8275000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "1eb76268-259a-5706-8180-9ff20177993c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        49850000,
+        6900000,
+        49875000,
+        6900000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "15126047-3d95-55c7-bf79-5cabd71d4c54",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        49825000,
+        6875000,
+        49850000,
+        6900000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "419ab208-a156-5efb-b06a-0af967ef47f4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        49800000,
+        6875000,
+        49825000,
+        6875000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "69706039-953d-5946-8201-e4b070d250ef",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        49775000,
+        6850000,
+        49800000,
+        6875000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "63243900-64b8-5912-95eb-c37840ecc6ed",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        49425000,
+        6850000,
+        49775000,
+        6850000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "9a05502e-b2c9-55a0-a160-9b57db780654",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48725000,
+        6150000,
+        49425000,
+        6850000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "d094371f-49d9-5e28-8a6d-f003c3454374",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48725000,
+        6125000,
+        48725000,
+        6150000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "0d4a1487-2723-51a0-b60b-48233d1a37d1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48700000,
+        6100000,
+        48725000,
+        6125000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "29a06251-e3b1-5659-bb96-50d76a8c98e4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48700000,
+        5775000,
+        48700000,
+        6100000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "680ddde5-a0de-5fe5-a729-60956af76fb6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48300000,
+        5375000,
+        48700000,
+        5775000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "990934f6-fd40-5490-83ff-5c0f0ac690ad",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48300000,
+        5350000,
+        48300000,
+        5375000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "e64cdc61-24cc-5c1d-9891-692bb950f6a5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48275000,
+        5325000,
+        48300000,
+        5350000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "3279bdc6-8e9a-5e48-8bf4-106fbc866437",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48275000,
+        5300000,
+        48275000,
+        5325000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "ffdd9bf9-6151-5fd6-b8df-68ef4261cd79",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48250000,
+        5275000,
+        48275000,
+        5300000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "6ffc3842-befa-5d84-b04b-ec5110f08120",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        48250000,
+        3600000,
+        48250000,
+        5275000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "435f0c4b-553f-52a2-83ea-e01f599ff234",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        47650000,
+        3000000,
+        48250000,
+        3600000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "b7ff6d12-7ab7-55dc-8fb6-283647ddc635",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        41100000,
+        10150000,
+        40500000,
+        10250000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "327dce02-9f9a-59b0-88d1-2df9b97128ec",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        42650000,
+        10150000,
+        41100000,
+        10150000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "fa77833a-0c42-517e-8df8-7d519c11cfd8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        42750000,
+        10250000,
+        42650000,
+        10150000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "50eac968-6b59-51d2-b0ca-d849a29fc23f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        59350000,
+        8850000,
+        59250000,
+        8750000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "16c26787-3d2f-5341-816a-cd3932cfb25d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        61050000,
+        8850000,
+        59350000,
+        8850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "a406c73f-d387-5df9-8d93-7d2f40a58a1c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "+3V3_USB",
+        61050000,
+        8850000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "74bc4d35-4255-5ef8-9791-f400ed562f0b",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "+3V3_USB",
+        61100000,
+        8800000,
+        61050000,
+        8850000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "ca84eb06-a940-589e-9880-cc57d1258aad",
+      "via_type": null
+    },
+    {
+      "uuid": "781075a6-3c9a-5123-93d5-0fe074ef1285",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106075000,
+        15550000,
+        106000000,
+        15625000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "7c0b9c30-c64e-504e-ab10-2062dd1cbd25",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106000000,
+        15625000,
+        105975000,
+        15625000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "94fafcca-b6ca-511c-8d03-702066c809af",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105975000,
+        15625000,
+        105875000,
+        15725000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "2c683086-3c3e-53c8-8cb7-25aca9dc70a6",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105875000,
+        15725000,
+        105875000,
+        15750000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "d9aab22c-144a-5e2d-abc8-8105eba51336",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105875000,
+        15750000,
+        105825000,
+        15800000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "09ffcd9f-fcb8-5d09-ad7d-4d3a3c8ce6c5",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105825000,
+        15800000,
+        105825000,
+        15850000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "cd8b8020-36ee-590d-bb73-4ffb51429df6",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105825000,
+        15850000,
+        105800000,
+        15875000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "3723db59-dafa-5c07-96f9-7cb688d28197",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105800000,
+        15875000,
+        105800000,
+        17125000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "67cc7296-4b57-5740-8c6a-59aaa425280e",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105800000,
+        17125000,
+        105825000,
+        17150000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "d9575acc-ba55-5829-a7ab-5b0b4bb0dbc7",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105825000,
+        17150000,
+        105825000,
+        17200000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "dcfef287-2c50-57dc-9ebf-ec8a80bfc9b7",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105825000,
+        17200000,
+        105875000,
+        17250000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "31ddd873-1f1b-582f-8786-3567a2303090",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105875000,
+        17250000,
+        105875000,
+        17275000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "cd85230e-5846-5480-9fbb-13135c64fe86",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105875000,
+        17275000,
+        105975000,
+        17375000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "33d924e4-4b75-5f48-8178-09d1b1dfa801",
+      "signature": [
+        "track",
+        "USB_CC1",
+        105975000,
+        17375000,
+        106000000,
+        17375000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "42b33883-96fc-5e2e-b6f8-745155459a0d",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106000000,
+        17375000,
+        106050000,
+        17425000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "ba7dc4ef-bc62-510a-9bb3-91c9053930ec",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106050000,
+        17425000,
+        106100000,
+        17425000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "5acbf6d7-ff12-5464-9a46-64bfc2b54718",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106100000,
+        17425000,
+        106125000,
+        17450000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "67b8ca1f-27a7-582b-b513-8ff8697383ef",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106125000,
+        17450000,
+        106600000,
+        17450000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "70673759-2647-5d7d-850a-4d03e06c8519",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106600000,
+        17450000,
+        106625000,
+        17475000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "c66ea2eb-6392-5228-b489-717b8981ab96",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106625000,
+        17475000,
+        106675000,
+        17475000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "2371247b-ddfc-5ef2-a925-088908a516f7",
+      "signature": [
+        "track",
+        "USB_CC1",
+        106675000,
+        17475000,
+        106700000,
+        17500000,
+        "In1.Cu",
+        200000
+      ],
+      "via_type": null
+    }
+  ],
+  "expected_native_opens": 12,
+  "expected_physical_opens": 12,
+  "expected_original_groups_preserved": 201,
+  "expected_retained_attached_source_copper": 19268,
+  "expected_copper_items": 19653,
+  "conductor_mm": 124.06302955669602,
+  "cc1_conductor_mm": 100.00629630260768,
+  "ram_validation": {
+    "native_opens": 12,
+    "physical_opens": 12,
+    "original_groups_preserved": 201,
+    "retained_attached_source_copper": 19268,
+    "split_source_groups": [],
+    "orphans": [],
+    "complete_restoration": true,
+    "hole_audit": {
+      "disjoint_supported_close_pairs": [
+        {
+          "uuids": [
+            "74bc4d35-4255-5ef8-9791-f400ed562f0b",
+            "a7f3c58f-fc7e-5847-9127-a33676635462"
+          ],
+          "first_uuid": "74bc4d35-4255-5ef8-9791-f400ed562f0b",
+          "first_span": [
+            "In3.Cu",
+            "In4.Cu"
+          ],
+          "second_span": [
+            "F.Cu",
+            "In1.Cu"
+          ],
+          "first_position_iu": [
+            61050000,
+            8850000
+          ],
+          "second_position_iu": [
+            60875000,
+            9025000
+          ]
+        },
+        {
+          "uuids": [
+            "bb281d01-9e7c-489a-b3a1-fd4c94af10b9",
+            "f3f08d4f-72e4-5876-bd70-8ad54637e5ab"
+          ],
+          "first_uuid": "bb281d01-9e7c-489a-b3a1-fd4c94af10b9",
+          "first_span": [
+            "In2.Cu",
+            "In3.Cu"
+          ],
+          "second_span": [
+            "F.Cu",
+            "In1.Cu"
+          ],
+          "first_position_iu": [
+            45875000,
+            12100000
+          ],
+          "second_position_iu": [
+            45850000,
+            11800000
+          ]
+        }
+      ],
+      "aligned_adjacent_stacks": [
+        {
+          "uuids": [
+            "cb6f88fc-703e-4a61-af2a-1fffef527269",
+            "f8d77552-fe83-4067-9618-b00956710289"
+          ],
+          "first_uuid": "cb6f88fc-703e-4a61-af2a-1fffef527269",
+          "first_span": [
+            "In4.Cu",
+            "B.Cu"
+          ],
+          "second_span": [
+            "In3.Cu",
+            "In4.Cu"
+          ],
+          "first_position_iu": [
+            27250000,
+            23900000
+          ],
+          "second_position_iu": [
+            27250000,
+            23900000
+          ]
+        }
+      ],
+      "other_close_pairs": 0,
+      "minimum_unchanged_hole_clearance_mm": 0.25,
+      "fabrication_qualified": false
+    },
+    "new_copper_clearance": {
+      "checked_new_conductors_and_moved_pads": 385,
+      "ordinary_clearance_mm": 0.2,
+      "numerical_collision_threshold_iu": 199990
+    }
+  },
+  "rejected_signal_plan_sha256": "bde37b8171544aec2e6a512c97e7677f9396d123f5f07e83ed6d4d0488d438f2",
+  "source_port": [
+    "U31",
+    "1"
+  ],
+  "target_ports": [
+    [
+      "U33",
+      "4"
+    ],
+    [
+      "J1",
+      "A5"
+    ]
+  ],
+  "original_contacts": [
+    {
+      "added_uuid": "16c26787-3d2f-5341-816a-cd3932cfb25d",
+      "source_uuid": "473e61bd-8111-590b-8123-a1ab0fc0e5d1",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "16c26787-3d2f-5341-816a-cd3932cfb25d",
+      "source_uuid": "c8b44039-745b-57f5-bd80-01bf6d142b96",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "16c26787-3d2f-5341-816a-cd3932cfb25d",
+      "source_uuid": "cc02d0ce-68ba-50b6-9a51-467d643b85eb",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "16c26787-3d2f-5341-816a-cd3932cfb25d",
+      "source_uuid": "eb4db1ca-44ae-5a4b-8dcc-db32d95e4950",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "2371247b-ddfc-5ef2-a925-088908a516f7",
+      "source_uuid": "3cc07f07-768f-5073-b510-587a7fda3010",
+      "layer": "In1.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "2371247b-ddfc-5ef2-a925-088908a516f7",
+      "source_uuid": "e4f8429b-c3c4-5cf0-a811-0e2be05afe63",
+      "layer": "In1.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "3130e82b-a278-5ab4-83f3-e5c377606b56",
+      "source_uuid": "6bdb6961-0f03-5d2a-93b0-b609a937f5de",
+      "layer": "F.Cu",
+      "pad": [
+        "R10",
+        "1"
+      ]
+    },
+    {
+      "added_uuid": "327dce02-9f9a-59b0-88d1-2df9b97128ec",
+      "source_uuid": "5137226b-9448-5bd1-90a8-a2180f5cf8f8",
+      "layer": "B.Cu",
+      "pad": [
+        "R77",
+        "1"
+      ]
+    },
+    {
+      "added_uuid": "50eac968-6b59-51d2-b0ca-d849a29fc23f",
+      "source_uuid": "650bb787-5b8c-56cf-88fd-cdd646bb9e56",
+      "layer": "B.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "67b8ca1f-27a7-582b-b513-8ff8697383ef",
+      "source_uuid": "3cc07f07-768f-5073-b510-587a7fda3010",
+      "layer": "In1.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "67b8ca1f-27a7-582b-b513-8ff8697383ef",
+      "source_uuid": "e4f8429b-c3c4-5cf0-a811-0e2be05afe63",
+      "layer": "In1.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "70673759-2647-5d7d-850a-4d03e06c8519",
+      "source_uuid": "3cc07f07-768f-5073-b510-587a7fda3010",
+      "layer": "In1.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "70673759-2647-5d7d-850a-4d03e06c8519",
+      "source_uuid": "e4f8429b-c3c4-5cf0-a811-0e2be05afe63",
+      "layer": "In1.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "77d47e76-53cc-5f87-a3fc-a3e5440fb5e0",
+      "source_uuid": "1a962084-ebf2-5cfc-9ee7-0477e357aab3",
+      "layer": "B.Cu",
+      "pad": [
+        "U39",
+        "5"
+      ]
+    },
+    {
+      "added_uuid": "77d47e76-53cc-5f87-a3fc-a3e5440fb5e0",
+      "source_uuid": "a1ed6be6-7012-5e1e-927c-1a92278aacdd",
+      "layer": "B.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "77d47e76-53cc-5f87-a3fc-a3e5440fb5e0",
+      "source_uuid": "d30c2d56-b198-5f66-8aa8-bbd67dace75c",
+      "layer": "B.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "a406c73f-d387-5df9-8d93-7d2f40a58a1c",
+      "source_uuid": "473e61bd-8111-590b-8123-a1ab0fc0e5d1",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "a406c73f-d387-5df9-8d93-7d2f40a58a1c",
+      "source_uuid": "c8b44039-745b-57f5-bd80-01bf6d142b96",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "a406c73f-d387-5df9-8d93-7d2f40a58a1c",
+      "source_uuid": "cc02d0ce-68ba-50b6-9a51-467d643b85eb",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "a406c73f-d387-5df9-8d93-7d2f40a58a1c",
+      "source_uuid": "eb4db1ca-44ae-5a4b-8dcc-db32d95e4950",
+      "layer": "In4.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "b7ff6d12-7ab7-55dc-8fb6-283647ddc635",
+      "source_uuid": "b9ab24b6-31c7-551b-91ed-de381e1b20a4",
+      "layer": "B.Cu",
+      "pad": [
+        "C25",
+        "1"
+      ]
+    },
+    {
+      "added_uuid": "c26648a2-c9f2-418f-86f0-1b0764797fc8",
+      "source_uuid": "17ac4981-96f8-5305-aa59-049f59882419",
+      "layer": "B.Cu",
+      "pad": [
+        "U31",
+        "1"
+      ]
+    },
+    {
+      "added_uuid": "c66ea2eb-6392-5228-b489-717b8981ab96",
+      "source_uuid": "3cc07f07-768f-5073-b510-587a7fda3010",
+      "layer": "In1.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "c66ea2eb-6392-5228-b489-717b8981ab96",
+      "source_uuid": "e4f8429b-c3c4-5cf0-a811-0e2be05afe63",
+      "layer": "In1.Cu",
+      "pad": null
+    },
+    {
+      "added_uuid": "fa77833a-0c42-517e-8df8-7d519c11cfd8",
+      "source_uuid": "650bb787-5b8c-56cf-88fd-cdd646bb9e56",
+      "layer": "B.Cu",
+      "pad": null
+    }
+  ],
+  "original_current_plane_contacts": [
+    {
+      "added_uuid": "1b6a2d3d-836e-5faa-aa27-4be1481b89c5",
+      "net": "VLED",
+      "layer": "In1.Cu",
+      "zone_uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9",
+      "source_polygon": 2,
+      "current_polygon": 3,
+      "source_witness_uuid": "67184cdc-4ef0-56c4-aaf4-6bdcf5101db8"
+    },
+    {
+      "added_uuid": "5561dba0-b85b-5274-9c68-41a9f2df7001",
+      "net": "VLED",
+      "layer": "In1.Cu",
+      "zone_uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9",
+      "source_polygon": 2,
+      "current_polygon": 2,
+      "source_witness_uuid": "abc1bfc8-0dc5-5a66-9b6b-b25d215f4a70"
+    },
+    {
+      "added_uuid": "74bc4d35-4255-5ef8-9791-f400ed562f0b",
+      "net": "+3V3_USB",
+      "layer": "In3.Cu",
+      "zone_uuid": "52361cb6-e447-5a7a-8fab-433f1b57c9c9",
+      "source_polygon": 8,
+      "current_polygon": 11,
+      "source_witness_uuid": "d575c2f0-5e49-5fad-bfe3-00d1e99ea321"
+    },
+    {
+      "added_uuid": "b8564560-9194-5350-a5de-5ad393f06bdd",
+      "net": "VLED",
+      "layer": "In1.Cu",
+      "zone_uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9",
+      "source_polygon": 2,
+      "current_polygon": 2,
+      "source_witness_uuid": "abc1bfc8-0dc5-5a66-9b6b-b25d215f4a70"
+    }
+  ],
+  "expected_historical_unsupported_centre_microvias": 541,
+  "expected_main_pad_counts": {
+    "GND": 197,
+    "VLED": 42,
+    "+3V3_USB": 33,
+    "+3V3_APP": 47,
+    "USB_CC1": 3,
+    "USB_CC2": 3,
+    "CHARGER_EN2": 3,
+    "+BAT_GAUGE_SW_device_island": 2
+  },
+  "omitted_proposed_copper": [
+    "0919213e-b340-45f5-bcb9-d17619b46a7f",
+    "cd8f11c6-3f0c-4256-a3fd-7c90cc819c75"
+  ],
+  "tail_correction": {
+    "reports": [
+      {
+        "goal_iu": [
+          106700000,
+          17500000
+        ],
+        "expanded": 1201,
+        "found": true
+      }
+    ],
+    "path_iu": [
+      [
+        106075000,
+        15550000
+      ],
+      [
+        106000000,
+        15625000
+      ],
+      [
+        105975000,
+        15625000
+      ],
+      [
+        105875000,
+        15725000
+      ],
+      [
+        105875000,
+        15750000
+      ],
+      [
+        105825000,
+        15800000
+      ],
+      [
+        105825000,
+        15850000
+      ],
+      [
+        105800000,
+        15875000
+      ],
+      [
+        105800000,
+        17125000
+      ],
+      [
+        105825000,
+        17150000
+      ],
+      [
+        105825000,
+        17200000
+      ],
+      [
+        105875000,
+        17250000
+      ],
+      [
+        105875000,
+        17275000
+      ],
+      [
+        105975000,
+        17375000
+      ],
+      [
+        106000000,
+        17375000
+      ],
+      [
+        106050000,
+        17425000
+      ],
+      [
+        106100000,
+        17425000
+      ],
+      [
+        106125000,
+        17450000
+      ],
+      [
+        106600000,
+        17450000
+      ],
+      [
+        106625000,
+        17475000
+      ],
+      [
+        106675000,
+        17475000
+      ],
+      [
+        106700000,
+        17500000
+      ]
+    ],
+    "original_endpoint_iu": [
+      106700000,
+      17500000
+    ],
+    "source_plan_sha256": "68448fef067a5679477f480f27faf042e4517c8a74724aa03ee4001067f3b780"
+  }
+}

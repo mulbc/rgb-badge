@@ -1,0 +1,1098 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-01",
+  "source_sha256": "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+  "source_native_opens": 18,
+  "source_physical_opens": 18,
+  "source_groups": 206,
+  "source_copper": 19476,
+  "selected": false,
+  "pcb_written": false,
+  "fabrication_release_allowed": false,
+  "front_cell": {
+    "poses": {
+      "PAIR09": {
+        "position_iu": [
+          83400000,
+          20100000
+        ],
+        "orientation_degrees": 270,
+        "layer": "F.Cu"
+      },
+      "R14": {
+        "position_iu": [
+          83100000,
+          22100000
+        ],
+        "orientation_degrees": 0,
+        "layer": "F.Cu"
+      },
+      "R30": {
+        "position_iu": [
+          83700000,
+          17900000
+        ],
+        "orientation_degrees": 0,
+        "layer": "F.Cu"
+      }
+    },
+    "source_parts": [
+      {
+        "ref": "PAIR09",
+        "value": "NTLJD3119CTBG_TRIAL_ONLY",
+        "fields": {
+          "Reference": "PAIR09",
+          "Value": "NTLJD3119CTBG_TRIAL_ONLY",
+          "Datasheet": "",
+          "Description": ""
+        },
+        "position": [
+          75750000,
+          18750000
+        ],
+        "angle": 180.0,
+        "pins": [
+          {
+            "pin": "1",
+            "net": "GND"
+          },
+          {
+            "pin": "2",
+            "net": "ROW_SEL_08"
+          },
+          {
+            "pin": "3",
+            "net": "ROW_08_A"
+          },
+          {
+            "pin": "3",
+            "net": "ROW_08_A"
+          },
+          {
+            "pin": "4",
+            "net": "VLED"
+          },
+          {
+            "pin": "5",
+            "net": "ROW_GATE_08"
+          },
+          {
+            "pin": "6",
+            "net": "ROW_GATE_08"
+          },
+          {
+            "pin": "6",
+            "net": "ROW_GATE_08"
+          }
+        ]
+      },
+      {
+        "ref": "R14",
+        "value": "1k 1%",
+        "fields": {
+          "Reference": "R14",
+          "Value": "1k 1%",
+          "Datasheet": "",
+          "Description": "",
+          "MPN": "ERJ2RKF1001X",
+          "Manufacturer": "Panasonic"
+        },
+        "position": [
+          47250000,
+          5750000
+        ],
+        "angle": 180.0,
+        "pins": [
+          {
+            "pin": "1",
+            "net": "VLED"
+          },
+          {
+            "pin": "2",
+            "net": "ROW_GATE_08"
+          }
+        ]
+      },
+      {
+        "ref": "R30",
+        "value": "100k 1%",
+        "fields": {
+          "Reference": "R30",
+          "Value": "100k 1%",
+          "Datasheet": "",
+          "Description": "",
+          "MPN": "ERJ2RKF1003X",
+          "Manufacturer": "Panasonic"
+        },
+        "position": [
+          49750000,
+          7250000
+        ],
+        "angle": 180.0,
+        "pins": [
+          {
+            "pin": "1",
+            "net": "ROW_SEL_08"
+          },
+          {
+            "pin": "2",
+            "net": "GND"
+          }
+        ]
+      }
+    ],
+    "expected_courtyard_collisions": [],
+    "expected_pad_clearance_error": null,
+    "retirement_allowed": false,
+    "routing_allowed": false
+  },
+  "r13": {
+    "tested_poses": 24684,
+    "counts": {
+      "courtyard": 24442,
+      "pad_copper": 242
+    },
+    "complete_pose_count": 0
+  },
+  "bottom_pair09": {
+    "retired_copper": [
+      {
+        "uuid": "ed0a1625-770c-53a0-bf8f-eaf8c74f6af9",
+        "signature": [
+          "track",
+          "GND",
+          76650000,
+          18100000,
+          76900000,
+          18100000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "1f0f522f-b8e3-5b15-90ce-6be3d8ff934a",
+        "signature": [
+          "track",
+          "GND",
+          76675000,
+          18100000,
+          76650000,
+          18100000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "1ac8ad06-b0db-5e72-a539-45facff3a28b",
+        "signature": [
+          "track",
+          "GND",
+          76900000,
+          18100000,
+          76900000,
+          18150000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "565fc766-e108-5cf0-99fb-055b4082a30f",
+        "signature": [
+          "via",
+          "GND",
+          76900000,
+          18150000,
+          "In4.Cu",
+          "B.Cu",
+          300000,
+          100000
+        ],
+        "via_type": 1
+      },
+      {
+        "uuid": "e320b14e-53fe-5a67-b1a5-d762d570e5d7",
+        "signature": [
+          "track",
+          "ROW_SEL_08",
+          76650000,
+          18700000,
+          78550000,
+          18700000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "a9022288-a962-5e2c-a227-696b71618d8b",
+        "signature": [
+          "track",
+          "ROW_SEL_08",
+          76650000,
+          18750000,
+          76650000,
+          18700000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "96cb5d64-47ee-5dc7-8086-ebde6d13944f",
+        "signature": [
+          "track",
+          "ROW_SEL_08",
+          76675000,
+          18750000,
+          76650000,
+          18750000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "22908ce3-d973-5b4b-aecc-b97b790f65ef",
+        "signature": [
+          "via",
+          "ROW_SEL_08",
+          76700000,
+          18750000,
+          "In4.Cu",
+          "B.Cu",
+          300000,
+          100000
+        ],
+        "via_type": 1
+      },
+      {
+        "uuid": "5d7850b7-5c11-5c72-97b8-6a2d3c935f0e",
+        "signature": [
+          "track",
+          "ROW_08_A",
+          75750000,
+          19250000,
+          76675000,
+          19400000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "dd009d8c-29ab-5a86-a906-a4b4dd6f743e",
+        "signature": [
+          "track",
+          "ROW_08_A",
+          76675000,
+          19400000,
+          77250000,
+          19400000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "6975422c-3132-50da-b3e7-f2d1bb38a9bf",
+        "signature": [
+          "track",
+          "ROW_GATE_08",
+          74825000,
+          18750000,
+          74825000,
+          18100000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "6af9fcef-7d0c-52e0-87ab-28aadf6a6b3d",
+        "signature": [
+          "track",
+          "ROW_GATE_08",
+          74825000,
+          18100000,
+          75750000,
+          18250000,
+          "B.Cu",
+          200000
+        ],
+        "via_type": null
+      },
+      {
+        "uuid": "cd84c0df-e58f-55c7-a674-5afce965284e",
+        "signature": [
+          "via",
+          "ROW_GATE_08",
+          75750000,
+          18250000,
+          "In4.Cu",
+          "B.Cu",
+          300000,
+          100000
+        ],
+        "via_type": 1
+      }
+    ],
+    "original_contacts": {
+      "1ac8ad06-b0db-5e72-a539-45facff3a28b": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "565fc766-e108-5cf0-99fb-055b4082a30f",
+              "signature": [
+                "via",
+                "GND",
+                76900000,
+                18150000,
+                "In4.Cu",
+                "B.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "be05fac4-8a28-5be3-8398-2bcb14f71101",
+              "pad": [
+                "PAIR09",
+                "1"
+              ]
+            },
+            {
+              "uuid": "ed0a1625-770c-53a0-bf8f-eaf8c74f6af9",
+              "signature": [
+                "track",
+                "GND",
+                76650000,
+                18100000,
+                76900000,
+                18100000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": [
+            {
+              "uuid": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e",
+              "polygon": 23
+            }
+          ]
+        }
+      },
+      "1f0f522f-b8e3-5b15-90ce-6be3d8ff934a": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "565fc766-e108-5cf0-99fb-055b4082a30f",
+              "signature": [
+                "via",
+                "GND",
+                76900000,
+                18150000,
+                "In4.Cu",
+                "B.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "be05fac4-8a28-5be3-8398-2bcb14f71101",
+              "pad": [
+                "PAIR09",
+                "1"
+              ]
+            },
+            {
+              "uuid": "ed0a1625-770c-53a0-bf8f-eaf8c74f6af9",
+              "signature": [
+                "track",
+                "GND",
+                76650000,
+                18100000,
+                76900000,
+                18100000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": [
+            {
+              "uuid": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e",
+              "polygon": 23
+            }
+          ]
+        }
+      },
+      "22908ce3-d973-5b4b-aecc-b97b790f65ef": {
+        "In4.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "10a4e0c4-336c-587b-8678-949e2b8e308e",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                75600000,
+                18750000,
+                76700000,
+                18750000,
+                "In4.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        },
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "466a1793-3d53-5e33-b3b3-c5d5f70688ae",
+              "pad": [
+                "PAIR09",
+                "2"
+              ]
+            },
+            {
+              "uuid": "96cb5d64-47ee-5dc7-8086-ebde6d13944f",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76675000,
+                18750000,
+                76650000,
+                18750000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "a9022288-a962-5e2c-a227-696b71618d8b",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76650000,
+                18750000,
+                76650000,
+                18700000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "e320b14e-53fe-5a67-b1a5-d762d570e5d7",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76650000,
+                18700000,
+                78550000,
+                18700000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "565fc766-e108-5cf0-99fb-055b4082a30f": {
+        "In4.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "202d8f86-daa8-5999-9208-87312cb64577",
+              "signature": [
+                "via",
+                "GND",
+                76900000,
+                18250000,
+                "In3.Cu",
+                "In4.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "89ffde55-f078-553f-94b0-76754bb8b420",
+              "signature": [
+                "track",
+                "GND",
+                76900000,
+                18150000,
+                76900000,
+                18250000,
+                "In4.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        },
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "1ac8ad06-b0db-5e72-a539-45facff3a28b",
+              "signature": [
+                "track",
+                "GND",
+                76900000,
+                18100000,
+                76900000,
+                18150000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "1f0f522f-b8e3-5b15-90ce-6be3d8ff934a",
+              "signature": [
+                "track",
+                "GND",
+                76675000,
+                18100000,
+                76650000,
+                18100000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "be05fac4-8a28-5be3-8398-2bcb14f71101",
+              "pad": [
+                "PAIR09",
+                "1"
+              ]
+            },
+            {
+              "uuid": "ed0a1625-770c-53a0-bf8f-eaf8c74f6af9",
+              "signature": [
+                "track",
+                "GND",
+                76650000,
+                18100000,
+                76900000,
+                18100000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": [
+            {
+              "uuid": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e",
+              "polygon": 23
+            }
+          ]
+        }
+      },
+      "5d7850b7-5c11-5c72-97b8-6a2d3c935f0e": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "3e9527e3-f8f1-549e-a3f0-7e419cf5dfdf",
+              "pad": [
+                "PAIR09",
+                "3"
+              ]
+            },
+            {
+              "uuid": "dc788659-fe7f-5218-82bd-91388c32bf24",
+              "pad": [
+                "PAIR09",
+                "3"
+              ]
+            },
+            {
+              "uuid": "dd009d8c-29ab-5a86-a906-a4b4dd6f743e",
+              "signature": [
+                "track",
+                "ROW_08_A",
+                76675000,
+                19400000,
+                77250000,
+                19400000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "6975422c-3132-50da-b3e7-f2d1bb38a9bf": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "1290c4ff-cc0d-50ac-a4cc-0f1dee6c4d53",
+              "pad": [
+                "PAIR09",
+                "6"
+              ]
+            },
+            {
+              "uuid": "169c64d8-17fa-57f0-b9cb-029eda71590d",
+              "pad": [
+                "PAIR09",
+                "5"
+              ]
+            },
+            {
+              "uuid": "6af9fcef-7d0c-52e0-87ab-28aadf6a6b3d",
+              "signature": [
+                "track",
+                "ROW_GATE_08",
+                74825000,
+                18100000,
+                75750000,
+                18250000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "6af9fcef-7d0c-52e0-87ab-28aadf6a6b3d": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "1290c4ff-cc0d-50ac-a4cc-0f1dee6c4d53",
+              "pad": [
+                "PAIR09",
+                "6"
+              ]
+            },
+            {
+              "uuid": "6975422c-3132-50da-b3e7-f2d1bb38a9bf",
+              "signature": [
+                "track",
+                "ROW_GATE_08",
+                74825000,
+                18750000,
+                74825000,
+                18100000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "cd84c0df-e58f-55c7-a674-5afce965284e",
+              "signature": [
+                "via",
+                "ROW_GATE_08",
+                75750000,
+                18250000,
+                "In4.Cu",
+                "B.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "cdfc76f1-9235-508f-9cff-743ed40b6171",
+              "pad": [
+                "PAIR09",
+                "6"
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "96cb5d64-47ee-5dc7-8086-ebde6d13944f": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "22908ce3-d973-5b4b-aecc-b97b790f65ef",
+              "signature": [
+                "via",
+                "ROW_SEL_08",
+                76700000,
+                18750000,
+                "In4.Cu",
+                "B.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "466a1793-3d53-5e33-b3b3-c5d5f70688ae",
+              "pad": [
+                "PAIR09",
+                "2"
+              ]
+            },
+            {
+              "uuid": "a9022288-a962-5e2c-a227-696b71618d8b",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76650000,
+                18750000,
+                76650000,
+                18700000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "e320b14e-53fe-5a67-b1a5-d762d570e5d7",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76650000,
+                18700000,
+                78550000,
+                18700000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "a9022288-a962-5e2c-a227-696b71618d8b": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "22908ce3-d973-5b4b-aecc-b97b790f65ef",
+              "signature": [
+                "via",
+                "ROW_SEL_08",
+                76700000,
+                18750000,
+                "In4.Cu",
+                "B.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "466a1793-3d53-5e33-b3b3-c5d5f70688ae",
+              "pad": [
+                "PAIR09",
+                "2"
+              ]
+            },
+            {
+              "uuid": "96cb5d64-47ee-5dc7-8086-ebde6d13944f",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76675000,
+                18750000,
+                76650000,
+                18750000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "e320b14e-53fe-5a67-b1a5-d762d570e5d7",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76650000,
+                18700000,
+                78550000,
+                18700000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "cd84c0df-e58f-55c7-a674-5afce965284e": {
+        "In4.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "9651c8e8-6993-51db-95ba-9f787efe6d04",
+              "signature": [
+                "track",
+                "ROW_GATE_08",
+                75950000,
+                18250000,
+                75750000,
+                18250000,
+                "In4.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "d83ad921-9ea1-5295-9668-d874d90f2297",
+              "signature": [
+                "via",
+                "ROW_GATE_08",
+                75950000,
+                18250000,
+                "In3.Cu",
+                "In4.Cu",
+                300000,
+                100000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        },
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "6af9fcef-7d0c-52e0-87ab-28aadf6a6b3d",
+              "signature": [
+                "track",
+                "ROW_GATE_08",
+                74825000,
+                18100000,
+                75750000,
+                18250000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "cdfc76f1-9235-508f-9cff-743ed40b6171",
+              "pad": [
+                "PAIR09",
+                "6"
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "dd009d8c-29ab-5a86-a906-a4b4dd6f743e": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "21cc1455-74ac-52c8-845c-0f7f6204a584",
+              "signature": [
+                "via",
+                "ROW_08_A",
+                77250000,
+                19400000,
+                "F.Cu",
+                "B.Cu",
+                500000,
+                300000
+              ]
+            },
+            {
+              "uuid": "3e9527e3-f8f1-549e-a3f0-7e419cf5dfdf",
+              "pad": [
+                "PAIR09",
+                "3"
+              ]
+            },
+            {
+              "uuid": "5d7850b7-5c11-5c72-97b8-6a2d3c935f0e",
+              "signature": [
+                "track",
+                "ROW_08_A",
+                75750000,
+                19250000,
+                76675000,
+                19400000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "e320b14e-53fe-5a67-b1a5-d762d570e5d7": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "22908ce3-d973-5b4b-aecc-b97b790f65ef",
+              "signature": [
+                "via",
+                "ROW_SEL_08",
+                76700000,
+                18750000,
+                "In4.Cu",
+                "B.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "466a1793-3d53-5e33-b3b3-c5d5f70688ae",
+              "pad": [
+                "PAIR09",
+                "2"
+              ]
+            },
+            {
+              "uuid": "47abb8e8-e0de-5858-b544-f476ceb371af",
+              "signature": [
+                "via",
+                "ROW_SEL_08",
+                78750000,
+                18700000,
+                "In4.Cu",
+                "B.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "96cb5d64-47ee-5dc7-8086-ebde6d13944f",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76675000,
+                18750000,
+                76650000,
+                18750000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "a9022288-a962-5e2c-a227-696b71618d8b",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                76650000,
+                18750000,
+                76650000,
+                18700000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "c4fc573a-4a4a-5fea-bac6-7dc62d778f47",
+              "signature": [
+                "track",
+                "ROW_SEL_08",
+                78550000,
+                18700000,
+                78750000,
+                18700000,
+                "B.Cu",
+                200000
+              ]
+            }
+          ],
+          "filled_polygons": []
+        }
+      },
+      "ed0a1625-770c-53a0-bf8f-eaf8c74f6af9": {
+        "B.Cu": {
+          "copper_and_pads": [
+            {
+              "uuid": "1ac8ad06-b0db-5e72-a539-45facff3a28b",
+              "signature": [
+                "track",
+                "GND",
+                76900000,
+                18100000,
+                76900000,
+                18150000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "1f0f522f-b8e3-5b15-90ce-6be3d8ff934a",
+              "signature": [
+                "track",
+                "GND",
+                76675000,
+                18100000,
+                76650000,
+                18100000,
+                "B.Cu",
+                200000
+              ]
+            },
+            {
+              "uuid": "565fc766-e108-5cf0-99fb-055b4082a30f",
+              "signature": [
+                "via",
+                "GND",
+                76900000,
+                18150000,
+                "In4.Cu",
+                "B.Cu",
+                300000,
+                100000
+              ]
+            },
+            {
+              "uuid": "be05fac4-8a28-5be3-8398-2bcb14f71101",
+              "pad": [
+                "PAIR09",
+                "1"
+              ]
+            }
+          ],
+          "filled_polygons": [
+            {
+              "uuid": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e",
+              "polygon": 23
+            }
+          ]
+        }
+      }
+    },
+    "selected": false,
+    "pivot_courtyard_collisions": [
+      "PAIR07"
+    ],
+    "offset_pose_count": 6,
+    "lateral_counts": {
+      "courtyard": 33,
+      "pad_copper": 140,
+      "no_gate_contact": 25,
+      "clear": 0
+    },
+    "supported_gate_access_iu": [
+      76400000,
+      18300000
+    ],
+    "power_capture_options": 0,
+    "complete_restoration_found": false
+  },
+  "raw_evidence": [
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-cell-discovery/front-placement.json",
+      "sha256": "5b448f8a18ed514b584df14af1d5c8fc106b8194d6cd88faf65212b572b2a56f"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-cell-discovery/thirteen-contacts.json",
+      "sha256": "ba6b62acb2e470384c41368d8e75f7ca4b0ad450b8b397523758ce18828c6722"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-cell-discovery/lateral-pads.json",
+      "sha256": "ed5a71446f2e1ee4bcebdacb1c30fef7c17e0a0753c4422b1d2ec212bae278d2"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-cell-discovery/gate-access-only.log",
+      "sha256": "89e7b18c38e4b1d368ca90ee980437eb23c5432c7df197992fa511befd4b6635"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-cell-discovery/lower-restoration.log",
+      "sha256": "ba64c789ef866a83c1b4381cc00e081e52c08f8e753cdf10fada5acfb163b03d"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r13-gate-discovery/screen.json",
+      "sha256": "b8835b02c6bd6bd4dae5f3bafc2339fc6c9021b6898479797279f3fbc5bfade7"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r13-gate-discovery/heartbeat-escape.json",
+      "sha256": "16ae13b771f61ebbbe5fb980f5741d668bbf6f7ee24c124bcecb014c38431f0e"
+    }
+  ]
+}

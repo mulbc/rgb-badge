@@ -1,0 +1,263 @@
+<!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
+
+# ADR 0453 Compare the coupled USB resistor escape
+
+Date: 2026-12-15
+
+A wider comparison of R45 offsets and orientations on the seven-open
+board finds 4,056 poses. Only the original pose clears foreign copper
+and preserves the existing pad contact. An In3/In4/B search between
+the original obstruction's two endpoints exhausts 12,515 states.
+Extending the endpoints to the existing USB_DN_MCU vias at
+(42.25, 9.75) and (47.35, 8.90) mm finds an 8.01 mm alternate with
+two microvias. As an additive path it splits one APP pad and leaves
+orphan copper after refill.
+
+Compare this alternate in memory with only the contiguous original
+In4 track interval between those vias omitted. Retain both original
+vias, the B-side resistor contact, all other source copper and every
+existing pad group. Check the combined R45.2 and R46.2 capture geometry
+and native refills. An access result does not resolve the controlled
+stack, coupled routing, reference plane or signal-integrity requirements.
+
+Both captures pass the copper and hole checks on the replacement input.
+All three refills show the same APP split at R80.1 and its five original
+conductors, with eight matching opens and zero orphan copper. Compare
+an additive return from that actual R80.1 group on B/In4. Keep every
+original supply item and setting. Bound the repair to 15 mm and two
+supported outer microvias, with all original pad groups and the scoped
+USB replacement required after refill.
+
+The additive R80 repair exhausts 2,373 states. Prefix refills preserve
+R80.1 through the first 29 bypass items and lose it when the In4
+segment from (48.050, 9.575) to (48.050, 9.325) mm is added. Compare
+a wider via-to-via route that reserves this location in addition to
+both resistor capture envelopes. Preservation of the full source
+groups remains the acceptance check.
+
+The R80 location reservation exhausts 57,001 forward and 1,501 reverse
+states. Compare a final R80 return using In2–B, up to two additional
+outer microvias and one established offset core within the same 15 mm
+return budget. Preserve the isolated group's earlier conductors as
+well as the complete supply group on the original board.
+
+The inner R80 return exhausts 3,696 states. Narrower cut-location
+reservations in the USB bypass comparison exhaust 57,031 and 57,021
+states. No original conductor or power setting changes.
+
+The finer 0.025 mm R80 return exhausts 14,850 states with 1,713 source
+and 4,005 target samples. The eight-open USB trial still has the
+original R80 branch disconnected. The selected board reproduces seven
+opens, all 104 inherited DRC findings, and an exact inverse.
+
+Terminating directly at the existing R45.1 pad contact also exhausts
+the guarded forward and reverse searches. Screen a short relocation
+around the original R45 pose, conditional on replacing only its
+existing rear pad-1 tail. Keep the MCU-side via, the In4 conductor,
+the footprint, both pad nets and the partner resistor fixed. Require
+clear lands, courtyards, a real pad-1 connection to the retained via,
+and a fully clear pad-2 capture. This is a geometry inventory. No
+original copper is removed for the comparison.
+
+The conditional screen evaluates 6,936 poses. It finds no pose that
+retains the pad-1 lead, clears the surrounding copper and provides a
+usable pad-2 capture with the existing In4 trace in place.
+
+The earlier bypass search retains only one route history at each
+grid point. Compare a search that keeps separate histories for each
+via count at the same point. This can recover a candidate path if
+the cheaper arrival used more vias. Keep the existing plane cut and
+both resistor captures reserved. Require the same full refill checks.
+
+The via-count comparison exhausts 249,475 states without finding
+an alternate. The selected USB and power copper remains intact.
+
+On the four-open SCLK trial, the same USB escape clears the new
+copper. It still disconnects R80.1 and its five retained conductors.
+An actual In4 APP path runs from the branch via near
+(48.435, 9.943) mm to original copper near (47.725, 9.400) mm.
+Compare replacement of only the proposed USB_DN_MCU tail while
+reserving that path and keeping both data captures. Require all
+original groups and copper through refill. Controlled stack and
+paired electrical review remain required.
+
+## Paired relocation trial
+
+The owner authorized comparing R45 and R46 at new positions in a
+separate trial. Keep the exact resistors, footprints, pad numbers and
+nets. Start with both at their existing orientation and relative
+spacing. Compare local moves with only the two rear pad-1 tails
+removed in memory. The retained MCU-side contacts are at
+(47.350, 8.900) and (49.750, 8.250) mm. Preserve the rest of both
+MCU nets, the R80 supply branch and all earlier groups and retained
+copper. Require both revised links, both data captures, the native
+hole and clearance checks, and the full refill comparison. For a
+complete data-pair route, verify both joins together and review
+their differential geometry against the controlled stack.
+
+The placed pair has capture candidates, but the original R45
+rear contact is confined to a 212-point pocket in the 0.05 mm
+search. No sampled pair had both revised rear leads. Compare
+moving only the original USB_DN_MCU endpoint via at
+(47.350, 8.900) mm together with its already scoped rear tail.
+Start the replacement at the exact retained In4 conductor tip
+and restore the new R45.1 contact with an established B/In4
+via. Keep the R46 MCU-side via and all APP copper in place.
+
+The paired relocation found a usable layout at (47.250, 10.050) mm
+for R45 and (47.750, 6.650) mm for R46, with both at the original
+180° orientation. The replacement R45 MCU-side lead avoids two
+measured In4 APP fill paths. Both MCU-side nets retain their prior
+pad groups, including the R80 supply branch on its original copper.
+Only the two recorded rear tails and the R45 B/In4 via are retired.
+The original R46 via remains in service.
+
+The trial without temporary data vias has four opens by both counts,
+zero orphan copper, and the same 104 DRC findings through three
+refills. Adding the trial data vias at (47.000, 10.300) mm for R45.2
+and (47.250, 6.650) mm for R46.2 adds only the two expected
+dangling-via findings. Both data nets remain open. The separate
+connector-side screen found 61 possible B/In4 captures on U32.2 and
+693 on U32.6. Those are individual launch choices and require a
+joint route and verification.
+
+On the verified placement, the source-side B/In4/In3 comparison
+exhausts 22,626 states for D+ and 189 for D−. The D− route reaches
+only a small pocket around R45. A 0.0125 mm screen with the
+temporary vias removed finds nine alternate R45 rear launches.
+None reaches In3 through either an aligned or an offset microvia.
+The wider position and rotation comparisons likewise find no R45
+pose in the sampled data corridor that also reaches the retained
+MCU-side group under the plane guards, including when starting
+from multiple actual contacts on that group.
+
+A wider six-layer search reaches both D+ pads, but the candidate
+splits the APP, USB and protected-battery supplies. Local additive
+returns restore the APP and C50/C51 branches in individual trials.
+Replaying both returns still leaves the original R78 and
+protected-battery groups split. Moving the proposed D+ copper
+around the measured lower-edge interruptions also leaves supply
+splits. Keep these comparison boards unselected. The verified
+paired-resistor trial still has four opens.
+
+The finer paired-resistor comparison retains every geometrically
+clear launch at each 0.05 mm placement and tests all four cardinal
+R45 orientations. A total of 3,061 paired positions clear the
+data-corridor and R46 screens. None reaches a real R45.1 land
+edge from the retained MCU copper within this routing window.
+Removing the temporary power-plane reservation also leaves
+the 0° and 180° placement sets without an MCU-side path.
+This comparison removes no original power copper.
+
+Both D+ searches biased toward the upper and middle board reached
+their 1,100,001-state bounds. A local D+ detour that excludes both
+lower-edge supply regions exhausted 169,215 states. These searches
+found no route that could enter the refill comparison.
+
+Extending the R45 placement search to use the full board height
+exposes a new route family near the top edge. The first native
+clearance check rejected its In2 segment because the obstacle
+window had excluded an existing GND via at (42.950, 1.300) mm.
+The full-window comparison must include that via and the other
+top-edge copper before testing supply continuity through refill.
+
+The read-only front placement comparison screens 63,488 R45 poses.
+It finds 7,020 poses with front-side clearances and both local
+F/In1 captures. The separate 0.05 mm surface search finds no
+legal route from any of their sampled data-land edges to the
+front corridor at x = 55 mm. No front placement is selected.
+
+A separate front-side R45 comparison keeps the same part and land
+assignments, keeps R46 at its verified trial position, and preserves
+the original MCU-side trace tip. Verify access through supported
+adjacent F/In1 and In1/In2 study vias. Both data nets, all existing
+power groups, and the earlier design-rule ledger must pass together
+before any selection. The new stack geometry remains subject to
+fabricator qualification.
+
+Of the front placements, 6,650 clear both aligned transitions to
+In2, and ten also reach both the retained MCU-side copper and
+the sampled data corridor in separate searches. Three subsequent
+MCU-side routes pass the native copper and hole checks. Each
+leaves seven opens through three refills because it splits the
+original APP and USB groups. The only new DRC findings are the
+two temporary data launches. The APP interruption first occurs on
+the In4 segment from (44.800, 10.350) to (43.450, 11.700) mm.
+The USB interruption first occurs on the In3 segment from
+(39.800, 11.950) to (39.800, 11.050) mm. The front placement
+remains an unselected comparison.
+
+A D+ search on the verified rear placement reserves sampled
+copper paths between 228 original contacts across 44 polygons
+on the affected APP, USB and protected-battery zones. It exhausts
+1,055,551 states without connecting R46.2 to U32.2. All three
+pre-existing supplies remain intact on the verified four-open trial.
+
+Reusing the verified MCU-side In4 prefix through (45.250, 9.750)
+mm and reserving the mapped APP and USB paths yields a front
+placement at (39.500, 7.100) mm, rotated 90°. R46 stays at
+(47.750, 6.650) mm. Three native refills preserve all earlier
+groups and original faces with four opens and zero orphan copper.
+The exact DRC difference is the two temporary data launches.
+The front [access recipe](../../mechanical/review/usb-front-r45-access-study.json)
+retains the original MCU-side trace tip and leaves both complete
+data routes for the combined comparison.
+
+On that front-side trial, the first D− route to midboard cut
+the APP fill. Reserving its measured supply paths exposed a
+separate In2 interruption that isolated R95.2. The corrected
+[escape](../../mechanical/review/usb-front-dminus-midboard-study.json)
+also reserves the actual R95 ground path. It reaches B.Cu at
+(55.000, 18.500) mm and preserves all earlier groups with four
+opens and zero orphans through three native refills. The D−
+track end and the D+ launch account for the two additional
+findings on this temporary access board.
+
+The [D+ extension](../../mechanical/review/usb-front-dplus-midboard-study.json)
+reaches (55.000, 8.900) mm on In4 with the D− extension in place.
+Both escapes preserve all earlier groups through three refills
+at four opens. The two temporary USB track ends are the only
+additional findings before the offset latch access is included.
+The full data connections and the paired electrical review remain
+open.
+
+## Lower-edge feasibility
+
+The selected study outline is 114 × 33 mm. Clearance screening
+on the front-R45 trial reaches its existing lower edge from
+all four data terminals. The B.Cu centres are (32.800, 32.250) mm
+for R46.2, (33.850, 32.250) mm for R45.2,
+(100.350, 32.250) mm for U32.2, and (98.350, 32.250) mm
+for U32.6. These are individual paths. Refill of the first
+R45 approach interrupts a ground branch. The U32.6 approach
+preserves all earlier groups.
+
+Between the edge contacts, existing B.Cu reaches y = 32.400 mm.
+Two 0.20 mm tracks with a 0.20 mm gap, 0.20 mm clearance
+from existing copper, and the 0.50 mm edge clearance require
+a lower edge at y = 33.700 mm or farther. This is a clearance
+envelope for the straight span. It assumes the existing zone
+outlines stay fixed and does not establish a USB reference
+path or verify all four approaches together. Owner approval
+is pending for a separate 114 × 34 mm outline comparison.
+
+Both [U32 edge approaches](../../mechanical/review/usb-u32-lower-edge-access-study.json)
+replay together through three refills at four opens. All existing
+groups and retained original copper survive, with zero orphan
+copper. The first two resistor approaches interrupt the same
+B.Cu ground region near (34.100, 31.400) mm. Reserving that
+region is part of the next approach comparison. Clearance
+checks of the proposed straight spans and four turns find
+no overlap with the existing back copper or with each other.
+The outline and reference path remain subjects for the
+separate comparison.
+
+The [R45 edge approach](../../mechanical/review/usb-r45-lower-edge-access-study.json)
+reaches (45.000, 32.250) mm on B.Cu. An additive return to
+In2 reconnects eight original ground conductors. A second
+return reconnects R5.2 and R103.2. The verified combination
+with both U32 leads reproduces four opens, all earlier groups
+and zero orphan copper through three refills. The two unused
+provisional R45 launch vias are omitted from this comparison.
+The three USB edge track tips and the temporary R46 capture
+are its only additional findings.

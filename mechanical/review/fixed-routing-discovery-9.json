@@ -1,0 +1,2473 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "access_offset_controls": [
+    {
+      "evidence_sha256": "9d7c84f77cc7a00e36209c7b2317fb974e60491cd48fb2c635aca8ebdd6b5a9f",
+      "found": null,
+      "name": "offset-source-access",
+      "native_samples": [
+        {
+          "access_position_iu": [
+            12550000,
+            1500000
+          ],
+          "conductor_mm": 1.3899494936611667,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12500000,
+            1500000
+          ],
+          "conductor_mm": 1.376482037467316,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12450000,
+            1500000
+          ],
+          "conductor_mm": 1.3650624593801521,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12400000,
+            1500000
+          ],
+          "conductor_mm": 1.3553025276172685,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12350000,
+            1500000
+          ],
+          "conductor_mm": 1.346894987350848,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12300000,
+            1500000
+          ],
+          "conductor_mm": 1.3395969463030735,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12250000,
+            1500000
+          ],
+          "conductor_mm": 1.3332158998422534,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12200000,
+            1500000
+          ],
+          "conductor_mm": 1.3275985389555096,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12150000,
+            1500000
+          ],
+          "conductor_mm": 1.322622014692926,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12100000,
+            1500000
+          ],
+          "conductor_mm": 1.4181872066592323,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12050000,
+            1500000
+          ],
+          "conductor_mm": 1.5142135623730952,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12050000,
+            1450000
+          ],
+          "conductor_mm": 1.5461928571083694,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12050000,
+            1550000
+          ],
+          "conductor_mm": 1.5081659645715704,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12000000,
+            1500000
+          ],
+          "conductor_mm": 1.6106351426219816,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            11950000,
+            1500000
+          ],
+          "conductor_mm": 1.7073975833964126,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            11900000,
+            1500000
+          ],
+          "conductor_mm": 1.804455751851438,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            11850000,
+            1500000
+          ],
+          "conductor_mm": 1.9017719278895162,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            11800000,
+            1500000
+          ],
+          "conductor_mm": 1.999314384892103,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            11750000,
+            1500000
+          ],
+          "conductor_mm": 2.097056274847714,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            11700000,
+            1500000
+          ],
+          "conductor_mm": 2.1949747468305834,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        }
+      ],
+      "stats": {
+        "foreign_copper_rejected": 2325,
+        "native_refills": 20,
+        "poses": 2345
+      }
+    },
+    {
+      "evidence_sha256": "041ecfd9773548a2ebb6adddba6b422e40b0c56aec153646c8dce91e89bda26b",
+      "found": null,
+      "name": "translate-source-access",
+      "native_samples": [
+        {
+          "access_position_iu": [
+            12550000,
+            1500000
+          ],
+          "conductor_mm": 1.3899494936611667,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13250000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12500000,
+            1500000
+          ],
+          "conductor_mm": 1.3399494936611667,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13200000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12450000,
+            1500000
+          ],
+          "conductor_mm": 1.2899494936611666,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13150000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12400000,
+            1500000
+          ],
+          "conductor_mm": 1.2399494936611666,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13100000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12350000,
+            1500000
+          ],
+          "conductor_mm": 1.1899494936611665,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13050000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12300000,
+            1500000
+          ],
+          "conductor_mm": 1.1399494936611667,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              13000000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12250000,
+            1500000
+          ],
+          "conductor_mm": 1.0899494936611667,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12950000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12200000,
+            1500000
+          ],
+          "conductor_mm": 1.0399494936611666,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12900000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12150000,
+            1500000
+          ],
+          "conductor_mm": 0.9899494936611666,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12850000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12100000,
+            1500000
+          ],
+          "conductor_mm": 1.0399494936611666,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12800000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12050000,
+            1500000
+          ],
+          "conductor_mm": 1.0899494936611667,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12750000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12050000,
+            1450000
+          ],
+          "conductor_mm": 1.1017528925361562,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12750000,
+              2150000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12050000,
+            1550000
+          ],
+          "conductor_mm": 1.1017528925361562,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12750000,
+              2250000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            12000000,
+            1500000
+          ],
+          "conductor_mm": 1.1399494936611667,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12700000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        },
+        {
+          "access_position_iu": [
+            11950000,
+            1500000
+          ],
+          "conductor_mm": 1.1899494936611665,
+          "fabrication_release_allowed": false,
+          "front_caps": [
+            [
+              "F.Cu",
+              12650000,
+              2200000
+            ],
+            [
+              "F.Cu",
+              103400000,
+              20500000
+            ]
+          ],
+          "lost": [
+            {
+              "lost_cu": 20,
+              "lost_pads": 4,
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "native_opens": 10,
+          "original_faces_pass": true,
+          "orphan_count": 0,
+          "physical_opens": 10,
+          "retained_source_copper": 20245,
+          "selected": false,
+          "source_groups": 197
+        }
+      ],
+      "stats": {
+        "foreign_copper_rejected": 2330,
+        "native_refills": 15,
+        "poses": 2345
+      }
+    }
+  ],
+  "attached_source_copper": 20245,
+  "date": "2026-12-08",
+  "endpoint_controls": [
+    {
+      "fabrication_release_allowed": false,
+      "lost": [
+        {
+          "lost_cu": 20,
+          "lost_pads": 4,
+          "net": "+BAT_PROTECTED_DRAFT"
+        }
+      ],
+      "name": "source-only",
+      "native_opens": 10,
+      "orphan_count": 0,
+      "physical_opens": 10,
+      "selected": false
+    },
+    {
+      "fabrication_release_allowed": false,
+      "lost": [],
+      "name": "target-only",
+      "native_opens": 9,
+      "orphan_count": 0,
+      "physical_opens": 9,
+      "selected": false
+    }
+  ],
+  "endpoint_input_plan_sha256": "6035afba44e9afd1c6f4f09b75d3ebd2db113aa64f5e316591cb98ca8ea30875",
+  "exact_parts": 483,
+  "fabrication_release_allowed": false,
+  "native_opens": 9,
+  "note": "All complete signal studies are rejected or bounded, all endpoint/return studies remain unselected. No eight-open board is selected; original copper is never retired.",
+  "pcb_written": false,
+  "physical_opens": 9,
+  "selected": false,
+  "signal_studies": [
+    {
+      "added_copper_count": 0,
+      "attached_source_copper_lost": 0,
+      "complete_restoration": false,
+      "evidence_sha256": "9690080b5e7ec32816da9abac6ba498fd5c30f7533e544ddaa94dcaa93cf7b51",
+      "fabrication_release_allowed": false,
+      "name": "clear-front",
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 2000001,
+          "net": "DISPLAY_CLEAR_OK",
+          "rejected_added_copper": 0,
+          "rejected_source_pad_splits": [],
+          "routed": false,
+          "search_outcome": "node_bound",
+          "source": [
+            "U50",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_groups": 197,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+    },
+    {
+      "added_copper_count": 0,
+      "attached_source_copper_lost": 0,
+      "complete_restoration": false,
+      "evidence_sha256": "9c15bf4d8abe863874c2c04442bb46ef5c0986e0630428b9a36143b8e62721bc",
+      "fabrication_release_allowed": false,
+      "name": "seen-front-reverse",
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 1585249,
+          "net": "HEARTBEAT_SEEN",
+          "rejected_added_copper": 263,
+          "rejected_reason": "existing_pad_cluster_split_after_zone_refill",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "R14",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C46",
+                  "1",
+                  45425000,
+                  20350000
+                ],
+                [
+                  "C47",
+                  "1",
+                  47025000,
+                  20350000
+                ],
+                [
+                  "C48",
+                  "1",
+                  51725000,
+                  20350000
+                ],
+                [
+                  "C49",
+                  "1",
+                  51775000,
+                  18900001
+                ],
+                [
+                  "R109",
+                  "1",
+                  33250000,
+                  6750000
+                ],
+                [
+                  "R111",
+                  "1",
+                  35250000,
+                  5750000
+                ],
+                [
+                  "R113",
+                  "1",
+                  40250000,
+                  5750000
+                ],
+                [
+                  "R15",
+                  "1",
+                  50250000,
+                  5750000
+                ],
+                [
+                  "R16",
+                  "1",
+                  52750000,
+                  5750000
+                ],
+                [
+                  "R17",
+                  "1",
+                  55250000,
+                  5750000
+                ],
+                [
+                  "R18",
+                  "1",
+                  57750000,
+                  5750000
+                ],
+                [
+                  "R21",
+                  "1",
+                  58800000,
+                  5600000
+                ],
+                [
+                  "R84",
+                  "1",
+                  51100000,
+                  21650000
+                ],
+                [
+                  "U37",
+                  "4",
+                  45500000,
+                  18900000
+                ],
+                [
+                  "U37",
+                  "5",
+                  46000000,
+                  18900000
+                ]
+              ],
+              "net": "VLED"
+            },
+            {
+              "anchor": [
+                "U39",
+                "5"
+              ],
+              "lost": [
+                [
+                  "C32",
+                  "1",
+                  89925000,
+                  10250000
+                ],
+                [
+                  "R78",
+                  "1",
+                  88046259,
+                  21500001
+                ],
+                [
+                  "U11",
+                  "5",
+                  97700000,
+                  5175000
+                ],
+                [
+                  "U17",
+                  "5",
+                  92200000,
+                  6625000
+                ],
+                [
+                  "U25",
+                  "5",
+                  99700000,
+                  10375000
+                ],
+                [
+                  "U29",
+                  "5",
+                  92200000,
+                  9925000
+                ],
+                [
+                  "U42",
+                  "5",
+                  92200000,
+                  14175000
+                ]
+              ],
+              "net": "+3V3_USB"
+            },
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "SW2",
+                  "6",
+                  5300000,
+                  3800000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "existing_pad_cluster_split_after_zone_refill",
+          "source": [
+            "U49",
+            "3"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_groups": 197,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+    },
+    {
+      "added_copper_count": 0,
+      "attached_source_copper_lost": 0,
+      "complete_restoration": false,
+      "evidence_sha256": "cd52a68a1390d0c399e2b2d10b13e0d19a09e2066bc71e32fd22f933d3909a9f",
+      "fabrication_release_allowed": false,
+      "name": "clear-front-reverse",
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 2000001,
+          "net": "DISPLAY_CLEAR_OK",
+          "rejected_added_copper": 0,
+          "rejected_source_pad_splits": [],
+          "routed": false,
+          "search_outcome": "node_bound",
+          "source": [
+            "U50",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_groups": 197,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+    },
+    {
+      "added_copper_count": 0,
+      "attached_source_copper_lost": 0,
+      "complete_restoration": false,
+      "evidence_sha256": "887b64348b3b78899697bc672d7c59dd0fe4b604da089f41cafd127e7295ad49",
+      "fabrication_release_allowed": false,
+      "name": "clear-in3-reverse",
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 2000001,
+          "net": "DISPLAY_CLEAR_OK",
+          "rejected_added_copper": 0,
+          "rejected_source_pad_splits": [],
+          "routed": false,
+          "search_outcome": "node_bound",
+          "source": [
+            "U50",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_groups": 197,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+    },
+    {
+      "added_copper_count": 0,
+      "attached_source_copper_lost": 0,
+      "complete_restoration": false,
+      "evidence_sha256": "21db0290da084e4140d083b20fb9398613044366609f4345a018519b6a509318",
+      "fabrication_release_allowed": false,
+      "name": "seen-front",
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 2000001,
+          "net": "HEARTBEAT_SEEN",
+          "rejected_added_copper": 0,
+          "rejected_source_pad_splits": [],
+          "routed": false,
+          "search_outcome": "node_bound",
+          "source": [
+            "U49",
+            "3"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_groups": 197,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+    },
+    {
+      "added_copper_count": 0,
+      "attached_source_copper_lost": 0,
+      "complete_restoration": false,
+      "evidence_sha256": "d77665057d76ba71059123326cf27ab91ac83a7648df2dd5878b8b19466553bc",
+      "fabrication_release_allowed": false,
+      "name": "clear-closed-front",
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 703852,
+          "net": "DISPLAY_CLEAR_OK",
+          "rejected_added_copper": 170,
+          "rejected_reason": "existing_pad_cluster_split_after_zone_refill",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "PAIR04",
+                "1"
+              ],
+              "lost": [
+                [
+                  "TH1",
+                  "2",
+                  53950000,
+                  16125000
+                ]
+              ],
+              "net": "GND"
+            },
+            {
+              "anchor": [
+                "U39",
+                "5"
+              ],
+              "lost": [
+                [
+                  "C32",
+                  "1",
+                  89925000,
+                  10250000
+                ],
+                [
+                  "C50",
+                  "1",
+                  57285000,
+                  19295000
+                ],
+                [
+                  "C51",
+                  "1",
+                  54485000,
+                  17750000
+                ],
+                [
+                  "R78",
+                  "1",
+                  88046259,
+                  21500001
+                ],
+                [
+                  "U11",
+                  "5",
+                  97700000,
+                  5175000
+                ],
+                [
+                  "U17",
+                  "5",
+                  92200000,
+                  6625000
+                ],
+                [
+                  "U25",
+                  "5",
+                  99700000,
+                  10375000
+                ],
+                [
+                  "U29",
+                  "5",
+                  92200000,
+                  9925000
+                ],
+                [
+                  "U42",
+                  "5",
+                  92200000,
+                  14175000
+                ]
+              ],
+              "net": "+3V3_USB"
+            },
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "SW2",
+                  "6",
+                  5300000,
+                  3800000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "existing_pad_cluster_split_after_zone_refill",
+          "source": [
+            "U50",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_groups": 197,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+    },
+    {
+      "added_copper_count": 0,
+      "attached_source_copper_lost": 0,
+      "complete_restoration": false,
+      "evidence_sha256": "efc5209da4da4bf0d5cb19d2ca132a522fa41d63cacdd3fb49ae7aefa0620e60",
+      "fabrication_release_allowed": false,
+      "name": "clear-south-near",
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 23360,
+          "net": "DISPLAY_CLEAR_OK",
+          "rejected_added_copper": 279,
+          "rejected_reason": "existing_pad_cluster_split_after_zone_refill",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "R14",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C46",
+                  "1",
+                  45425000,
+                  20350000
+                ],
+                [
+                  "C47",
+                  "1",
+                  47025000,
+                  20350000
+                ],
+                [
+                  "C48",
+                  "1",
+                  51725000,
+                  20350000
+                ],
+                [
+                  "C49",
+                  "1",
+                  51775000,
+                  18900001
+                ],
+                [
+                  "R109",
+                  "1",
+                  33250000,
+                  6750000
+                ],
+                [
+                  "R111",
+                  "1",
+                  35250000,
+                  5750000
+                ],
+                [
+                  "R113",
+                  "1",
+                  40250000,
+                  5750000
+                ],
+                [
+                  "R15",
+                  "1",
+                  50250000,
+                  5750000
+                ],
+                [
+                  "R16",
+                  "1",
+                  52750000,
+                  5750000
+                ],
+                [
+                  "R17",
+                  "1",
+                  55250000,
+                  5750000
+                ],
+                [
+                  "R18",
+                  "1",
+                  57750000,
+                  5750000
+                ],
+                [
+                  "R21",
+                  "1",
+                  58800000,
+                  5600000
+                ],
+                [
+                  "R84",
+                  "1",
+                  51100000,
+                  21650000
+                ],
+                [
+                  "U37",
+                  "4",
+                  45500000,
+                  18900000
+                ],
+                [
+                  "U37",
+                  "5",
+                  46000000,
+                  18900000
+                ]
+              ],
+              "net": "VLED"
+            },
+            {
+              "anchor": [
+                "U39",
+                "5"
+              ],
+              "lost": [
+                [
+                  "C32",
+                  "1",
+                  89925000,
+                  10250000
+                ],
+                [
+                  "R78",
+                  "1",
+                  88046259,
+                  21500001
+                ],
+                [
+                  "U11",
+                  "5",
+                  97700000,
+                  5175000
+                ],
+                [
+                  "U17",
+                  "5",
+                  92200000,
+                  6625000
+                ],
+                [
+                  "U25",
+                  "5",
+                  99700000,
+                  10375000
+                ],
+                [
+                  "U29",
+                  "5",
+                  92200000,
+                  9925000
+                ],
+                [
+                  "U42",
+                  "5",
+                  92200000,
+                  14175000
+                ]
+              ],
+              "net": "+3V3_USB"
+            },
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "SW2",
+                  "6",
+                  5300000,
+                  3800000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "existing_pad_cluster_split_after_zone_refill",
+          "source": [
+            "U50",
+            "2"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_groups": 197,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+    },
+    {
+      "added_copper_count": 0,
+      "attached_source_copper_lost": 0,
+      "complete_restoration": false,
+      "evidence_sha256": "939e129924eca08635b2cc5fc8c2747dade390ffc30cfc593f4e05fec6446f7b",
+      "fabrication_release_allowed": false,
+      "name": "seen-south-near",
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "pcb_written": false,
+      "physical_opens": 9,
+      "routes": [
+        {
+          "expanded_nodes": 61652,
+          "net": "HEARTBEAT_SEEN",
+          "rejected_added_copper": 209,
+          "rejected_reason": "existing_pad_cluster_split_after_zone_refill",
+          "rejected_source_pad_splits": [
+            {
+              "anchor": [
+                "PAIR04",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C47",
+                  "2",
+                  48575000,
+                  20350000
+                ],
+                [
+                  "TH1",
+                  "2",
+                  53950000,
+                  16125000
+                ]
+              ],
+              "net": "GND"
+            },
+            {
+              "anchor": [
+                "U39",
+                "5"
+              ],
+              "lost": [
+                [
+                  "C32",
+                  "1",
+                  89925000,
+                  10250000
+                ],
+                [
+                  "R78",
+                  "1",
+                  88046259,
+                  21500001
+                ],
+                [
+                  "U11",
+                  "5",
+                  97700000,
+                  5175000
+                ],
+                [
+                  "U17",
+                  "5",
+                  92200000,
+                  6625000
+                ],
+                [
+                  "U25",
+                  "5",
+                  99700000,
+                  10375000
+                ],
+                [
+                  "U29",
+                  "5",
+                  92200000,
+                  9925000
+                ],
+                [
+                  "U42",
+                  "5",
+                  92200000,
+                  14175000
+                ]
+              ],
+              "net": "+3V3_USB"
+            },
+            {
+              "anchor": [
+                "J2",
+                "1"
+              ],
+              "lost": [
+                [
+                  "C53",
+                  "1",
+                  104425000,
+                  24750000
+                ],
+                [
+                  "SW2",
+                  "6",
+                  5300000,
+                  3800000
+                ],
+                [
+                  "U41",
+                  "2",
+                  106850000,
+                  25500000
+                ],
+                [
+                  "U41",
+                  "3",
+                  106850000,
+                  25000000
+                ]
+              ],
+              "net": "+BAT_PROTECTED_DRAFT"
+            }
+          ],
+          "routed": false,
+          "search_outcome": "existing_pad_cluster_split_after_zone_refill",
+          "source": [
+            "U49",
+            "3"
+          ]
+        }
+      ],
+      "selected": false,
+      "source_groups": 197,
+      "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+    }
+  ],
+  "source_groups": 197,
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "unchanged_source_controls": [
+    {
+      "lost_source_copper": [],
+      "mode": "file_order",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 1,
+      "split_source_groups": [],
+      "zone_xor": [
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e"
+        },
+        {
+          "area": 0.0,
+          "net": "VLED",
+          "outlines": 0,
+          "zone": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+        },
+        {
+          "area": 0.0,
+          "net": "+5V_USB",
+          "outlines": 0,
+          "zone": "5bba12ef-077c-5854-bc36-f3c0f0aec6c2"
+        },
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "de293b84-4ac9-56e5-adda-363e58b4a9d2"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_USB",
+          "outlines": 0,
+          "zone": "52361cb6-e447-5a7a-8fab-433f1b57c9c9"
+        },
+        {
+          "area": 0.0,
+          "net": "CHARGER_IN_DRAFT",
+          "outlines": 0,
+          "zone": "c682ee16-0992-5842-bc59-f74f9def9083"
+        },
+        {
+          "area": 0.0,
+          "net": "VBUS_CONNECTOR",
+          "outlines": 0,
+          "zone": "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_APP",
+          "outlines": 0,
+          "zone": "626b02a6-8846-59f7-b7df-a75c78241fe0"
+        },
+        {
+          "area": 0.0,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "outlines": 0,
+          "zone": "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+        }
+      ]
+    },
+    {
+      "lost_source_copper": [],
+      "mode": "file_order",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 2,
+      "split_source_groups": [],
+      "zone_xor": [
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e"
+        },
+        {
+          "area": 0.0,
+          "net": "VLED",
+          "outlines": 0,
+          "zone": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+        },
+        {
+          "area": 0.0,
+          "net": "+5V_USB",
+          "outlines": 0,
+          "zone": "5bba12ef-077c-5854-bc36-f3c0f0aec6c2"
+        },
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "de293b84-4ac9-56e5-adda-363e58b4a9d2"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_USB",
+          "outlines": 0,
+          "zone": "52361cb6-e447-5a7a-8fab-433f1b57c9c9"
+        },
+        {
+          "area": 0.0,
+          "net": "CHARGER_IN_DRAFT",
+          "outlines": 0,
+          "zone": "c682ee16-0992-5842-bc59-f74f9def9083"
+        },
+        {
+          "area": 0.0,
+          "net": "VBUS_CONNECTOR",
+          "outlines": 0,
+          "zone": "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_APP",
+          "outlines": 0,
+          "zone": "626b02a6-8846-59f7-b7df-a75c78241fe0"
+        },
+        {
+          "area": 0.0,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "outlines": 0,
+          "zone": "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+        }
+      ]
+    },
+    {
+      "lost_source_copper": [],
+      "mode": "file_order",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 3,
+      "split_source_groups": [],
+      "zone_xor": [
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e"
+        },
+        {
+          "area": 0.0,
+          "net": "VLED",
+          "outlines": 0,
+          "zone": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+        },
+        {
+          "area": 0.0,
+          "net": "+5V_USB",
+          "outlines": 0,
+          "zone": "5bba12ef-077c-5854-bc36-f3c0f0aec6c2"
+        },
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "de293b84-4ac9-56e5-adda-363e58b4a9d2"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_USB",
+          "outlines": 0,
+          "zone": "52361cb6-e447-5a7a-8fab-433f1b57c9c9"
+        },
+        {
+          "area": 0.0,
+          "net": "CHARGER_IN_DRAFT",
+          "outlines": 0,
+          "zone": "c682ee16-0992-5842-bc59-f74f9def9083"
+        },
+        {
+          "area": 0.0,
+          "net": "VBUS_CONNECTOR",
+          "outlines": 0,
+          "zone": "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_APP",
+          "outlines": 0,
+          "zone": "626b02a6-8846-59f7-b7df-a75c78241fe0"
+        },
+        {
+          "area": 0.0,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "outlines": 0,
+          "zone": "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+        }
+      ]
+    },
+    {
+      "lost_source_copper": [],
+      "mode": "producer_order",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 1,
+      "split_source_groups": [],
+      "zone_xor": [
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e"
+        },
+        {
+          "area": 0.0,
+          "net": "VLED",
+          "outlines": 0,
+          "zone": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+        },
+        {
+          "area": 0.0,
+          "net": "+5V_USB",
+          "outlines": 0,
+          "zone": "5bba12ef-077c-5854-bc36-f3c0f0aec6c2"
+        },
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "de293b84-4ac9-56e5-adda-363e58b4a9d2"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_USB",
+          "outlines": 0,
+          "zone": "52361cb6-e447-5a7a-8fab-433f1b57c9c9"
+        },
+        {
+          "area": 0.0,
+          "net": "CHARGER_IN_DRAFT",
+          "outlines": 0,
+          "zone": "c682ee16-0992-5842-bc59-f74f9def9083"
+        },
+        {
+          "area": 0.0,
+          "net": "VBUS_CONNECTOR",
+          "outlines": 0,
+          "zone": "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_APP",
+          "outlines": 0,
+          "zone": "626b02a6-8846-59f7-b7df-a75c78241fe0"
+        },
+        {
+          "area": 0.0,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "outlines": 0,
+          "zone": "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+        }
+      ]
+    },
+    {
+      "lost_source_copper": [],
+      "mode": "producer_order",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 2,
+      "split_source_groups": [],
+      "zone_xor": [
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e"
+        },
+        {
+          "area": 0.0,
+          "net": "VLED",
+          "outlines": 0,
+          "zone": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+        },
+        {
+          "area": 0.0,
+          "net": "+5V_USB",
+          "outlines": 0,
+          "zone": "5bba12ef-077c-5854-bc36-f3c0f0aec6c2"
+        },
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "de293b84-4ac9-56e5-adda-363e58b4a9d2"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_USB",
+          "outlines": 0,
+          "zone": "52361cb6-e447-5a7a-8fab-433f1b57c9c9"
+        },
+        {
+          "area": 0.0,
+          "net": "CHARGER_IN_DRAFT",
+          "outlines": 0,
+          "zone": "c682ee16-0992-5842-bc59-f74f9def9083"
+        },
+        {
+          "area": 0.0,
+          "net": "VBUS_CONNECTOR",
+          "outlines": 0,
+          "zone": "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_APP",
+          "outlines": 0,
+          "zone": "626b02a6-8846-59f7-b7df-a75c78241fe0"
+        },
+        {
+          "area": 0.0,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "outlines": 0,
+          "zone": "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+        }
+      ]
+    },
+    {
+      "lost_source_copper": [],
+      "mode": "producer_order",
+      "native_opens": 9,
+      "orphan_copper": [],
+      "physical_opens": 9,
+      "refill": 3,
+      "split_source_groups": [],
+      "zone_xor": [
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "81b0abb6-bbba-5f7c-9599-18e6b0c72e0e"
+        },
+        {
+          "area": 0.0,
+          "net": "VLED",
+          "outlines": 0,
+          "zone": "566adf1a-30fb-5b01-a217-ee87a01be9a9"
+        },
+        {
+          "area": 0.0,
+          "net": "+5V_USB",
+          "outlines": 0,
+          "zone": "5bba12ef-077c-5854-bc36-f3c0f0aec6c2"
+        },
+        {
+          "area": 0.0,
+          "net": "GND",
+          "outlines": 0,
+          "zone": "de293b84-4ac9-56e5-adda-363e58b4a9d2"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_USB",
+          "outlines": 0,
+          "zone": "52361cb6-e447-5a7a-8fab-433f1b57c9c9"
+        },
+        {
+          "area": 0.0,
+          "net": "CHARGER_IN_DRAFT",
+          "outlines": 0,
+          "zone": "c682ee16-0992-5842-bc59-f74f9def9083"
+        },
+        {
+          "area": 0.0,
+          "net": "VBUS_CONNECTOR",
+          "outlines": 0,
+          "zone": "3e9ab31e-6f61-56f6-bb4e-6d0f8c98c74a"
+        },
+        {
+          "area": 0.0,
+          "net": "+3V3_APP",
+          "outlines": 0,
+          "zone": "626b02a6-8846-59f7-b7df-a75c78241fe0"
+        },
+        {
+          "area": 0.0,
+          "net": "+BAT_PROTECTED_DRAFT",
+          "outlines": 0,
+          "zone": "d2173c7d-2262-5c12-89e8-acf8c24a80a7"
+        }
+      ]
+    }
+  ]
+}

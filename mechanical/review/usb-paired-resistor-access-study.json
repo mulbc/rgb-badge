@@ -1,0 +1,662 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "added_copper": [
+    {
+      "signature": [
+        "via",
+        "USB_D-",
+        47000000,
+        10300000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "a645898a-2cca-5a29-846b-156074f6309f",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46150000,
+        9750000,
+        46550000,
+        9750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9da07a38-e8a1-5bcb-bd69-d3f09105f632",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46550000,
+        9750000,
+        46650000,
+        9850000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "33c67582-02bc-5c36-8420-46eb8223a421",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46650000,
+        9850000,
+        46650000,
+        9900000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "158ebda5-ef80-5d02-a5a5-56347e0373ad",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46650000,
+        9900000,
+        47000000,
+        10250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d8d736d8-afff-5a84-81af-cb899e349ffa",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        47000000,
+        10250000,
+        47500000,
+        10250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "dc1215c6-a8ad-5ce0-bb8f-65150736b984",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_DN_MCU",
+        47500000,
+        10250000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "485265a5-3ffd-5358-ab20-88175a8dba99",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "USB_DN_MCU",
+        47500000,
+        10250000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "9a863d11-28c9-5a8d-83a5-fac99f3c20fa",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        47500000,
+        10250000,
+        47700000,
+        10050000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "9dafc6ed-973f-53fe-9748-61be9d425660",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        47700000,
+        10050000,
+        47750000,
+        10050000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "4e630049-6de4-5b56-8e75-4581df750fb0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_D+",
+        47250000,
+        6650000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "048d0fa2-efb9-5360-a8d3-7ce456d22092",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        49750000,
+        8250000,
+        49700000,
+        8200000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "28e59c7d-17d4-500d-adc7-fc63ad20b827",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        49700000,
+        8200000,
+        49500000,
+        8200000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "992a9301-1876-5245-b4e2-771c552304ea",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        49500000,
+        8200000,
+        49100000,
+        7800000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "5612071a-2303-5ad7-b5dd-4d662ee09a3a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        49100000,
+        7800000,
+        47800000,
+        7800000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "8f468f72-3289-5a3a-8c6a-017c590688de",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        47800000,
+        7800000,
+        47650000,
+        7650000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "589d2d33-a4de-534e-812c-4f52f8029c55",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        47650000,
+        7650000,
+        47600000,
+        7650000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "25388763-68bd-526d-86fe-f328a30755b9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        47600000,
+        7650000,
+        47550000,
+        7600000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "0f9cc9f2-3b35-574a-9a56-7d823fbb8958",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        47550000,
+        7600000,
+        47500000,
+        7600000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "467c7c31-1839-579f-82e8-58de0647642b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        47500000,
+        7600000,
+        47100000,
+        7200000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "9aba9880-e498-5e65-8438-3cd0a9ffa688",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        47100000,
+        7200000,
+        46850000,
+        7200000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "f24c0c6a-18e5-5ce9-8140-4a2969200d1b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        46850000,
+        7200000,
+        46700000,
+        7050000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "b480296d-cdff-5441-b93c-3fbaa2bb053a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        46700000,
+        7050000,
+        46700000,
+        6250000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "ac9d7e2f-246c-59b4-b950-e974f2a4bfdc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        46700000,
+        6250000,
+        46850000,
+        6100000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "b90aded0-532b-5f65-aba2-48d24345b7a4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        46850000,
+        6100000,
+        47650000,
+        6100000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "b46ed90c-d11f-565d-8efb-1357319b6df0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        47650000,
+        6100000,
+        48200000,
+        6650000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "117d1beb-daa5-559e-912a-ff65ae6553eb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        48200000,
+        6650000,
+        48250000,
+        6650000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "b80f65ca-cbe5-5f33-a792-df80d9060071",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        47350000,
+        8900000,
+        46700000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "d789e48a-f6a7-5843-93c1-fd10bea226cb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46700000,
+        8900000,
+        46675000,
+        8875000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "c9444d73-bc82-5ee2-87a7-fc8df19baa05",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46675000,
+        8875000,
+        46600000,
+        8875000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "1ad7c872-8809-5147-816a-28758114c1ff",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46600000,
+        8875000,
+        46575000,
+        8850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "55519238-5262-509b-bd39-f63726467c03",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46575000,
+        8850000,
+        46325000,
+        8850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "27119bf6-843a-5c35-b24b-414999f99d18",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46325000,
+        8850000,
+        46300000,
+        8875000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "958804ef-780c-5748-9c0f-95cde644af1f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46300000,
+        8875000,
+        46225000,
+        8875000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "cf1835ff-de14-5d48-b946-0475891aa497",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46225000,
+        8875000,
+        46200000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "94882c7f-8c49-5cca-addc-62af97eef191",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46200000,
+        8900000,
+        46175000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "2b8c00c5-54e8-5a73-96a9-c4defd0a4fad",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        46175000,
+        8900000,
+        45850000,
+        9225000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "ebe9d34b-302b-5768-9672-eaab71213c69",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        45850000,
+        9225000,
+        45775000,
+        9225000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "449a95dd-8f50-59f2-8839-89c1a45b68c4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        45775000,
+        9225000,
+        45250000,
+        9750000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "aab2182a-4911-57e0-a00e-a22ff098b944",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_DN_MCU",
+        45250000,
+        9750000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "96f7f223-02fd-53fd-9c07-3cc864f48bd5",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        45250000,
+        9750000,
+        46150000,
+        9750000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "88a6b489-83e3-57c7-97aa-c6f1003f2853",
+      "via_type": null
+    }
+  ],
+  "capture_pads": {
+    "USB_D+": [
+      "R46",
+      "2"
+    ],
+    "USB_D-": [
+      "R45",
+      "2"
+    ]
+  },
+  "fabrication_release_allowed": false,
+  "native_opens": 4,
+  "parent_study_sha256": "437dae5cebb9df114c32c8063dbf52a7921e93debc1e7c1d1d0833d313573156",
+  "physical_opens": 4,
+  "poses": {
+    "R45": {
+      "before": [
+        47250000,
+        8750000
+      ],
+      "orientation_degrees": 180.0,
+      "position_iu": [
+        47250000,
+        10050000
+      ]
+    },
+    "R46": {
+      "before": [
+        49750000,
+        8750000
+      ],
+      "orientation_degrees": 180.0,
+      "position_iu": [
+        47750000,
+        6650000
+      ]
+    }
+  },
+  "retired_copper": [
+    {
+      "signature": [
+        "track",
+        "USB_DP_MCU",
+        49750000,
+        8250000,
+        50250000,
+        8750000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "42ff5b23-f412-5ed6-9e51-cf4fc6667668",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_DN_MCU",
+        47350000,
+        8900000,
+        47750000,
+        8750000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "2ffb0d96-469e-50dd-84c5-22bf9643016d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "USB_DN_MCU",
+        47350000,
+        8900000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "df4fa263-86d9-51dd-ab92-281634cf3934",
+      "via_type": 1
+    }
+  ],
+  "selected": false
+}

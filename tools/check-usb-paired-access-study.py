@@ -1,0 +1,285 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+"""Replay the unselected paired USB resistor access trial."""
+import argparse
+from collections import Counter
+import json
+import runpy
+import shutil
+import subprocess
+
+import pcbnew as pcb
+import routing_heartbeat as source
+
+CLI = '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
+STUDY_SHA = '250ede265a1f020ebdfa15f92273bb9a2e348a1be64ec474077e4ac9e3f3ba8b'
+FRONT_STUDY_SHA = '7e24d75d067dbfaa22e787072ee647e2e521efc11030bf999e714ad1e6ef7b2c'
+MIDBOARD_STUDY_SHA = '0e2db7fe14d3dd5560134e94702f6f0e0462d91c26c521db8f8e0c8df7134204'
+DPLUS_MIDBOARD_STUDY_SHA = '2a539d4af151117cbcefc52580a27cfdac8c7e5d759813aa8ab508cafb871065'
+CONNECTOR_EDGE_STUDY_SHA = 'df89093dc2591481767b0e1edd02eb25e8b903d298d0013bac52b478ee248a07'
+R45_EDGE_STUDY_SHA = 'd1c4b7ed95562f36ecf84654a6dbf4384b5cfb95c64d514b31e382a956971d56'
+
+
+def move_resistors(board, poses, reverse=False):
+    assert poses.keys() == {'R45', 'R46'}
+    for ref, pose in poses.items():
+        footprint = board.FindFootprintByReference(ref)
+        before, after = pose['before'], pose['position_iu']
+        final_angle = pose['orientation_degrees']
+        initial_angle = pose.get('before_orientation_degrees', final_angle)
+        if reverse:
+            before, after = after, before
+            initial_angle, final_angle = final_angle, initial_angle
+        assert list(footprint.GetPosition()) == before
+        assert footprint.GetOrientationDegrees() == initial_angle
+        if pose.get('front_side'):
+            initial_layer, final_layer = pcb.B_Cu, pcb.F_Cu
+            if reverse:
+                initial_layer, final_layer = final_layer, initial_layer
+            assert footprint.GetLayer() == initial_layer
+            footprint.Flip(footprint.GetPosition(), pcb.FLIP_DIRECTION_LEFT_RIGHT)
+            footprint.SetOrientationDegrees(final_angle)
+            assert footprint.GetLayer() == final_layer
+            assert all(pad.IsOnLayer(final_layer) for pad in footprint.Pads())
+        footprint.SetPosition(pcb.VECTOR2I(*after))
+
+
+def drc(path):
+    output = path.with_suffix('.drc.json')
+    subprocess.run([CLI, 'pcb', 'drc', '--format', 'json', '--output',
+                    str(output), str(path)], check=True)
+    report = json.loads(output.read_text())
+    assert len(report['unconnected_items']) == 4
+    findings = report['violations']
+    for row in findings:
+        row['items'].sort(key=lambda item: json.dumps(item, sort_keys=True))
+    return Counter(json.dumps(row, sort_keys=True) for row in findings), findings
+
+
+def verify_groups(old, trial, retired, captures):
+    old_pads, groups, original_copper = source.components(old)
+    assert len(groups) == 192 and len(original_copper) == 21686
+    for _ in range(3):
+        pcb.ZONE_FILLER(trial).Fill(trial.Zones())
+        trial.BuildConnectivity()
+        pads, current, attached = source.components(trial)
+        assert pads.keys() == old_pads.keys()
+        lookup = {uid: (group, copper) for group, (_, copper) in current.items() for uid in group}
+        for group, (anchor, copper) in groups.items():
+            connected, retained = lookup[anchor]
+            assert group <= connected and copper - retired <= retained, old_pads[anchor].GetNetname()
+        for ref, pin, net, via in captures:
+            pad = next(q for q in trial.FindFootprintByReference(ref).Pads() if q.GetNumber() == pin)
+            assert pad.GetNetname() == net and via in lookup[pad.m_Uuid.AsString()][1]
+        assert attached == {track.m_Uuid.AsString() for track in trial.GetTracks()}
+        assert trial.GetConnectivity().GetUnconnectedCount(False) == len(current) - 188 == 4
+        source.original_via_faces(trial)
+        source.ground_faces(trial)
+
+
+def verify_variant(parent, plan, baseline, with_captures, latch=None):
+    old = pcb.LoadBoard(str(parent))
+    trial = pcb.LoadBoard(str(parent))
+    move_resistors(trial, plan['poses'])
+    name = 'usb-front-access' if plan['poses']['R45'].get('front_side') else 'usb-paired-access'
+    edge_tips = {row['track']: row for row in plan.get('connector_edge_tips', ())}
+    midboard_tips = plan.get('midboard_tips', ())
+    track_tips = set(midboard_tips) | edge_tips.keys()
+    if plan.get('r45_edge_tip'):
+        track_tips.add(plan['r45_edge_tip'])
+    if with_captures:
+        name += '-captures'
+    if midboard_tips:
+        name += '-pair-midboard' if len(midboard_tips) == 2 else '-midboard'
+    if edge_tips:
+        name += '-connector-edge'
+    if plan.get('r45_edge_tip'):
+        name += '-r45-edge'
+    if latch:
+        name += '-with-latch'
+    path = parent.with_name(name + '.kicad_pcb')
+    assert pcb.SaveBoard(str(path), trial)
+    expected_structure = source.fixed_structure(path)
+    for ext, digest in source.PROFILES.items():
+        assert source.sha(parent.with_suffix(ext)) == digest
+        shutil.copyfile(parent.with_suffix(ext), path.with_suffix(ext))
+
+    sign = source.helper()['signature']
+    retired_rows = plan['retired_copper'] + (latch['retired_copper'] if latch else [])
+    retired = {row['uuid']: row for row in retired_rows}
+    removed = [track for track in trial.GetTracks() if track.m_Uuid.AsString() in retired]
+    assert len(removed) == len(retired) == len(retired_rows) == (4 if latch else 3)
+    for track in removed:
+        row = retired[track.m_Uuid.AsString()]
+        assert list(sign(trial, track)) == row['signature']
+        trial.Remove(track)
+    captures = []
+    added = {}
+    add = runpy.run_path(str(source.ROOT / 'tools/generate-gauge-supply-routing.py'))['add']
+    optional_nets = set(plan['capture_pads'])
+    optional_rows = set(plan.get('optional_rows', ()))
+    capture_tips = plan.get('capture_tips', {})
+    additions = plan['added_copper']
+    if latch:
+        optional_nets.add('LED_LAT')
+        additions = additions + latch['added_copper']
+    for row in additions:
+        net = row['signature'][1]
+        if not with_captures and (net in optional_nets or row['uuid'] in optional_rows):
+            continue
+        if net in plan['capture_pads'] and row['uuid'] == capture_tips[net]:
+            assert row['via_type'] == (None if row['uuid'] in track_tips else 1)
+            captures.append((*plan['capture_pads'][net], net, row['uuid']))
+        if latch and row['uuid'] == latch['lat_inner_capture']:
+            assert row['via_type'] == 1 and net == 'LED_LAT'
+            captures.append(('U1', '27', net, row['uuid']))
+        if row['uuid'] in edge_tips:
+            tip = edge_tips[row['uuid']]
+            assert row['via_type'] is None and net == tip['net']
+            captures.append((tip['reference'], tip['pad'], net, row['uuid']))
+        add(trial, row)
+        added[row['uuid']] = row
+    assert len(captures) == (len(optional_nets) + len(edge_tips) if with_captures else 0)
+    source.hole_audit(trial, added)
+    source.new_copper_clearance(trial, dict(poses=plan['poses'], added_copper=added.values()))
+    verify_groups(old, trial, retired.keys(), captures)
+
+    assert pcb.SaveBoard(str(path), trial)
+    assert source.fixed_structure(path) == expected_structure
+    old_copper, new_copper = map(source.serialized_copper, (parent, path))
+    assert old_copper.keys() - new_copper.keys() == retired.keys()
+    assert new_copper.keys() - old_copper.keys() == added.keys()
+    assert all(new_copper[uid] == old_copper[uid] for uid in old_copper.keys() - retired.keys())
+    ledger, findings = drc(path)
+    if with_captures:
+        expected = {via: 'track_dangling' if via in track_tips else 'via_dangling'
+                    for _, _, _, via in captures}
+        extra = [row for row in findings if len(row['items']) == 1 and
+                 expected.get(row['items'][0]['uuid']) == row['type']]
+        assert {row['items'][0]['uuid'] for row in extra} == expected.keys()
+        assert ledger == baseline + Counter(json.dumps(row, sort_keys=True) for row in extra)
+    else:
+        assert ledger == baseline
+
+    inverse = pcb.LoadBoard(str(path))
+    removed_additions = [track for track in inverse.GetTracks() if track.m_Uuid.AsString() in added]
+    assert len(removed_additions) == len(added)
+    for track in removed_additions:
+        inverse.Remove(track)
+    for row in retired.values():
+        add(inverse, row)
+    move_resistors(inverse, plan['poses'], reverse=True)
+    for ref, pose in plan['poses'].items():
+        if not pose.get('front_side'):
+            continue
+        # A side change can normalize field angles for readability.
+        original_fields = {field.m_Uuid.AsString(): field.GetTextAngle()
+                           for field in old.FindFootprintByReference(ref).GetFields()}
+        for field in inverse.FindFootprintByReference(ref).GetFields():
+            field.SetTextAngle(original_fields[field.m_Uuid.AsString()])
+    pcb.ZONE_FILLER(inverse).Fill(inverse.Zones())
+    inverse.BuildConnectivity()
+    assert inverse.GetConnectivity().GetUnconnectedCount(False) == 4
+    original_zones = {zone.m_Uuid.AsString(): zone for zone in old.Zones()}
+    for zone in inverse.Zones():
+        layer = zone.GetLayer()
+        delta = pcb.SHAPE_POLY_SET(zone.GetFilledPolysList(layer))
+        delta.BooleanXor(original_zones[zone.m_Uuid.AsString()].GetFilledPolysList(layer))
+        assert not delta.OutlineCount()
+    inverse_path = path.with_name(name + '-inverse.kicad_pcb')
+    assert pcb.SaveBoard(str(inverse_path), inverse)
+    assert source.serialized_copper(inverse_path) == old_copper
+    assert source.fixed_structure(inverse_path) == source.fixed_structure(parent)
+    print(f'{name}: three refills at four opens, exact retained groups, '
+          f'{sum(ledger.values())} findings and exact inverse', flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--include-latch', action='store_true',
+                        help='Compare the USB study combined with the offset latch access')
+    parser.add_argument('--front-r45', action='store_true',
+                        help='Replay the alternate access with R45 on the front')
+    extent = parser.add_mutually_exclusive_group()
+    extent.add_argument('--dminus-midboard', action='store_true',
+                        help='Extend the front-side D− access to the verified midboard endpoint')
+    extent.add_argument('--usb-midboard', action='store_true',
+                        help='Extend both USB data launches to their verified midboard endpoints')
+    extent.add_argument('--connector-edge', action='store_true',
+                        help='Replay both verified U32 approaches to the lower edge')
+    extent.add_argument('--r45-edge', action='store_true',
+                        help='Replay the verified R45 and U32 approaches to the lower edge')
+    args = parser.parse_args()
+    project = source.ROOT
+    folder = project / 'mechanical/review'
+    if args.front_r45 or args.dminus_midboard or args.usb_midboard or args.connector_edge or args.r45_edge:
+        study = folder / 'usb-front-r45-access-study.json'
+        assert source.sha(study) == FRONT_STUDY_SHA
+    else:
+        study = folder / 'usb-paired-resistor-access-study.json'
+        assert source.sha(study) == STUDY_SHA
+    plan = json.loads(study.read_text())
+    assert not plan['selected'] and not plan['fabrication_release_allowed']
+    assert source.sha(folder / 'sclk-four-open-bridge-study.json') == plan['parent_study_sha256']
+    capture_tips = plan.setdefault('capture_tips', {})
+    for net in plan['capture_pads'].keys() - capture_tips.keys():
+        launch, = [row for row in plan['added_copper'] if row['signature'][1] == net]
+        capture_tips[net] = launch['uuid']
+    if args.dminus_midboard or args.usb_midboard:
+        midboard_path = folder / 'usb-front-dminus-midboard-study.json'
+        assert source.sha(midboard_path) == MIDBOARD_STUDY_SHA
+        midboard = json.loads(midboard_path.read_text())
+        assert midboard['parent_study_sha256'] == source.sha(study)
+        assert not midboard['selected'] and not midboard['fabrication_release_allowed']
+        plan['added_copper'] += midboard['added_copper']
+        plan['midboard_tips'] = [midboard['d_minus_tip']]
+        plan['capture_tips']['USB_D-'] = midboard['d_minus_tip']
+    if args.usb_midboard:
+        dplus_path = folder / 'usb-front-dplus-midboard-study.json'
+        assert source.sha(dplus_path) == DPLUS_MIDBOARD_STUDY_SHA
+        dplus = json.loads(dplus_path.read_text())
+        assert dplus['parent_study_sha256'] == MIDBOARD_STUDY_SHA
+        assert not dplus['selected'] and not dplus['fabrication_release_allowed']
+        plan['added_copper'] += dplus['added_copper']
+        plan['midboard_tips'].append(dplus['d_plus_tip'])
+        plan['capture_tips']['USB_D+'] = dplus['d_plus_tip']
+    if args.connector_edge or args.r45_edge:
+        edge_path = folder / 'usb-u32-lower-edge-access-study.json'
+        assert source.sha(edge_path) == CONNECTOR_EDGE_STUDY_SHA
+        edge = json.loads(edge_path.read_text())
+        assert edge['parent_study_sha256'] == FRONT_STUDY_SHA
+        assert not edge['selected'] and not edge['fabrication_release_allowed']
+        plan['added_copper'] += edge['added_copper']
+        plan['connector_edge_tips'] = edge['terminals']
+    if args.r45_edge:
+        r45_path = folder / 'usb-r45-lower-edge-access-study.json'
+        assert source.sha(r45_path) == R45_EDGE_STUDY_SHA
+        r45 = json.loads(r45_path.read_text())
+        assert r45['parent_study_sha256'] == CONNECTOR_EDGE_STUDY_SHA
+        assert not r45['selected'] and not r45['fabrication_release_allowed']
+        superseded = set(r45['superseded_launches'])
+        assert {row['uuid'] for row in plan['added_copper'] if row['signature'][1] == 'USB_D-'} >= superseded
+        plan['added_copper'] = [row for row in plan['added_copper'] if row['uuid'] not in superseded]
+        plan['added_copper'] += r45['added_copper']
+        plan['optional_rows'] = [row['uuid'] for row in r45['added_copper']]
+        plan['r45_edge_tip'] = r45['d_minus_tip']
+        plan['capture_tips']['USB_D-'] = r45['d_minus_tip']
+    latch = None
+    if args.include_latch:
+        latch_path = folder / 'latch-offset-inner-access-study.json'
+        assert source.sha(latch_path) == 'd456692946133f7a9a7716408238360461e514e54c65bed4d747bbee8e9b16f4'
+        latch = json.loads(latch_path.read_text())
+        assert latch['parent_study_sha256'] == plan['parent_study_sha256']
+        assert not latch['selected'] and not latch['fabrication_release_allowed']
+    bridge = runpy.run_path(str(project / 'tools/check-restored-column-routing.py'))
+    bridge['verify_bridge_study'](
+        source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb'), include_sclk=True)
+    parent = project / 'hardware/coupon/rev-a/build/th1-bridge-replay/sclk-four-open-trial.kicad_pcb'
+    baseline, _ = drc(parent)
+    assert sum(baseline.values()) == 104
+    verify_variant(parent, plan, baseline, with_captures=False, latch=latch)
+    verify_variant(parent, plan, baseline, with_captures=True, latch=latch)
+
+
+if __name__ == '__main__':
+    main()

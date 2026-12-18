@@ -1,0 +1,303 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "complete_signal_join": false,
+  "current_copper_items": 20278,
+  "fabrication_release_allowed": false,
+  "fixed_parts": 483,
+  "full_designed_captures": 19,
+  "hole_audit": {
+    "aligned_adjacent_stacks": [
+      {
+        "first_position_iu": [
+          7100000,
+          3100000
+        ],
+        "first_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "first_uuid": "3d3da500-9277-5eb3-8db2-fa6496890d20",
+        "second_position_iu": [
+          7100000,
+          3100000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "3d3da500-9277-5eb3-8db2-fa6496890d20",
+          "f31f33fa-8efa-5b59-a9bd-27080eb087b9"
+        ]
+      },
+      {
+        "first_position_iu": [
+          24200000,
+          3100000
+        ],
+        "first_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "first_uuid": "bc5eec7a-237a-521d-b395-ed7629263ad0",
+        "second_position_iu": [
+          24200000,
+          3100000
+        ],
+        "second_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "uuids": [
+          "64c87e6c-9d69-5e68-b51f-40303d223874",
+          "bc5eec7a-237a-521d-b395-ed7629263ad0"
+        ]
+      },
+      {
+        "first_position_iu": [
+          112800000,
+          25600000
+        ],
+        "first_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "first_uuid": "5462bece-da8c-59a6-a63c-93f31860d10d",
+        "second_position_iu": [
+          112800000,
+          25600000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "5462bece-da8c-59a6-a63c-93f31860d10d",
+          "6d3f86a2-ccb1-523f-af60-8f9b30172f97"
+        ]
+      },
+      {
+        "first_position_iu": [
+          113000000,
+          24750000
+        ],
+        "first_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "first_uuid": "2b9f03c6-a096-58dc-893a-7f97bf9639e7",
+        "second_position_iu": [
+          113000000,
+          24750000
+        ],
+        "second_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "uuids": [
+          "2b9f03c6-a096-58dc-893a-7f97bf9639e7",
+          "a59522b2-5d26-5641-ad4d-304385b26aea"
+        ]
+      },
+      {
+        "first_position_iu": [
+          10250000,
+          2200000
+        ],
+        "first_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "first_uuid": "38074d5d-512e-5ac2-b9c2-639756872113",
+        "second_position_iu": [
+          10250000,
+          2200000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "38074d5d-512e-5ac2-b9c2-639756872113",
+          "4d57f905-ba28-5fed-b162-60fac00f8bcf"
+        ]
+      },
+      {
+        "first_position_iu": [
+          10950000,
+          1500000
+        ],
+        "first_span": [
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "first_uuid": "e3492cbd-3540-5a79-95ce-64e11eb292f2",
+        "second_position_iu": [
+          10950000,
+          1500000
+        ],
+        "second_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "uuids": [
+          "8ebff8d6-10cc-5d4e-8ac9-d91e5c115bf0",
+          "e3492cbd-3540-5a79-95ce-64e11eb292f2"
+        ]
+      }
+    ],
+    "disjoint_supported_close_pairs": [],
+    "fabrication_qualified": false,
+    "minimum_unchanged_hole_clearance_mm": 0.25,
+    "other_close_pairs": 0
+  },
+  "original_contacts": [
+    {
+      "added_uuid": "2b9f03c6-a096-58dc-893a-7f97bf9639e7",
+      "layer": "B.Cu",
+      "pad": [
+        "U49",
+        "3"
+      ],
+      "source_group_pads": [
+        [
+          "U49",
+          "3"
+        ]
+      ],
+      "source_uuid": "069bdac9-248a-5563-aecb-a18dfe8e4a93"
+    },
+    {
+      "added_uuid": "6c89d04b-4f87-5302-80da-93398f70fc59",
+      "layer": "B.Cu",
+      "pad": [
+        "J2",
+        "1"
+      ],
+      "source_group_pads": [
+        [
+          "C53",
+          "1"
+        ],
+        [
+          "J2",
+          "1"
+        ],
+        [
+          "SW2",
+          "6"
+        ],
+        [
+          "U41",
+          "2"
+        ],
+        [
+          "U41",
+          "3"
+        ]
+      ],
+      "source_uuid": "2d0059e8-95a7-5164-b795-d1ad806f539c"
+    },
+    {
+      "added_uuid": "8458d51f-3afe-5acc-be0a-f74e999705b8",
+      "layer": "In4.Cu",
+      "pad": null,
+      "source_group_pads": [
+        [
+          "C53",
+          "1"
+        ],
+        [
+          "J2",
+          "1"
+        ],
+        [
+          "SW2",
+          "6"
+        ],
+        [
+          "U41",
+          "2"
+        ],
+        [
+          "U41",
+          "3"
+        ]
+      ],
+      "source_uuid": "99093fec-1c31-58d9-a776-1c9ea3c294de"
+    },
+    {
+      "added_uuid": "df580721-a6c8-5975-94d7-6213a5f40b8f",
+      "layer": "In4.Cu",
+      "pad": null,
+      "source_group_pads": [
+        [
+          "C53",
+          "1"
+        ],
+        [
+          "J2",
+          "1"
+        ],
+        [
+          "SW2",
+          "6"
+        ],
+        [
+          "U41",
+          "2"
+        ],
+        [
+          "U41",
+          "3"
+        ]
+      ],
+      "source_uuid": "99093fec-1c31-58d9-a776-1c9ea3c294de"
+    },
+    {
+      "added_uuid": "e3492cbd-3540-5a79-95ce-64e11eb292f2",
+      "layer": "B.Cu",
+      "pad": [
+        "U50",
+        "6"
+      ],
+      "source_group_pads": [
+        [
+          "U50",
+          "6"
+        ]
+      ],
+      "source_uuid": "8d09d803-350e-5e1b-9ddf-aeb9aec95f94"
+    }
+  ],
+  "pcb_written": false,
+  "plan_sha256": "1eabe1c427263623f1919e8f9b93de4c237a3bb3c97f59d827cdfca95e29c1c2",
+  "refills": [
+    {
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "physical_opens": 9,
+      "prior_groups_preserved": 197,
+      "retained_original_copper": 20245
+    },
+    {
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "physical_opens": 9,
+      "prior_groups_preserved": 197,
+      "retained_original_copper": 20245
+    },
+    {
+      "native_opens": 9,
+      "orphan_copper": 0,
+      "physical_opens": 9,
+      "prior_groups_preserved": 197,
+      "retained_original_copper": 20245
+    }
+  ],
+  "selected": false,
+  "source_copper_ledger_unchanged": true,
+  "source_profiles_unchanged": true,
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "status": "PASS_PARTIAL_RAM_ACCESS_ONLY"
+}
