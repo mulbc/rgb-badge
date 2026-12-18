@@ -220,3 +220,34 @@ at four opens. The two temporary USB track ends are the only
 additional findings before the offset latch access is included.
 The full data connections and the paired electrical review remain
 open.
+
+## Lower-edge feasibility
+
+The selected study outline is 114 × 33 mm. Clearance screening
+on the front-R45 trial reaches its existing lower edge from
+all four data terminals. The B.Cu centres are (32.800, 32.250) mm
+for R46.2, (33.850, 32.250) mm for R45.2,
+(100.350, 32.250) mm for U32.2, and (98.350, 32.250) mm
+for U32.6. These are individual paths. Refill of the first
+R45 approach interrupts a ground branch. The U32.6 approach
+preserves all earlier groups.
+
+Between the edge contacts, existing B.Cu reaches y = 32.400 mm.
+Two 0.20 mm tracks with a 0.20 mm gap, 0.20 mm clearance
+from existing copper, and the 0.50 mm edge clearance require
+a lower edge at y = 33.700 mm or farther. This is a clearance
+envelope for the straight span. It assumes the existing zone
+outlines stay fixed and does not establish a USB reference
+path or verify all four approaches together. Owner approval
+is pending for a separate 114 × 34 mm outline comparison.
+
+Both [U32 edge approaches](../../mechanical/review/usb-u32-lower-edge-access-study.json)
+replay together through three refills at four opens. All existing
+groups and retained original copper survive, with zero orphan
+copper. The first two resistor approaches interrupt the same
+B.Cu ground region near (34.100, 31.400) mm. Reserving that
+region is part of the next approach comparison. Clearance
+checks of the proposed straight spans and four turns find
+no overlap with the existing back copper or with each other.
+The outline and reference path remain subjects for the
+separate comparison.

@@ -158,3 +158,8 @@ provided the verified access inputs for the two links.
 - D+ reaches In4 at (55.000, 8.900) mm on the same board as the
   verified D− escape. Continue both joins to U32. Replay both tips
   with `tools/check-usb-paired-access-study.py --usb-midboard --include-latch`.
+- Both U32 approaches reach the existing lower edge through
+  three refills with all earlier groups intact. Replay with
+  `tools/check-usb-paired-access-study.py --connector-edge --include-latch`.
+  Restore the measured ground interruption on both resistor approaches
+  before combining the four lead ends.

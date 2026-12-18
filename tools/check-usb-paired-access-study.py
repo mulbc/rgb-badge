@@ -16,6 +16,7 @@ STUDY_SHA = '250ede265a1f020ebdfa15f92273bb9a2e348a1be64ec474077e4ac9e3f3ba8b'
 FRONT_STUDY_SHA = '7e24d75d067dbfaa22e787072ee647e2e521efc11030bf999e714ad1e6ef7b2c'
 MIDBOARD_STUDY_SHA = '0e2db7fe14d3dd5560134e94702f6f0e0462d91c26c521db8f8e0c8df7134204'
 DPLUS_MIDBOARD_STUDY_SHA = '2a539d4af151117cbcefc52580a27cfdac8c7e5d759813aa8ab508cafb871065'
+CONNECTOR_EDGE_STUDY_SHA = 'df89093dc2591481767b0e1edd02eb25e8b903d298d0013bac52b478ee248a07'
 
 
 def move_resistors(board, poses, reverse=False):
@@ -80,11 +81,15 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     trial = pcb.LoadBoard(str(parent))
     move_resistors(trial, plan['poses'])
     name = 'usb-front-access' if plan['poses']['R45'].get('front_side') else 'usb-paired-access'
-    track_tips = set(plan.get('midboard_tips', ()))
+    edge_tips = {row['track']: row for row in plan.get('connector_edge_tips', ())}
+    midboard_tips = plan.get('midboard_tips', ())
+    track_tips = set(midboard_tips) | edge_tips.keys()
     if with_captures:
         name += '-captures'
-    if track_tips:
-        name += '-pair-midboard' if len(track_tips) == 2 else '-midboard'
+    if midboard_tips:
+        name += '-pair-midboard' if len(midboard_tips) == 2 else '-midboard'
+    if edge_tips:
+        name += '-connector-edge'
     if latch:
         name += '-with-latch'
     path = parent.with_name(name + '.kicad_pcb')
@@ -116,15 +121,19 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
         net = row['signature'][1]
         if not with_captures and net in optional_nets:
             continue
-        if net in plan['capture_pads'] and row['uuid'] == capture_tips.get(net, row['uuid']):
+        if net in plan['capture_pads'] and row['uuid'] == capture_tips[net]:
             assert row['via_type'] == (None if row['uuid'] in track_tips else 1)
             captures.append((*plan['capture_pads'][net], net, row['uuid']))
         if latch and row['uuid'] == latch['lat_inner_capture']:
             assert row['via_type'] == 1 and net == 'LED_LAT'
             captures.append(('U1', '27', net, row['uuid']))
+        if row['uuid'] in edge_tips:
+            tip = edge_tips[row['uuid']]
+            assert row['via_type'] is None and net == tip['net']
+            captures.append((tip['reference'], tip['pad'], net, row['uuid']))
         add(trial, row)
         added[row['uuid']] = row
-    assert len(captures) == (len(optional_nets) if with_captures else 0)
+    assert len(captures) == (len(optional_nets) + len(edge_tips) if with_captures else 0)
     source.hole_audit(trial, added)
     source.new_copper_clearance(trial, dict(poses=plan['poses'], added_copper=added.values()))
     verify_groups(old, trial, retired.keys(), captures)
@@ -185,14 +194,17 @@ def main():
                         help='Compare the USB study combined with the offset latch access')
     parser.add_argument('--front-r45', action='store_true',
                         help='Replay the alternate access with R45 on the front')
-    parser.add_argument('--dminus-midboard', action='store_true',
+    extent = parser.add_mutually_exclusive_group()
+    extent.add_argument('--dminus-midboard', action='store_true',
                         help='Extend the front-side D− access to the verified midboard endpoint')
-    parser.add_argument('--usb-midboard', action='store_true',
+    extent.add_argument('--usb-midboard', action='store_true',
                         help='Extend both USB data launches to their verified midboard endpoints')
+    extent.add_argument('--connector-edge', action='store_true',
+                        help='Replay both verified U32 approaches to the lower edge')
     args = parser.parse_args()
     project = source.ROOT
     folder = project / 'mechanical/review'
-    if args.front_r45 or args.dminus_midboard or args.usb_midboard:
+    if args.front_r45 or args.dminus_midboard or args.usb_midboard or args.connector_edge:
         study = folder / 'usb-front-r45-access-study.json'
         assert source.sha(study) == FRONT_STUDY_SHA
     else:
@@ -201,6 +213,10 @@ def main():
     plan = json.loads(study.read_text())
     assert not plan['selected'] and not plan['fabrication_release_allowed']
     assert source.sha(folder / 'sclk-four-open-bridge-study.json') == plan['parent_study_sha256']
+    capture_tips = plan.setdefault('capture_tips', {})
+    for net in plan['capture_pads'].keys() - capture_tips.keys():
+        launch, = [row for row in plan['added_copper'] if row['signature'][1] == net]
+        capture_tips[net] = launch['uuid']
     if args.dminus_midboard or args.usb_midboard:
         midboard_path = folder / 'usb-front-dminus-midboard-study.json'
         assert source.sha(midboard_path) == MIDBOARD_STUDY_SHA
@@ -219,6 +235,14 @@ def main():
         plan['added_copper'] += dplus['added_copper']
         plan['midboard_tips'].append(dplus['d_plus_tip'])
         plan['capture_tips']['USB_D+'] = dplus['d_plus_tip']
+    if args.connector_edge:
+        edge_path = folder / 'usb-u32-lower-edge-access-study.json'
+        assert source.sha(edge_path) == CONNECTOR_EDGE_STUDY_SHA
+        edge = json.loads(edge_path.read_text())
+        assert edge['parent_study_sha256'] == FRONT_STUDY_SHA
+        assert not edge['selected'] and not edge['fabrication_release_allowed']
+        plan['added_copper'] += edge['added_copper']
+        plan['connector_edge_tips'] = edge['terminals']
     latch = None
     if args.include_latch:
         latch_path = folder / 'latch-offset-inner-access-study.json'
