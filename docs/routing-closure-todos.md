@@ -150,3 +150,8 @@ provided the verified access inputs for the two links.
   data nets remain open. Replay with
   `tools/check-usb-paired-access-study.py --front-r45 --include-latch`.
   [Front R45 comparison](decisions/0453-usb-coupled-escape-comparison.md)
+- The corrected D− escape reaches B.Cu at (55.000, 18.500) mm
+  on the front R45 trial. Three refills preserve the R95 ground
+  branch and every earlier group. Continue the U32 connection from
+  that actual track tip. Replay with
+  `tools/check-usb-paired-access-study.py --dminus-midboard --include-latch`.

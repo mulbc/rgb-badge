@@ -14,6 +14,7 @@ import routing_heartbeat as source
 CLI = '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
 STUDY_SHA = '250ede265a1f020ebdfa15f92273bb9a2e348a1be64ec474077e4ac9e3f3ba8b'
 FRONT_STUDY_SHA = '7e24d75d067dbfaa22e787072ee647e2e521efc11030bf999e714ad1e6ef7b2c'
+MIDBOARD_STUDY_SHA = '0e2db7fe14d3dd5560134e94702f6f0e0462d91c26c521db8f8e0c8df7134204'
 
 
 def move_resistors(board, poses, reverse=False):
@@ -80,6 +81,8 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     name = 'usb-front-access' if plan['poses']['R45'].get('front_side') else 'usb-paired-access'
     if with_captures:
         name += '-captures'
+    if plan.get('d_minus_tip'):
+        name += '-midboard'
     if latch:
         name += '-with-latch'
     path = parent.with_name(name + '.kicad_pcb')
@@ -112,7 +115,7 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
         if not with_captures and net in optional_nets:
             continue
         if net in plan['capture_pads'] and row['uuid'] == capture_tips.get(net, row['uuid']):
-            assert row['via_type'] == 1
+            assert row['via_type'] == (None if row['uuid'] == plan.get('d_minus_tip') else 1)
             captures.append((*plan['capture_pads'][net], net, row['uuid']))
         if latch and row['uuid'] == latch['lat_inner_capture']:
             assert row['via_type'] == 1 and net == 'LED_LAT'
@@ -132,10 +135,11 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     assert all(new_copper[uid] == old_copper[uid] for uid in old_copper.keys() - retired.keys())
     ledger, findings = drc(path)
     if with_captures:
-        extra_ids = {capture[-1] for capture in captures}
-        extra = [row for row in findings if row['type'] == 'via_dangling' and
-                 len(row['items']) == 1 and row['items'][0]['uuid'] in extra_ids]
-        assert {row['items'][0]['uuid'] for row in extra} == extra_ids
+        expected = {via: 'track_dangling' if via == plan.get('d_minus_tip') else 'via_dangling'
+                    for _, _, _, via in captures}
+        extra = [row for row in findings if len(row['items']) == 1 and
+                 expected.get(row['items'][0]['uuid']) == row['type']]
+        assert {row['items'][0]['uuid'] for row in extra} == expected.keys()
         assert ledger == baseline + Counter(json.dumps(row, sort_keys=True) for row in extra)
     else:
         assert ledger == baseline
@@ -179,10 +183,12 @@ def main():
                         help='Compare the USB study combined with the offset latch access')
     parser.add_argument('--front-r45', action='store_true',
                         help='Replay the alternate access with R45 on the front')
+    parser.add_argument('--dminus-midboard', action='store_true',
+                        help='Extend the front-side D− access to the verified midboard endpoint')
     args = parser.parse_args()
     project = source.ROOT
     folder = project / 'mechanical/review'
-    if args.front_r45:
+    if args.front_r45 or args.dminus_midboard:
         study = folder / 'usb-front-r45-access-study.json'
         assert source.sha(study) == FRONT_STUDY_SHA
     else:
@@ -191,6 +197,15 @@ def main():
     plan = json.loads(study.read_text())
     assert not plan['selected'] and not plan['fabrication_release_allowed']
     assert source.sha(folder / 'sclk-four-open-bridge-study.json') == plan['parent_study_sha256']
+    if args.dminus_midboard:
+        midboard_path = folder / 'usb-front-dminus-midboard-study.json'
+        assert source.sha(midboard_path) == MIDBOARD_STUDY_SHA
+        midboard = json.loads(midboard_path.read_text())
+        assert midboard['parent_study_sha256'] == source.sha(study)
+        assert not midboard['selected'] and not midboard['fabrication_release_allowed']
+        plan['added_copper'] += midboard['added_copper']
+        plan['d_minus_tip'] = midboard['d_minus_tip']
+        plan['capture_tips']['USB_D-'] = midboard['d_minus_tip']
     latch = None
     if args.include_latch:
         latch_path = folder / 'latch-offset-inner-access-study.json'

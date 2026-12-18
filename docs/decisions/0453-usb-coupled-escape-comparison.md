@@ -202,3 +202,13 @@ The exact DRC difference is the two temporary data launches.
 The front [access recipe](../../mechanical/review/usb-front-r45-access-study.json)
 retains the original MCU-side trace tip and leaves both complete
 data routes for the combined comparison.
+
+On that front-side trial, the first D− route to midboard cut
+the APP fill. Reserving its measured supply paths exposed a
+separate In2 interruption that isolated R95.2. The corrected
+[escape](../../mechanical/review/usb-front-dminus-midboard-study.json)
+also reserves the actual R95 ground path. It reaches B.Cu at
+(55.000, 18.500) mm and preserves all earlier groups with four
+opens and zero orphans through three native refills. The D−
+track end and the D+ launch account for the two additional
+findings on this temporary access board.
