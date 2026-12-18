@@ -212,3 +212,11 @@ also reserves the actual R95 ground path. It reaches B.Cu at
 opens and zero orphans through three native refills. The D−
 track end and the D+ launch account for the two additional
 findings on this temporary access board.
+
+The [D+ extension](../../mechanical/review/usb-front-dplus-midboard-study.json)
+reaches (55.000, 8.900) mm on In4 with the D− extension in place.
+Both escapes preserve all earlier groups through three refills
+at four opens. The two temporary USB track ends are the only
+additional findings before the offset latch access is included.
+The full data connections and the paired electrical review remain
+open.

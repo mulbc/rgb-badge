@@ -155,3 +155,6 @@ provided the verified access inputs for the two links.
   branch and every earlier group. Continue the U32 connection from
   that actual track tip. Replay with
   `tools/check-usb-paired-access-study.py --dminus-midboard --include-latch`.
+- D+ reaches In4 at (55.000, 8.900) mm on the same board as the
+  verified D− escape. Continue both joins to U32. Replay both tips
+  with `tools/check-usb-paired-access-study.py --usb-midboard --include-latch`.
