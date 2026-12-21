@@ -171,3 +171,52 @@ first reached position is (82.450, 8.23125) mm. The conditional
 In4 and B.Cu graphs reach the local window boundary. This confirms
 where the available exit is situated. Restoring the original blue
 column path around that exit remains open.
+
+The geometry-only full-span comparison starts at U1.29 and
+targets the existing R5.1, TP6.1 and U3.21 group. With only
+the five blue-column segments excluded from obstacle checking,
+the 0.05 mm forward search exhausts 6,802 states. The reverse
+search reaches its 650,001-state bound. The forward back-copper
+component reaches x = 76.750 mm and the sampled reverse
+component reaches x = 73.700 mm. Neither search joins the
+groups. The board copper remains intact.
+
+The finer geometry inventory reaches x = 76.700 mm on B.Cu.
+The closest sampled through-board site is near (76.925, 5.325)
+mm. It is blocked by `ROW_01_A` on In3.Cu, `COL_08_G` on
+In2.Cu, and `COL_08_B` and `COL_08_R` on In4.Cu. The
+independent LAT inventory identifies the same four items at
+that site.
+
+The additive blue-column detour was also tested using the
+outer endpoints of the five obstructing segments, at
+(77.850, 8.250) and (82.950, 8.150) mm. With the finer-screen
+GCLK landing reserved at (82.450, 8.23125) mm, the forward
+graph exhausts 33,692 states and the reverse search reaches
+425,001. Neither produces a detour between those endpoints.
+
+With the four west-side obstructions also excluded from the
+geometry model, the 0.025 mm local inventories each reach 70
+identical through-board sites. The samples extend from x = 75.400
+to 76.950 mm and y = 4.925 to 5.475 mm. There are 1,098 ordered
+LAT/GCLK site pairs with a centre separation of at least 0.70 mm.
+That checks the clearance between two full 0.50 mm capture pads.
+It leaves the two approach paths, both complete clock connections,
+and restoration of each affected original connection for a
+combined comparison.
+
+The 0.05 mm forward searches that also exclude the four west-side
+obstructions reach all six layers and both hit the 650,001-state
+bound without joining their module groups. The 0.10 mm searches
+exhaust 1,781 LAT and 1,585 GCLK states. Their grids leave both
+signals in the original east-side pocket.
+
+Splitting the search at the sampled via centres (75.400, 5.000)
+mm for LAT and (76.950, 5.400) mm for GCLK gives an individual
+geometry-only approach from U1 to each B.Cu centre. Their copper
+overlaps on B.Cu and In4.Cu, and one drill pair is too close.
+From the corresponding F.Cu centres, the first module-side
+searches each reach the 425,001-state bound. The focused
+inner-layer searches west of the opening exhaust 16,275 states
+for LAT and 16,254 for GCLK without a join. The separated via
+centres therefore do not qualify a paired clock route.

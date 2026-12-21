@@ -188,3 +188,9 @@ provided the verified access inputs for the two links.
   its existing three copper layers and GCLK stays on B.Cu.
   Neither reaches a new signal transition with the existing
   via sizes and clearances.
+- The geometry-only clock comparison identifies a shared
+  west-side through-board opening with enough room for two
+  vias if four more row and column tracks are moved. The
+  individual controller approaches overlap, and the focused
+  module-side searches produced no joins. No copper changed
+  in the routing trial.
