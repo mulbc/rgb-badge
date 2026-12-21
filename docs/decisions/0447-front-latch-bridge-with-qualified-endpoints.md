@@ -132,3 +132,31 @@ retains all 104 inherited findings. The temporary LAT In3 via adds
 one dangling-via finding pending its trace to the module. A
 six-layer search from this capture exhausts 252 states, so the
 complete LAT connection remains open.
+
+At a 0.025 mm grid, allowing a local In1 crossing leaves the same
+985 reachable states. Adding the established 0.50/0.30 mm
+through-hole comparison also exhausts 985 states. An independent
+0.00625 mm local copper and drill scan starts at the two verified
+LAT access vias. It reaches 4,389 sampled positions on B.Cu,
+8,473 on In4.Cu and 1,907 on In3.Cu. None reaches the edge of the
+local window or a new layer transition, including the through-hole
+option. The scan preserves all copper and uses the existing
+0.20 mm conductor and clearance. Its result applies to the sampled
+geometry with the verified SCLK relocation in place.
+
+The same read-only scan finds 726 possible B/In4 capture positions
+blocked only by the original In4 `COL_05_R` segment at y = 9.400 mm
+between x = 78.100 and 85.400 mm. When that exact segment is
+excluded from the geometry inventory, reachable In4 copper meets
+the west boundary of the scan at x = 82.250 mm. One sampled
+transition is at (83.750, 9.175) mm. This identifies a separate
+single-column alternative to the earlier red-and-green comparison
+near (83.705, 9.260) mm. No original copper was removed from the
+trial board.
+
+An additive detour between the original red-column segment endpoints
+around (83.750, 9.175) mm exhausts 113,262 forward and 2,574 reverse
+states. At the northmost single-obstruction landing
+(83.775, 9.14375) mm, an In4-only search exhausts 14,452 states
+and a six-layer reverse search exhausts 2,486. None clears a
+replacement path between the original endpoints.

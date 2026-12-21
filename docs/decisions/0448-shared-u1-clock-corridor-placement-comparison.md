@@ -156,3 +156,18 @@ retained column contacts.
 The same forward comparison at a 0.0125 mm grid exhausts
 132,699 states. It finds no additive route between the same
 retained contacts. The original column copper stays intact.
+
+An independent 0.00625 mm local copper and drill scan on the
+four-open board with the offset LAT access starts on the actual
+U1.29 land. It reaches 2,702 positions on B.Cu, all inside
+x = 82.400–82.9875 mm and y = 8.15625–8.525 mm. None reaches
+a legal adjacent or through-board transition or the edge of the
+local window. The scan keeps the original fanout, conductor
+width, clearance and drill spacing in place.
+
+Excluding only the same five `COL_15_B` conductors in the read-only
+geometry inventory yields 228 B/In4 transition positions. The
+first reached position is (82.450, 8.23125) mm. The conditional
+In4 and B.Cu graphs reach the local window boundary. This confirms
+where the available exit is situated. Restoring the original blue
+column path around that exit remains open.

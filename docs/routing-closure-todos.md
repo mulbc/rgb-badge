@@ -183,3 +183,8 @@ provided the verified access inputs for the two links.
   `tools/check-usb-paired-access-study.py --midboard-connector --include-latch`.
   Use these verified endpoints to check routes that can leave
   the lower band before reaching the existing supply interruptions.
+- Independent 0.00625 mm local scans isolate the two clock
+  access pockets with the original fanout in place. LAT reaches
+  its existing three copper layers and GCLK stays on B.Cu.
+  Neither reaches a new signal transition with the existing
+  via sizes and clearances.
