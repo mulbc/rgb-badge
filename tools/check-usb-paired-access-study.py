@@ -207,6 +207,8 @@ def main():
                         help='Extend the front-side D− access to the verified midboard endpoint')
     extent.add_argument('--usb-midboard', action='store_true',
                         help='Extend both USB data launches to their verified midboard endpoints')
+    extent.add_argument('--midboard-connector', action='store_true',
+                        help='Replay both midboard and both lower-edge connector approaches')
     extent.add_argument('--connector-edge', action='store_true',
                         help='Replay both verified U32 approaches to the lower edge')
     extent.add_argument('--r45-edge', action='store_true',
@@ -216,9 +218,10 @@ def main():
     args = parser.parse_args()
     project = source.ROOT
     folder = project / 'mechanical/review'
+    both_midboard = args.usb_midboard or args.midboard_connector
     resistor_edge = args.r45_edge or args.four_edge
-    connector_edge = args.connector_edge or resistor_edge
-    if args.front_r45 or args.dminus_midboard or args.usb_midboard or connector_edge:
+    connector_edge = args.connector_edge or args.midboard_connector or resistor_edge
+    if args.front_r45 or args.dminus_midboard or both_midboard or connector_edge:
         study = folder / 'usb-front-r45-access-study.json'
         assert source.sha(study) == FRONT_STUDY_SHA
     else:
@@ -231,7 +234,7 @@ def main():
     for net in plan['capture_pads'].keys() - capture_tips.keys():
         launch, = [row for row in plan['added_copper'] if row['signature'][1] == net]
         capture_tips[net] = launch['uuid']
-    if args.dminus_midboard or args.usb_midboard:
+    if args.dminus_midboard or both_midboard:
         midboard_path = folder / 'usb-front-dminus-midboard-study.json'
         assert source.sha(midboard_path) == MIDBOARD_STUDY_SHA
         midboard = json.loads(midboard_path.read_text())
@@ -240,7 +243,7 @@ def main():
         plan['added_copper'] += midboard['added_copper']
         plan['midboard_tips'] = [midboard['d_minus_tip']]
         plan['capture_tips']['USB_D-'] = midboard['d_minus_tip']
-    if args.usb_midboard:
+    if both_midboard:
         dplus_path = folder / 'usb-front-dplus-midboard-study.json'
         assert source.sha(dplus_path) == DPLUS_MIDBOARD_STUDY_SHA
         dplus = json.loads(dplus_path.read_text())

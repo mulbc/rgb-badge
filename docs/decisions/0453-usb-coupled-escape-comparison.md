@@ -312,3 +312,18 @@ and 314,358 in reverse. A wider fixed-outline window from
 y = 21.000 to 32.400 mm, biased toward the front copper, exhausts
 392,566 states for D+ and 351,438 for D− without a join.
 The original supplies remain intact in the four-open trial.
+
+## Midboard-to-connector comparison
+
+The two resistor-side midboard leads coexist with both lower-edge
+U32 leads on the existing outline. The midpoint lead tips are
+(55.000, 8.900) mm on In4.Cu for D+ and (55.000, 18.500) mm
+on B.Cu for D−. The U32 tips remain at (100.350, 32.250) mm
+and (98.350, 32.250) mm respectively, both on B.Cu.
+Three refills preserve all prior groups, retained conductors,
+and original via-face contacts with four matching opens and zero
+orphan copper. The only additional DRC findings are the four USB
+track tips and, when included, the offset latch capture.
+The replay omitting the open access copper retains exactly the
+104 inherited findings. Both variants reverse to the original
+copper, filled zones and board structure.

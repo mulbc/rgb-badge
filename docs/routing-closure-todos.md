@@ -178,3 +178,8 @@ provided the verified access inputs for the two links.
   interrupt the USB supply. Keep both supply paths in the
   clearance comparison and require the original groups to
   survive refill.
+- The two resistor-side midboard leads and both U32 edge leads
+  coexist through three refills. Replay with
+  `tools/check-usb-paired-access-study.py --midboard-connector --include-latch`.
+  Use these verified endpoints to check routes that can leave
+  the lower band before reaching the existing supply interruptions.
