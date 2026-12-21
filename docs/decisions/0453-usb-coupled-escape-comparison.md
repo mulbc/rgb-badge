@@ -344,3 +344,11 @@ for the battery branch. The first D− cuts occur along B.Cu from
 In3.Cu from (72.050, 30.150) to (72.100, 30.200) mm for the
 USB supply, and along In4.Cu from (74.450, 30.950) to
 (74.550, 31.050) mm for the battery branch.
+
+The two rejected routes also overlap each other on In2.Cu,
+In3.Cu and In4.Cu. Separate joins through these corridors
+do not establish a viable pair.
+
+With the new interruption witnesses reserved and the search
+window extended to x = 113.300 mm, the reverse searches exhaust
+258,394 states for D+ and 262,896 for D−. Neither finds a join.
