@@ -313,6 +313,46 @@ y = 21.000 to 32.400 mm, biased toward the front copper, exhausts
 392,566 states for D+ and 351,438 for D− without a join.
 The original supplies remain intact in the four-open trial.
 
+## Length-balanced edge envelope
+
+The four verified approaches contain 54.755 mm of D+ and
+55.927 mm of D− planar track. The original straight edge
+spans would produce respective totals of 124.805 mm and
+110.177 mm. These measurements start at the track terminations
+on the lands and exclude distance through vias, pad propagation
+and the MCU-side routes.
+
+A [projected single return](../../mechanical/review/usb-lower-edge-single-return-envelope.json)
+leaves R45's edge tip at y = 32.250 mm, turns at x = 37.685584 mm,
+and rejoins the long D− span at y = 32.700 mm. D+ stays at
+y = 33.100 mm across the common span. This brings both projected
+lengths to 124.805 mm while maintaining 0.400 mm centre
+separation along the common horizontal section. The two return
+legs have 0.450 mm centre separation. The geometry clears the
+existing back-copper tracks and pads and touches only the four
+intended same-net track tips. It requires the same projected
+minimum lower edge at y = 33.700 mm as the straight trial.
+
+A separate 30-turn serpentine also fits in the 34 mm envelope,
+but its projected centre separation varies from 0.400 to
+1.050 mm. The single-return envelope is the comparison to replay.
+The existing filled zones do not cover the projection of either
+single-return span. There is also no existing In4 ground zone
+within the sampled lower 4 mm across the common span. Plane
+extension, impedance, electrical skew and full through-refill
+preservation remain open. The replay adds no copper and leaves
+the actual outline at 114 × 33 mm.
+
+On the hypothetical 34 mm outline, a projected In4 reference
+rectangle from x = 31.500 to 100.850 mm and y = 32.600 to
+33.500 mm meets the 0.20 mm clearance to existing foreign
+tracks and pads. Moving its upper edge to y = 32.575 mm would
+interfere with four `+BAT_GAUGE_SW` conductors. The rectangle's
+upper edge aligns with the upper copper edge of D− on the
+common span. The D− length return at y = 32.250 mm lies
+outside the rectangle. No ground stitches or filled reference
+extension were added or qualified.
+
 ## Midboard-to-connector comparison
 
 The two resistor-side midboard leads coexist with both lower-edge

@@ -4,6 +4,7 @@
 import argparse
 from collections import Counter
 import json
+import math
 import runpy
 import shutil
 import subprocess
@@ -19,6 +20,7 @@ DPLUS_MIDBOARD_STUDY_SHA = '2a539d4af151117cbcefc52580a27cfdac8c7e5d759813aa8ab5
 CONNECTOR_EDGE_STUDY_SHA = 'df89093dc2591481767b0e1edd02eb25e8b903d298d0013bac52b478ee248a07'
 R45_EDGE_STUDY_SHA = 'd1c4b7ed95562f36ecf84654a6dbf4384b5cfb95c64d514b31e382a956971d56'
 R46_EDGE_STUDY_SHA = '64cad66861bc4d7702caabca309de22635c70da920be43abcd255419ad2643ef'
+EDGE_ENVELOPE_SHA = '498cedbd01716f0597a95d076aea489f9c448957bc01037a76356c0f8ee5bf52'
 
 
 def move_resistors(board, poses, reverse=False):
@@ -76,6 +78,67 @@ def verify_groups(old, trial, retired, captures):
         assert trial.GetConnectivity().GetUnconnectedCount(False) == len(current) - 188 == 4
         source.original_via_faces(trial)
         source.ground_faces(trial)
+
+
+def verify_edge_envelope(board, envelope, captures):
+    """Check projected track geometry without adding copper or changing the outline."""
+    assert all(envelope[key] is False for key in
+               ('selected', 'fabrication_release_allowed', 'outline_changed',
+                'reference_plane_qualified'))
+    width = envelope['track_width_iu']
+    clearance = envelope['clearance_iu']
+    layer = pcb.B_Cu
+    routes = envelope['routes']
+    tips = {net: {uid for _, _, name, uid in captures if name == net} for net in routes}
+    shapes = {}
+    lengths = {}
+    for net, points in routes.items():
+        lengths[net] = sum(math.dist(a, b) for a, b in zip(points, points[1:]))
+        shapes[net] = [pcb.SHAPE_SEGMENT(pcb.VECTOR2I(*a), pcb.VECTOR2I(*b), width)
+                       for a, b in zip(points, points[1:])]
+        assert len(tips[net]) == 2
+        assert not any(pcb.SHAPE.Collide(a, b, clearance - 10)
+                       for i, a in enumerate(shapes[net]) for b in shapes[net][i + 2:])
+    assert not any(pcb.SHAPE.Collide(a, b, clearance - 10)
+                   for a in shapes['USB_D+'] for b in shapes['USB_D-'])
+    lower_edge = max(y for points in routes.values() for _, y in points)
+    assert lower_edge + width // 2 + envelope['edge_clearance_iu'] == envelope['minimum_projected_lower_edge_iu']
+    outline = pcb.SHAPE_POLY_SET()
+    assert board.GetBoardPolygonOutlines(outline, False)
+    assert outline.BBox().GetBottom() == 33000000
+    upper_limit = min(y for points in routes.values() for _, y in points) - width // 2 - clearance
+
+    contacts = {net: set() for net in routes}
+    tracks = list(board.GetTracks())
+    shapes_with_boxes = {}
+    for net, segments in shapes.items():
+        shapes_with_boxes[net] = []
+        for segment in segments:
+            box = segment.BBox()
+            box.Inflate(clearance)
+            shapes_with_boxes[net].append((segment, box))
+    for item in tracks + [pad for fp in board.GetFootprints() for pad in fp.Pads()]:
+        name = item.GetNetname()
+        if type(item) is pcb.PCB_TRACK and name in lengths:
+            lengths[name] += math.dist(tuple(item.GetStart()), tuple(item.GetEnd()))
+        if not item.IsOnLayer(layer) or item.GetBoundingBox().GetBottom() < upper_limit:
+            continue
+        shape = (pcb.SHAPE_CIRCLE(item.GetPosition(), item.GetWidth(layer) // 2)
+                 if isinstance(item, pcb.PCB_VIA) else item.GetEffectiveShape(layer))
+        box = shape.BBox()
+        for net, segments in shapes_with_boxes.items():
+            for segment, expanded in segments:
+                if not expanded.Intersects(box):
+                    continue
+                if name == net:
+                    if pcb.SHAPE.Collide(segment, shape, 0):
+                        contacts[net].add(item.m_Uuid.AsString())
+                else:
+                    assert not pcb.SHAPE.Collide(segment, shape, clearance - 10), (net, name)
+    assert contacts == tips
+    assert abs(lengths['USB_D+'] - lengths['USB_D-']) < 1000
+    print('USB projected single return clears existing track and pad copper '
+          f'with {lengths["USB_D+"] / 1e6:.3f} mm per net in planar copper', flush=True)
 
 
 def verify_variant(parent, plan, baseline, with_captures, latch=None):
@@ -145,6 +208,8 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     source.hole_audit(trial, added)
     source.new_copper_clearance(trial, dict(poses=plan['poses'], added_copper=added.values()))
     verify_groups(old, trial, retired.keys(), captures)
+    if with_captures and plan.get('edge_envelope'):
+        verify_edge_envelope(trial, plan['edge_envelope'], captures)
 
     assert pcb.SaveBoard(str(path), trial)
     assert source.fixed_structure(path) == expected_structure
@@ -283,6 +348,11 @@ def main():
         plan['optional_rows'].extend(row['uuid'] for row in r46['added_copper'])
         plan['resistor_edge_tips'].append(r46['d_plus_tip'])
         plan['capture_tips']['USB_D+'] = r46['d_plus_tip']
+        envelope_path = folder / 'usb-lower-edge-single-return-envelope.json'
+        assert source.sha(envelope_path) == EDGE_ENVELOPE_SHA
+        envelope = json.loads(envelope_path.read_text())
+        assert envelope['parent_study_sha256'] == R46_EDGE_STUDY_SHA
+        plan['edge_envelope'] = envelope
     latch = None
     if args.include_latch:
         latch_path = folder / 'latch-offset-inner-access-study.json'

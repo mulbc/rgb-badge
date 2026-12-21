@@ -178,6 +178,11 @@ provided the verified access inputs for the two links.
   interrupt the USB supply. Keep both supply paths in the
   clearance comparison and require the original groups to
   survive refill.
+- A read-only 33.700 mm edge envelope balances the planar USB
+  lengths at 124.805 mm per net with a single D− return. The
+  replay checks the existing copper and four exact contacts.
+  Plane coverage, electrical skew and refill verification remain
+  open for an outline trial.
 - The two resistor-side midboard leads and both U32 edge leads
   coexist through three refills. Replay with
   `tools/check-usb-paired-access-study.py --midboard-connector --include-latch`.

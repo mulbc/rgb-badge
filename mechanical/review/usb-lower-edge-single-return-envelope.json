@@ -1,0 +1,27 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "parent_study_sha256": "64cad66861bc4d7702caabca309de22635c70da920be43abcd255419ad2643ef",
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "outline_changed": false,
+  "reference_plane_qualified": false,
+  "minimum_projected_lower_edge_iu": 33700000,
+  "track_width_iu": 200000,
+  "clearance_iu": 200000,
+  "edge_clearance_iu": 500000,
+  "routes": {
+    "USB_D+": [
+      [32000000, 32250000],
+      [32000000, 33100000],
+      [100350000, 33100000],
+      [100350000, 32250000]
+    ],
+    "USB_D-": [
+      [45000000, 32250000],
+      [37685584, 32250000],
+      [37685584, 32700000],
+      [98350000, 32700000],
+      [98350000, 32250000]
+    ]
+  }
+}
