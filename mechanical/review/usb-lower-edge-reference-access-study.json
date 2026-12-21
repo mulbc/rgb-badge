@@ -1,0 +1,168 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "parent_envelope_sha256": "498cedbd01716f0597a95d076aea489f9c448957bc01037a76356c0f8ee5bf52",
+  "four_edge_trial_sha256": "2ee1402168793567933858b5357a77bbce87c882b4e4c6b13279aca089a2fe4b",
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "reference_strip_added": false,
+  "outline_changed": false,
+  "reference_layer": "In4.Cu",
+  "hypothetical_reference_rectangles_iu": [
+    [
+      31500000,
+      32600000,
+      100850000,
+      33500000
+    ],
+    [
+      37400000,
+      32150000,
+      45300000,
+      33500000
+    ],
+    [
+      31700000,
+      32150000,
+      32300000,
+      33500000
+    ],
+    [
+      98050000,
+      32150000,
+      98650000,
+      33500000
+    ],
+    [
+      100050000,
+      32150000,
+      100650000,
+      33500000
+    ]
+  ],
+  "representative_core_and_outer_sites_iu": [
+    [
+      [
+        32000000,
+        31750000
+      ],
+      [
+        32000000,
+        32750000
+      ]
+    ],
+    [
+      [
+        50000000,
+        31750000
+      ],
+      [
+        50000000,
+        32750000
+      ]
+    ],
+    [
+      [
+        57750000,
+        31550000
+      ],
+      [
+        57750000,
+        32750000
+      ]
+    ],
+    [
+      [
+        90000000,
+        31750000
+      ],
+      [
+        90000000,
+        32750000
+      ]
+    ],
+    [
+      [
+        100000000,
+        31750000
+      ],
+      [
+        100000000,
+        32750000
+      ]
+    ],
+    [
+      [
+        82500000,
+        31700000
+      ],
+      [
+        70950000,
+        32750000
+      ]
+    ]
+  ],
+  "middle_lead_planar_mm": 11.984924,
+  "verified_refills_without_reference_strip_or_usb_spans": [
+    {
+      "native": 4,
+      "physical": 4,
+      "cuts": [],
+      "orphan_count": 0,
+      "new_bonds_attached": 35,
+      "supply_and_ground_faces_present": true
+    },
+    {
+      "native": 4,
+      "physical": 4,
+      "cuts": [],
+      "orphan_count": 0,
+      "new_bonds_attached": 35,
+      "supply_and_ground_faces_present": true
+    },
+    {
+      "native": 4,
+      "physical": 4,
+      "cuts": [],
+      "orphan_count": 0,
+      "new_bonds_attached": 35,
+      "supply_and_ground_faces_present": true
+    }
+  ],
+  "ground_bond_copper": [
+    {"uuid": "96616814-d9a5-5d94-adb2-3a34cd641b82", "signature": ["via", "GND", 32000000, 31750000, "In2.Cu", "In3.Cu", 500000, 300000], "via_type": 3},
+    {"uuid": "c6c3cda4-eb9c-5cc2-807f-5515206b7bbe", "signature": ["via", "GND", 32000000, 32750000, "In3.Cu", "In4.Cu", 300000, 100000], "via_type": 1},
+    {"uuid": "8add7d21-22d4-5d70-b9ca-5b8c8f6b0ee9", "signature": ["track", "GND", 32000000, 31750000, 32000000, 32750000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "6552280e-c095-590c-900b-dfe579eec46d", "signature": ["via", "GND", 50000000, 31750000, "In2.Cu", "In3.Cu", 500000, 300000], "via_type": 3},
+    {"uuid": "b37f3ae0-22d8-5afd-b3db-b8d8e9ea826c", "signature": ["via", "GND", 50000000, 32750000, "In3.Cu", "In4.Cu", 300000, 100000], "via_type": 1},
+    {"uuid": "ba8a2464-0aad-52ce-9c73-6fb3f68a7b0f", "signature": ["track", "GND", 50000000, 31750000, 50000000, 32750000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "e9d3d871-ae13-5167-8b3d-7a73ad4fd372", "signature": ["via", "GND", 57750000, 31550000, "In2.Cu", "In3.Cu", 500000, 300000], "via_type": 3},
+    {"uuid": "ddc4043e-0f68-5a89-9f19-946ff544f3b8", "signature": ["via", "GND", 57750000, 32750000, "In3.Cu", "In4.Cu", 300000, 100000], "via_type": 1},
+    {"uuid": "d5ca4098-8817-5b34-b8fc-acd1d3a81031", "signature": ["track", "GND", 57750000, 31550000, 57750000, 32750000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "f434f96e-eba5-53db-a84b-9e05e91c108f", "signature": ["via", "GND", 90000000, 31750000, "In2.Cu", "In3.Cu", 500000, 300000], "via_type": 3},
+    {"uuid": "2a4d66a1-2217-5d5c-a3be-13b31b096a4c", "signature": ["via", "GND", 90000000, 32750000, "In3.Cu", "In4.Cu", 300000, 100000], "via_type": 1},
+    {"uuid": "5a5128d0-25d4-5846-8916-c830b1c3974b", "signature": ["track", "GND", 90000000, 31750000, 90000000, 32750000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "4e57daba-64e2-54c5-8e31-e6a582472a88", "signature": ["via", "GND", 100000000, 31750000, "In2.Cu", "In3.Cu", 500000, 300000], "via_type": 3},
+    {"uuid": "de2136d7-6267-5027-b335-bfe97324dc13", "signature": ["via", "GND", 100000000, 32750000, "In3.Cu", "In4.Cu", 300000, 100000], "via_type": 1},
+    {"uuid": "4cfbc0e5-959a-5672-ac4f-c664d34a7b57", "signature": ["track", "GND", 100000000, 31750000, 100000000, 32750000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "35dca9b1-9d16-5d31-acde-3cdd30ea06b1", "signature": ["via", "GND", 82500000, 31700000, "In2.Cu", "In3.Cu", 500000, 300000], "via_type": 3},
+    {"uuid": "7ee365fe-d023-51f9-914c-51ee7d7d8eaa", "signature": ["via", "GND", 70950000, 32750000, "In3.Cu", "In4.Cu", 300000, 100000], "via_type": 1},
+    {"uuid": "ddc181a1-81ae-5c60-97ba-a70b80a687a2", "signature": ["track", "GND", 82500000, 31700000, 82100000, 31700000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "554c5b49-f862-5f76-8343-507f5dbfc362", "signature": ["track", "GND", 82100000, 31700000, 81800000, 32000000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "d98bb3dd-54c7-50ef-bdf5-e57f16012c5c", "signature": ["track", "GND", 81800000, 32000000, 81750000, 32000000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "0826b89e-9be2-58b0-9939-29d9c8899862", "signature": ["track", "GND", 81750000, 32000000, 81700000, 32050000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "67fec01d-b5d4-54b7-b8e7-e60b5b4f4190", "signature": ["track", "GND", 81700000, 32050000, 81650000, 32050000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "7cfecf57-5612-5dc2-9631-72fafea57991", "signature": ["track", "GND", 81650000, 32050000, 81600000, 32100000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "69feb011-1de9-5ae8-b6b9-29a6450a59a6", "signature": ["track", "GND", 81600000, 32100000, 80050000, 32100000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "7d781ddb-96cd-50d6-ba5a-b942401a49e6", "signature": ["track", "GND", 80050000, 32100000, 80000000, 32150000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "00d9f945-02dc-53ed-aa24-b6904569e072", "signature": ["track", "GND", 80000000, 32150000, 79550000, 32150000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "abf7f63b-6750-5d21-97a0-9b7f0470e0e6", "signature": ["track", "GND", 79550000, 32150000, 79500000, 32200000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "0f721673-7b49-5bdf-88e9-da1bb5271f5a", "signature": ["track", "GND", 79500000, 32200000, 79100000, 32200000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "a8aad2ec-eeb7-5c90-9047-f71cc585d8a8", "signature": ["track", "GND", 79100000, 32200000, 79050000, 32250000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "c0ef194a-fbc1-5a52-bae7-7457da9e8ed2", "signature": ["track", "GND", 79050000, 32250000, 78650000, 32250000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "6ae6e9b6-313c-54ec-ac99-2865db523ad4", "signature": ["track", "GND", 78650000, 32250000, 78600000, 32300000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "fbfe4ac8-3fa5-5cec-90e5-6b86965e2b07", "signature": ["track", "GND", 78600000, 32300000, 78400000, 32300000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "c7a06c93-403d-57e5-93d3-591145b7243c", "signature": ["track", "GND", 78400000, 32300000, 78000000, 32700000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "2ff8fc67-1af1-5a6d-8665-ad530022aecb", "signature": ["track", "GND", 78000000, 32700000, 71000000, 32700000, "In3.Cu", 200000], "via_type": null},
+    {"uuid": "c749389b-afbe-5f1c-b1ce-854047f237bf", "signature": ["track", "GND", 71000000, 32700000, 70950000, 32750000, "In3.Cu", 200000], "via_type": null}
+  ]
+}

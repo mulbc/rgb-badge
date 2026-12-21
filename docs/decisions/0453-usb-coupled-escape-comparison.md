@@ -353,6 +353,37 @@ common span. The D− length return at y = 32.250 mm lies
 outside the rectangle. No ground stitches or filled reference
 extension were added or qualified.
 
+## Reference access comparison
+
+The four local extensions recorded in the
+[reference access study](../../mechanical/review/usb-lower-edge-reference-access-study.json)
+clear existing In4 tracks and pads at an upper edge of y = 32.150 mm.
+Together with the main rectangle, they cover the projected
+centreline from each verified USB tip, including the D− return.
+The rectangles are geometry for the proposed outline.
+
+Of 39 sampled direct bonds from the live In4 ground group,
+16 clear track and pad copper. All are near the west end.
+The offset In2/In3/In4 scan finds 159 ground-bond candidates,
+with no direct candidate between x = 57.750 and 82.250 mm.
+The lateral In3 scan reaches that span from the ends of the
+existing In2 ground fill. Its representative midspan bond
+uses an 11.985 mm In3 lead from (82.500, 31.700) mm to
+(70.950, 32.750) mm. The sampled B/In4 route from the current
+back-copper ground fill produces no bond in that middle span.
+
+Seven representative bonds pass the copper and hole screen
+together. Refill reveals a protected-battery interruption at
+the direct west bond from (34.550, 31.400) mm to
+(34.550, 32.625) mm on In4. That bond alone disconnects three
+original battery pads and nine conductors. Omitting it leaves
+six offset bonds, with all 35 new copper items attached to
+ground and four native and independently counted opens through
+three refills. All original groups and conductors survive,
+with zero orphan copper. These refills use the 33 mm outline
+and only the bond copper. The reference fill, new USB spans
+and enlarged-outline DRC remain unverified.
+
 ## Midboard-to-connector comparison
 
 The two resistor-side midboard leads coexist with both lower-edge
