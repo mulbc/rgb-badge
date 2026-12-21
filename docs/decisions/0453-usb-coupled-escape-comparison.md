@@ -307,6 +307,8 @@ still loses that branch and divides the USB supply, leaving five
 opens by both counts.
 
 With the measured battery and USB supply paths reserved together,
-the reverse lower-band search exhausts 314,358 states without a
-D+ join. The original supplies remain intact in the four-open
-trial.
+the lower-band D+ searches exhaust 309,277 states forward
+and 314,358 in reverse. A wider fixed-outline window from
+y = 21.000 to 32.400 mm, biased toward the front copper, exhausts
+392,566 states for D+ and 351,438 for D− without a join.
+The original supplies remain intact in the four-open trial.
