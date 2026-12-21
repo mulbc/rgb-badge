@@ -152,3 +152,7 @@ same GCLK capture at (82.450, 8.230) mm. The forward graph exhausts
 33,692 states. The reverse search reaches its 425,001-state
 bound. Neither finds a replacement connection through the
 retained column contacts.
+
+The same forward comparison at a 0.0125 mm grid exhausts
+132,699 states. It finds no additive route between the same
+retained contacts. The original column copper stays intact.

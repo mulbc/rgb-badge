@@ -173,3 +173,8 @@ provided the verified access inputs for the two links.
   Continue the clearance and paired electrical comparison from
   these actual endpoints. The straight spans need 0.70 mm more
   board depth, and their planar lengths differ by 15.80 mm.
+- The fixed-outline D+ detours can connect the data pads, but
+  refill interrupts the protected-battery branch. Several also
+  interrupt the USB supply. Keep both supply paths in the
+  clearance comparison and require the original groups to
+  survive refill.

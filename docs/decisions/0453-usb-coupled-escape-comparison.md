@@ -286,3 +286,27 @@ outline for a 0.20 mm trace. The two proposed spans themselves
 have a 15.80 mm difference in planar centreline length, including
 their turns. Plane continuity and end-to-end mismatch still
 require review before the geometry can support selection.
+
+A separate 0.05 mm lower-band search on the 114 × 33 mm board
+finds D+ paths from both directions with the measured four
+endpoints in place. Both interrupt the original battery connection
+from J2.1 to C53.1 and U41.2/U41.3. Prefix refills locate the
+first interruption on the In4.Cu span from (32.950, 32.200) to
+(38.950, 32.200) mm. Reserving that local copper moves the first
+interruption to the separate In4.Cu approach between
+(71.950, 31.400) and (72.500, 30.850) mm. The route found with
+both local reservations still interrupts the battery group and
+also divides the original USB supply on In3.Cu between
+(71.850, 30.300) and (73.900, 30.300) mm. No such route entered
+the verified four-open trial.
+
+Independent replay confirms that the first detours connect D+ but
+lose three original battery pads and nine conductors, leaving four
+opens. The detour around the continuous measured battery witness
+still loses that branch and divides the USB supply, leaving five
+opens by both counts.
+
+With the measured battery and USB supply paths reserved together,
+the reverse lower-band search exhausts 314,358 states without a
+D+ join. The original supplies remain intact in the four-open
+trial.
