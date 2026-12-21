@@ -327,3 +327,20 @@ track tips and, when included, the offset latch capture.
 The replay omitting the open access copper retains exactly the
 104 inherited findings. Both variants reverse to the original
 copper, filled zones and board structure.
+
+The forward hybrid searches with the measured supply reservations
+each reach the 425,001-state bound. In reverse, with the continuous
+battery witness reserved, both nets find geometric joins.
+Independent refill gives five opens for D+ after the original USB
+and battery groups split. D− also breaks ground, gives seven
+native and six independently counted opens, and leaves three
+orphan conductors. Both routes are rejected.
+
+Prefix refills locate the first D+ cuts on In3.Cu from
+(68.500, 30.100) to (69.500, 31.100) mm for the USB supply
+and on In4.Cu from (74.400, 30.950) to (74.850, 31.400) mm
+for the battery branch. The first D− cuts occur along B.Cu from
+(56.450, 20.100) to (58.350, 22.000) mm for ground, along
+In3.Cu from (72.050, 30.150) to (72.100, 30.200) mm for the
+USB supply, and along In4.Cu from (74.450, 30.950) to
+(74.550, 31.050) mm for the battery branch.
