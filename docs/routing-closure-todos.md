@@ -166,4 +166,10 @@ provided the verified access inputs for the two links.
 - The R45 lead now reaches the lower edge with both original
   ground paths restored. Replay it alongside both U32 leads with
   `tools/check-usb-paired-access-study.py --r45-edge --include-latch`.
-  The fourth edge lead still has to preserve the APP supply.
+- All four USB leads reach the lower edge with the original APP
+  supply restored. The combined replay preserves the original pad
+  groups through three refills, with four opens and zero orphans.
+  Replay with `tools/check-usb-paired-access-study.py --four-edge --include-latch`.
+  Continue the clearance and paired electrical comparison from
+  these actual endpoints. The straight spans need 0.70 mm more
+  board depth, and their planar lengths differ by 15.80 mm.

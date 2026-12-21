@@ -261,3 +261,28 @@ and zero orphan copper through three refills. The two unused
 provisional R45 launch vias are omitted from this comparison.
 The three USB edge track tips and the temporary R46 capture
 are its only additional findings.
+
+The [R46 edge approach](../../mechanical/review/usb-r46-lower-edge-access-study.json)
+reaches (32.000, 32.250) mm on B.Cu. An additive APP return
+restores the original supply group interrupted by the first R46
+route. The existing R46 launch via is required to connect that
+approach to its pad. With all four approaches and the offset
+latch capture in place, three refills preserve all 192 original
+pad groups, all retained original copper and both via-face
+inventories. Native and independent counts agree at four opens,
+with zero orphan copper. The exact 104 inherited DRC findings
+are joined by four USB track-tip findings and one latch via-face
+finding. The variant with the temporary access copper omitted
+has exactly the 104 inherited findings. Both variants reverse
+to the original copper and filled zones.
+
+At the verified endpoint coordinates, the proposed straight back
+copper spans at y = 32.700 mm and y = 33.100 mm and their four
+turns clear existing track and pad copper and each other. A
+separate straight-span scan on all six layers found obstructions
+for both nets at every 0.025 mm sample from y = 31.500 mm to
+y = 32.400 mm, the largest legal centre coordinate on this
+outline for a 0.20 mm trace. The two proposed spans themselves
+have a 15.80 mm difference in planar centreline length, including
+their turns. Plane continuity and end-to-end mismatch still
+require review before the geometry can support selection.

@@ -18,6 +18,7 @@ MIDBOARD_STUDY_SHA = '0e2db7fe14d3dd5560134e94702f6f0e0462d91c26c521db8f8e0c8df7
 DPLUS_MIDBOARD_STUDY_SHA = '2a539d4af151117cbcefc52580a27cfdac8c7e5d759813aa8ab508cafb871065'
 CONNECTOR_EDGE_STUDY_SHA = 'df89093dc2591481767b0e1edd02eb25e8b903d298d0013bac52b478ee248a07'
 R45_EDGE_STUDY_SHA = 'd1c4b7ed95562f36ecf84654a6dbf4384b5cfb95c64d514b31e382a956971d56'
+R46_EDGE_STUDY_SHA = '64cad66861bc4d7702caabca309de22635c70da920be43abcd255419ad2643ef'
 
 
 def move_resistors(board, poses, reverse=False):
@@ -85,15 +86,16 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     edge_tips = {row['track']: row for row in plan.get('connector_edge_tips', ())}
     midboard_tips = plan.get('midboard_tips', ())
     track_tips = set(midboard_tips) | edge_tips.keys()
-    if plan.get('r45_edge_tip'):
-        track_tips.add(plan['r45_edge_tip'])
+    track_tips.update(plan.get('resistor_edge_tips', ()))
     if with_captures:
         name += '-captures'
     if midboard_tips:
         name += '-pair-midboard' if len(midboard_tips) == 2 else '-midboard'
     if edge_tips:
         name += '-connector-edge'
-    if plan.get('r45_edge_tip'):
+    if len(plan.get('resistor_edge_tips', ())) == 2:
+        name += '-four-edge'
+    elif plan.get('resistor_edge_tips'):
         name += '-r45-edge'
     if latch:
         name += '-with-latch'
@@ -209,10 +211,14 @@ def main():
                         help='Replay both verified U32 approaches to the lower edge')
     extent.add_argument('--r45-edge', action='store_true',
                         help='Replay the verified R45 and U32 approaches to the lower edge')
+    extent.add_argument('--four-edge', action='store_true',
+                        help='Replay all four USB approaches to the lower edge')
     args = parser.parse_args()
     project = source.ROOT
     folder = project / 'mechanical/review'
-    if args.front_r45 or args.dminus_midboard or args.usb_midboard or args.connector_edge or args.r45_edge:
+    resistor_edge = args.r45_edge or args.four_edge
+    connector_edge = args.connector_edge or resistor_edge
+    if args.front_r45 or args.dminus_midboard or args.usb_midboard or connector_edge:
         study = folder / 'usb-front-r45-access-study.json'
         assert source.sha(study) == FRONT_STUDY_SHA
     else:
@@ -243,7 +249,7 @@ def main():
         plan['added_copper'] += dplus['added_copper']
         plan['midboard_tips'].append(dplus['d_plus_tip'])
         plan['capture_tips']['USB_D+'] = dplus['d_plus_tip']
-    if args.connector_edge or args.r45_edge:
+    if connector_edge:
         edge_path = folder / 'usb-u32-lower-edge-access-study.json'
         assert source.sha(edge_path) == CONNECTOR_EDGE_STUDY_SHA
         edge = json.loads(edge_path.read_text())
@@ -251,7 +257,7 @@ def main():
         assert not edge['selected'] and not edge['fabrication_release_allowed']
         plan['added_copper'] += edge['added_copper']
         plan['connector_edge_tips'] = edge['terminals']
-    if args.r45_edge:
+    if resistor_edge:
         r45_path = folder / 'usb-r45-lower-edge-access-study.json'
         assert source.sha(r45_path) == R45_EDGE_STUDY_SHA
         r45 = json.loads(r45_path.read_text())
@@ -262,8 +268,18 @@ def main():
         plan['added_copper'] = [row for row in plan['added_copper'] if row['uuid'] not in superseded]
         plan['added_copper'] += r45['added_copper']
         plan['optional_rows'] = [row['uuid'] for row in r45['added_copper']]
-        plan['r45_edge_tip'] = r45['d_minus_tip']
+        plan['resistor_edge_tips'] = [r45['d_minus_tip']]
         plan['capture_tips']['USB_D-'] = r45['d_minus_tip']
+    if args.four_edge:
+        r46_path = folder / 'usb-r46-lower-edge-access-study.json'
+        assert source.sha(r46_path) == R46_EDGE_STUDY_SHA
+        r46 = json.loads(r46_path.read_text())
+        assert r46['parent_study_sha256'] == R45_EDGE_STUDY_SHA
+        assert not r46['selected'] and not r46['fabrication_release_allowed']
+        plan['added_copper'] += r46['added_copper']
+        plan['optional_rows'].extend(row['uuid'] for row in r46['added_copper'])
+        plan['resistor_edge_tips'].append(r46['d_plus_tip'])
+        plan['capture_tips']['USB_D+'] = r46['d_plus_tip']
     latch = None
     if args.include_latch:
         latch_path = folder / 'latch-offset-inner-access-study.json'
