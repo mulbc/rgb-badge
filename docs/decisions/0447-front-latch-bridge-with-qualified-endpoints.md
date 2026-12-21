@@ -160,3 +160,20 @@ states. At the northmost single-obstruction landing
 (83.775, 9.14375) mm, an In4-only search exhausts 14,452 states
 and a six-layer reverse search exhausts 2,486. None clears a
 replacement path between the original endpoints.
+
+A full-span geometry-only search excludes that same red-column
+segment and includes the verified module-side access. The 0.05 mm
+search exhausts 7,650 states without reaching the module.
+The finer 0.025 mm local inventory reaches x = 76.700 mm on B.Cu
+and x = 77.475 mm on In3.Cu. The nearest sampled In3/In2
+transition west of x = 80 mm is blocked by `COL_10_G` and
+`COL_12_B` near (78.675, 8.800) mm. One B/In4 transition
+near (79.150, 8.700) mm is blocked only by a proposed SCLK
+segment. Both results are geometric dependencies without a
+trial-board change.
+
+Excluding that proposed SCLK segment as well increases the
+full-span search from 7,650 to 8,708 states. It adds reachable
+positions on In4.Cu within the same extent and still cannot reach
+the module. Moving those two segments alone has no verified
+end-to-end route.
