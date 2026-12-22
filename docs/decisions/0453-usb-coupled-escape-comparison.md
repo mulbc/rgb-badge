@@ -436,6 +436,34 @@ width filter. These results keep the original projected rectangles
 as the larger-outline trial input and flag the R46 fill for
 inspection during native refill.
 
+### Native fill clipped to the present outline
+
+KiCad 10.0.6 fills the projected reference patches in memory
+on the 33 mm outline, with the six ground bonds present. The
+existing edge clearance clips the fill at y = 32.4995 mm.
+The four clipped polygons have no direct contact to the live
+ground copper. The proposed long USB spans lie outside this
+refill comparison.
+
+With the reference at priority 11 and the original battery
+zone at priority 10, the nominal 0.200 mm clearance preserves
+all original groups through three refills. The 0.205 mm
+sample also preserves them, and the 0.210 mm sample cuts the
+protected-battery branch. The R46 patch alone reproduces the
+cut at 0.210 mm. Leaving out only that patch preserves the
+branch through the sampled 0.250 mm clearance.
+
+With the battery zone's priority held at 10, an In4 reference
+at priority 9 preserves all original groups at 0.200, 0.225
+and 0.250 mm. At 0.225 mm the clipped fill covers all sampled
+USB track centreline within the reachable part of the current
+outline and preserves all original groups through three tracked
+refills. Coverage falls from 7.814 mm to 5.892 mm on D− at
+0.250 mm. The lower priority is the starting configuration
+for the projected reference in the separate outline trial.
+The native stress check applies no change to the accepted
+zone priorities or clearance rules.
+
 ## Midboard-to-connector comparison
 
 The two resistor-side midboard leads coexist with both lower-edge

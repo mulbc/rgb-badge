@@ -200,6 +200,46 @@ def verify_reference_access(path, plan, captures, add):
     print('USB projected reference: six candidate bonds attached to live ground, '
           'four opens and all original copper preserved through three in-memory refills', flush=True)
 
+    battery_zone, = [zone for zone in trial.Zones()
+                     if zone.GetLayer() == layer and zone.GetNetname() == '+BAT_PROTECTED_DRAFT']
+    priority = battery_zone.GetAssignedPriority() - 1
+    assert priority >= 0
+    projected_zone = pcb.ZONE(trial)
+    projected_zone.SetLayer(layer)
+    projected_zone.SetNet(trial.FindNet('GND'))
+    projected_zone.SetAssignedPriority(priority)
+    projected_zone.SetPadConnection(pcb.ZONE_CONNECTION_FULL)
+    projected_zone.SetLocalClearance(clearance + 25000)
+    projected_zone.SetMinThickness(battery_zone.GetMinThickness())
+    projected_zone.SetIslandRemovalMode(pcb.ISLAND_REMOVAL_MODE_ALWAYS)
+    for left, top, right, bottom in rectangles:
+        part = pcb.SHAPE_POLY_SET()
+        part.NewOutline()
+        for x, y in ((left, top), (right, top), (right, bottom), (left, bottom)):
+            part.Append(x, y)
+        projected_zone.Outline().BooleanAdd(part)
+    trial.Add(projected_zone)
+    verify_groups(old, trial, set(), captures + ground_contacts,
+                  expected_original_copper=len(list(old.GetTracks())))
+
+    # Only sample the part that can fill on the existing outline.
+    # This is a native stress comparison, not a reference-plane acceptance check.
+    fill = projected_zone.GetFilledPolysList(layer)
+    outline = pcb.SHAPE_POLY_SET()
+    assert trial.GetBoardPolygonOutlines(outline, False)
+    assert outline.BBox().GetBottom() == 33000000
+    limit = fill.BBox().GetBottom()
+    assert 32250000 < limit <= 33000000 - envelope['edge_clearance_iu']
+    for points in envelope['routes'].values():
+        for a, b in zip(points, points[1:]):
+            count = max(1, math.ceil(math.dist(a, b) / 25000))
+            for i in range(count):
+                x, y = (round(start + (end - start) * (i + 0.5) / count) for start, end in zip(a, b))
+                if y <= limit:
+                    assert fill.Contains(pcb.VECTOR2I(x, y)), (x, y)
+    print('USB clipped reference stress: lower-priority fill preserves the original '
+          'groups at 0.225 mm through three in-memory refills', flush=True)
+
 
 def verify_variant(parent, plan, baseline, with_captures, latch=None):
     old = pcb.LoadBoard(str(parent))
@@ -330,7 +370,7 @@ def main():
     parser.add_argument('--front-r45', action='store_true',
                         help='Replay the alternate access with R45 on the front')
     parser.add_argument('--reference-access', action='store_true',
-                        help='Check the six USB reference bonds in memory with --four-edge')
+                        help='Check the USB reference bonds and clipped fill in memory with --four-edge')
     extent = parser.add_mutually_exclusive_group()
     extent.add_argument('--dminus-midboard', action='store_true',
                         help='Extend the front-side D− access to the verified midboard endpoint')

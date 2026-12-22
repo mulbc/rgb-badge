@@ -193,6 +193,13 @@ provided the verified access inputs for the two links.
   0.20 mm clearance. With the existing zone-width floor included
   in the geometry model, the cutoff falls between 0.210 and
   0.215 mm. Check the actual fill around R46 before any selection.
+- KiCad's current-outline clipped refill confirms that the R46
+  patch cuts the battery branch from 0.210 mm when its priority
+  exceeds the original battery zone. Placing the reference at
+  lower priority preserves that branch and the sampled
+  centreline coverage at 0.225 mm. Full strip continuity,
+  impedance and the final USB joins still need the enlarged
+  outline.
 - The two resistor-side midboard leads and both U32 edge leads
   coexist through three refills. Replay with
   `tools/check-usb-paired-access-study.py --midboard-connector --include-latch`.
