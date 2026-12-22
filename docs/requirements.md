@@ -2105,3 +2105,13 @@ the proposed In4 reference must be compared together against
 every original pad group, retained conductor and inherited DRC
 finding before selection. The controlled-stack, electrical,
 enclosure-fit and independent Gate A requirements remain in force.
+
+The [latch corridor geometry comparison](decisions/0447-front-latch-bridge-with-qualified-endpoints.md)
+may exclude the one recorded `CHARGER_EN2` interval from a read-only
+clearance search. Every actual charger-control contact and the
+existing fail-safe and charge settings remain required for a
+candidate. A conditional LAT path by itself cannot qualify as a join.
+The [GCLK corridor geometry comparison](decisions/0448-shared-u1-clock-corridor-placement-comparison.md#clock-access-on-the-separate-two-open-trial)
+may similarly exclude only the adjacent documented diagonal
+from the read-only clearance search, under the same physical
+restoration and electrical requirements.

@@ -225,3 +225,50 @@ The 0.00625 mm GCLK scan on the two-open 114 × 34 mm input
 repeats the 2,702 reachable B.Cu sites with no legal adjacent
 or through-board transition. The enlarged lower edge does not
 remove the local U1.29 obstructions.
+
+## Clock access on the separate two-open trial
+
+Compare the exact five `COL_15_B` obstructions again in a
+disposable copy of the 114 × 34 mm two-open study, with the
+recorded GCLK B/In4 landing reserved. Only the five named
+obstructions may be omitted in this comparison. Search from
+both actual separated pad groups and seek to restore their
+entire original topology together. Preserve the selected
+outline, existing U1 pose, all other copper, the two USB
+joins, the clock pad assignments, and the original electrical
+limits. Keep results unselected unless both the original
+column group and GCLK can be fully qualified.
+
+Both ends of the 228-site landing pocket attach directly to
+U1.29 after the same five temporary omissions. The tested
+lands are (82.450, 8.23125) and (82.60625, 8.44375) mm.
+The actual separated `COL_15_B` groups each give three initial
+opens, with the USB joins intact. The 0.05 mm forward searches
+reach 550,001 states at both lands, and the reverse searches
+exhaust 124,787 and 124,814 respectively. Keeping the long
+blue tail to x = 82.175 mm at the southern landing leaves the
+short local bypass open after 136,009 forward and 28,771
+reverse states.
+
+A geometry screen using a 0.25 mm B/In4 capture and the same
+0.10 mm drill gives the same reachable copper for both clock
+nets. The screen leaves all rules and the fabricated-stack
+requirements untouched.
+
+On the three-column latch detour trial, a read-only 0.025 mm
+GCLK frontier comparison reaches 178 original B.Cu sites.
+Excluding only the adjacent diagonal B.Cu `CHARGER_EN2`
+segment `1bb5ddf2-0998-45bf-8056-af1ed1a08034` from
+(82.025, 8.500) to (83.375, 9.850) mm expands that pocket to
+21,436 sites and reaches B.Cu, In4.Cu and In3.Cu. Unlike the five
+blue-column exclusions, this comparison needs no column removal
+around U1.29. Check the complete GCLK span with only that
+diagonal excluded from the geometry model. The charger trace,
+charge settings and fail-safe behavior are required in every
+actual PCB candidate.
+
+The full 0.05 mm GCLK search with that diagonal excluded
+exhausts 5,506 states. It reaches neither the existing module
+group nor F.Cu. The two separate charger exclusions therefore
+show a shared routing obstacle without establishing either
+complete clock route.

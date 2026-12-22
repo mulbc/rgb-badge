@@ -23,6 +23,8 @@ R45_EDGE_STUDY_SHA = 'd1c4b7ed95562f36ecf84654a6dbf4384b5cfb95c64d514b31e382a956
 R46_EDGE_STUDY_SHA = '64cad66861bc4d7702caabca309de22635c70da920be43abcd255419ad2643ef'
 EDGE_ENVELOPE_SHA = '498cedbd01716f0597a95d076aea489f9c448957bc01037a76356c0f8ee5bf52'
 REFERENCE_ACCESS_SHA = '6ece28a0d1bf7c2faf6a1f40ebd8d45f0351e7ce905a06a213c4b16f54036d6c'
+LATCH_MODULE_SHA = '9e83d8cf81e71531fe564c55f12b6283b2ed92aea972f271e304e18a39a554a7'
+LATCH_DETOURS_SHA = '1189909604b54aaebbe5c5b58095084501a260bd80faba9551425a20c7e92886'
 
 
 def move_resistors(board, poses, reverse=False):
@@ -62,9 +64,9 @@ def drc(path, expected_opens=4):
 
 
 def verify_groups(old, trial, retired, captures, *, expected_original_copper=21686,
-                  expected_opens=4, joins=()):
+                  expected_original_groups=192, expected_opens=4, joins=()):
     old_pads, groups, original_copper = source.components(old)
-    assert len(groups) == 192 and len(original_copper) == expected_original_copper
+    assert len(groups) == expected_original_groups and len(original_copper) == expected_original_copper
     for _ in range(3):
         pcb.ZONE_FILLER(trial).Fill(trial.Zones())
         trial.BuildConnectivity()
@@ -257,10 +259,10 @@ def verify_reference_access(path, plan, captures, add):
           'groups at 0.225 mm through three in-memory refills', flush=True)
 
 
-def verify_inverse_fill(old, inverse):
+def verify_inverse_fill(old, inverse, expected_opens=4):
     pcb.ZONE_FILLER(inverse).Fill(inverse.Zones())
     inverse.BuildConnectivity()
-    assert inverse.GetConnectivity().GetUnconnectedCount(False) == 4
+    assert inverse.GetConnectivity().GetUnconnectedCount(False) == expected_opens
     zones = {zone.m_Uuid.AsString(): zone for zone in old.Zones()}
     restored = {zone.m_Uuid.AsString(): zone for zone in inverse.Zones()}
     assert zones.keys() == restored.keys()
@@ -335,6 +337,82 @@ def verify_wider_trial(path, plan, captures, expected_drc, add, move_edge):
     assert source.fixed_structure(restored) == source.fixed_structure(path)
     print(f'{result.name}: two opens through three refills, {sum(ledger.values())} findings, '
           f'{fill.Area() / 1e12:.3f} mm² of continuous reference and exact inverse', flush=True)
+    if plan.get('latch_column_detours'):
+        verify_latch_column_detours(result, ledger, add)
+
+
+def verify_latch_column_detours(path, baseline, add):
+    review = source.ROOT / 'mechanical/review'
+    detours_path = review / 'latch-alternate-column-detours-study.json'
+    module_path = review / 'latch-module-front-access-study.json'
+    assert source.sha(detours_path) == LATCH_DETOURS_SHA
+    assert source.sha(module_path) == LATCH_MODULE_SHA
+    detours = json.loads(detours_path.read_text())
+    module = json.loads(module_path.read_text())
+    assert all(not plan['selected'] and not plan['fabrication_release_allowed']
+               for plan in (detours, module))
+    old = pcb.LoadBoard(str(path))
+    trial = pcb.LoadBoard(str(path))
+    retired = {row['uuid']: row for row in detours['retired_copper']}
+    removed = [track for track in trial.GetTracks() if track.m_Uuid.AsString() in retired]
+    assert len(removed) == len(retired) == 4
+    signature = source.helper()['signature']
+    for track in removed:
+        assert list(signature(trial, track)) == retired[track.m_Uuid.AsString()]['signature']
+        trial.Remove(track)
+    additions = detours['added_copper'] + module['added_copper']
+    ids = {row['uuid'] for row in additions}
+    assert len(ids) == len(additions)
+    for row in additions:
+        add(trial, row)
+
+    alternate, = [row['uuid'] for row in detours['added_copper']
+                  if row['signature'][:2] == ['via', 'LED_LAT']]
+    captures = [('U1', '27', 'LED_LAT', alternate)]
+    captures.extend(('R4', '1', 'LED_LAT', row['uuid']) for row in module['added_copper'])
+    source.hole_audit(trial, ids)
+    source.new_copper_clearance(trial, dict(poses={}, added_copper=additions))
+    verify_groups(old, trial, retired.keys(), captures,
+                  expected_original_copper=len(list(old.GetTracks())),
+                  expected_original_groups=190, expected_opens=2)
+    reference, = [zone for zone in trial.Zones()
+                  if zone.GetZoneName() == 'USB lower edge reference trial']
+    original_reference = next(zone for zone in old.Zones() if zone.m_Uuid == reference.m_Uuid)
+    layer = reference.GetLayer()
+    delta = pcb.SHAPE_POLY_SET(reference.GetFilledPolysList(layer))
+    delta.BooleanXor(original_reference.GetFilledPolysList(layer))
+    assert not delta.OutlineCount()
+
+    result = path.with_name(path.stem + '-latch-column-detours.kicad_pcb')
+    for ext in source.PROFILES:
+        shutil.copyfile(path.with_suffix(ext), result.with_suffix(ext))
+    assert pcb.SaveBoard(str(result), trial)
+    original, copper = map(source.serialized_copper, (path, result))
+    assert copper.keys() - original.keys() == ids
+    assert original.keys() - copper.keys() == retired.keys()
+    assert all(copper[uid] == original[uid] for uid in copper.keys() & original.keys())
+    assert source.fixed_structure(result) == source.fixed_structure(path)
+    ledger, _ = drc(result, expected_opens=2)
+    extra = [json.loads(row) for row in (ledger - baseline).elements()]
+    assert not baseline - ledger and len(extra) == 2
+    assert all(row['type'] == 'via_dangling' and len(row['items']) == 1 for row in extra)
+    assert {row['items'][0]['uuid'] for row in extra} == {
+        alternate, 'a5fc9944-ecb9-504c-a8a1-23b86cd5c902'}
+
+    inverse = pcb.LoadBoard(str(result))
+    removed = [track for track in inverse.GetTracks() if track.m_Uuid.AsString() in ids]
+    assert len(removed) == len(ids)
+    for track in removed:
+        inverse.Remove(track)
+    for row in retired.values():
+        add(inverse, row)
+    verify_inverse_fill(old, inverse, expected_opens=2)
+    restored = result.with_name(result.stem + '-inverse.kicad_pcb')
+    assert pcb.SaveBoard(str(restored), inverse)
+    assert source.serialized_copper(restored) == original
+    assert source.fixed_structure(restored) == source.fixed_structure(path)
+    print(f'{result.name}: three restored columns, two opens, '
+          f'{sum(ledger.values())} findings and exact inverse', flush=True)
 
 
 def verify_variant(parent, plan, baseline, with_captures, latch=None):
@@ -465,6 +543,8 @@ def main():
                         help='Check the USB reference bonds and clipped fill in memory with --four-edge')
     parser.add_argument('--wider-outline', action='store_true',
                         help='Build and verify the unselected 114 × 34 mm USB reference trial with --four-edge')
+    parser.add_argument('--latch-column-detours', action='store_true',
+                        help='Replay the alternate latch access and three restored LED columns')
     extent = parser.add_mutually_exclusive_group()
     extent.add_argument('--dminus-midboard', action='store_true',
                         help='Extend the front-side D− access to the verified midboard endpoint')
@@ -481,6 +561,8 @@ def main():
     args = parser.parse_args()
     if (args.reference_access or args.wider_outline) and not args.four_edge:
         parser.error('--reference-access and --wider-outline require --four-edge')
+    if args.latch_column_detours and not (args.wider_outline and args.include_latch):
+        parser.error('--latch-column-detours requires --wider-outline and --include-latch')
     project = source.ROOT
     folder = project / 'mechanical/review'
     both_midboard = args.usb_midboard or args.midboard_connector
@@ -570,6 +652,7 @@ def main():
     bridge = runpy.run_path(str(project / 'tools/check-restored-column-routing.py'))
     if args.wider_outline:
         plan['move_edge'] = bridge['move_lower_edge']
+        plan['latch_column_detours'] = args.latch_column_detours
     bridge['verify_bridge_study'](
         source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb'), include_sclk=True)
     parent = project / 'hardware/coupon/rev-a/build/th1-bridge-replay/sclk-four-open-trial.kicad_pcb'

@@ -189,3 +189,98 @@ The 0.00625 mm controller-side screen on that two-open input
 repeats the original LAT pocket counts on B.Cu, In4.Cu and
 In3.Cu. The wider outline and USB reference do not add a
 legal transition out of the controller pocket.
+
+Compare the single red-column obstruction on a disposable copy
+of the two-open study. Keep the existing U1.27 offset access and
+use a short B.Cu lead from its outer capture at (83.725, 8.650)
+mm to the alternate B/In4 landing at (83.775, 9.14375) mm.
+The comparison may omit only the recorded In4 `COL_05_R` segment
+from (85.400, 9.400) to (78.100, 9.400) mm while searching for
+an alternate between the actual separated red-column groups.
+Require all earlier connections and retained conductors, with the
+verified USB pair, original clearance and drill rules, and fixed
+component placement.
+
+Retaining both red-column tails leaves a 0.825 mm interval
+around the alternate via. A short In4 detour via y = 9.600 mm
+clears all other objects except one original `COL_04_B` track
+from (82.850, 9.850) to (85.500, 9.850) mm. In a separate
+coupled study, compare moving only that blue interval around
+the red detour. Restore both column groups and every other
+original connection before attempting the complete latch join.
+
+The exact 0.20 mm B.Cu lead to the temporary latch landing uses
+the centres (83.725, 8.650), (83.675, 8.700),
+(83.675, 9.04375) and (83.775, 9.14375) mm. The isolated red
+group comparison exhausts 233 forward and 9,324 reverse states
+on a 0.05 mm grid. At 0.0125 mm, the forward comparison
+exhausts 3,420 states, both with and without the two red tails.
+The reverse tail comparison exhausts 123,733 states.
+
+The local paired In4 comparison finds a red/blue passage only
+when it also reserves the two adjacent `COL_04_R` segments
+from (85.600, 10.300) to (83.200, 10.300) and from
+(83.200, 10.300) to (83.200, 10.400) mm. The three-net
+parallel In4 comparison cannot reconnect that third column.
+Compare a separate multilayer restoration of the same two
+`COL_04_R` intervals with the first two detours in place.
+The full acceptance condition remains restoration of all three
+column groups and every other original group and retained
+conductor.
+
+With the red and blue detours reserved, both search directions
+rejoin `COL_04_R` through B.Cu using two 0.30/0.10 mm
+B/In4 microvias. Connect the last In4 segment to the exact
+(85.600, 10.300) mm junction so the retained 0.050 mm segment
+has both ends connected. Three refills retain the 190 pad groups,
+all copper except the four declared intervals, and an identical
+USB reference fill. The 104 inherited findings are unchanged.
+The three unused temporary LAT accesses account for the only
+additional DRC findings. Both clocks remain open.
+
+The wider isolated blue restoration reached its 450,001-state
+bound in each direction. In the preliminary three-column trial
+before the third column was rejoined, the full LAT search exhausted
+266 states on the 0.05 mm grid. A separate 0.025 mm scan on the
+restored trial reaches 1,056 local sites. Geometry-only exclusion
+of the single B.Cu `CHARGER_EN2` segment
+`df5724e4-dc31-4269-9a45-13d0073f902d` from (83.375, 9.850)
+to (87.050, 9.850) mm expands that pocket to 10,741 sites and
+reaches the local window boundary. Excluding the second adjacent
+charger segment reaches 12,293 sites. Excluding the single closest
+`COL_05_G` segment reaches 1,918 sites without leaving the window.
+
+Use a read-only conditional geometry search to determine whether
+that single `CHARGER_EN2` interval opens a complete LAT corridor.
+Compare the clock endpoints both with and without the three
+column detours. The search must leave the original board intact
+and can establish only a geometric path. Any follow-on same-net
+charger bypass requires its own exact scope and restoration of
+all original charger contacts, unchanged mode, fail-safe and
+charge limits, original groups and DRC. The earlier full additive
+bypass in ADR0437 did not connect.
+
+With that one charger segment excluded, the full 0.05 mm
+search exhausts 6,944 states on the baseline endpoint trial
+and 6,112 states with the restored columns. Both reach only
+B.Cu, In4.Cu and In3.Cu near U1, without a path to R4.
+The charger trace is unchanged in the replayed trial.
+
+Replay the exact four replacements and three temporary latch
+accesses with
+`tools/check-usb-paired-access-study.py --four-edge --wider-outline --include-latch --latch-column-detours`.
+
+The conditional 0.025 mm full-span inventory reaches 24,127 sites
+over the wider local window. Every reachable through-board
+capture has at least four further conflicts. The two least
+obstructed groups are near (81.000, 9.250) and (76.950, 5.475)
+mm. The first conflicts with `ROW_SEL_00`, `LED_SCLK`,
+`COL_05_R` and `COL_10_G`. The second conflicts with
+`ROW_01_A` and all three column-08 traces. The inventory leaves
+those tracks and the charger trace intact.
+Before considering any copper replacement for either group,
+compare the two locations as geometry-only F.Cu targets from
+the real module-side latch access. This test treats the target
+as a waypoint, creates no via, and preserves the charger and all
+other input copper. A waypoint route cannot qualify the clock
+or authorize a row, column or drill change.

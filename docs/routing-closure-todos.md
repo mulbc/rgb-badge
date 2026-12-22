@@ -21,6 +21,12 @@ Both USB nets are joined. The only opens are `LED_LAT` and
   the USB pair corridor available.
 - [ ] Close U1.27 `LED_LAT`. Reuse the verified latch endpoints as comparison
   evidence. Full bridge trials have cut supply groups or reached search bounds.
+  - [x] Restore the three columns around the alternate U1 latch access
+    on the separate two-open trial. The alternate access and the existing
+    latch endpoints are temporary routing leads.
+  - [ ] Find a continuous path out of the U1 pocket. A read-only exclusion
+    of the adjacent charger-control trace enlarges the pocket but still
+    exhausts the complete latch search before reaching the module.
 - [ ] Close U1.28 `LED_SCLK`.
   - [x] Connect all three SCLK pads in the four-open trial and verify
     all 42 VLED pads, the original via faces and the exact DRC ledger.
