@@ -190,7 +190,9 @@ provided the verified access inputs for the two links.
   The R46 reference patch is the first location to check for
   protected-battery continuity in the separate outline trial.
   The frozen-fill comparison preserves the branch at the recorded
-  0.20 mm clearance and disconnects it at an assumed 0.40 mm margin.
+  0.20 mm clearance. With the existing zone-width floor included
+  in the geometry model, the cutoff falls between 0.210 and
+  0.215 mm. Check the actual fill around R46 before any selection.
 - The two resistor-side midboard leads and both U32 edge leads
   coexist through three refills. Replay with
   `tools/check-usb-paired-access-study.py --midboard-connector --include-latch`.

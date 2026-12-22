@@ -406,6 +406,36 @@ the branch at that assumed margin. This identifies the fill
 region to verify on the larger-outline trial. The comparison
 does not generate a new zone fill.
 
+The combined sensitivity check first refills the six candidate
+ground bonds on the current outline, then subtracts the projected
+reference margins from the resulting In4 fill. At 0.200, 0.350 and
+0.395 mm, the rectangular reference model preserves four matching
+opens, all 35 ground copper items and every original connection.
+At 0.400 mm it again separates C53.1 and U41.2/U41.3 and nine
+conductors. A rounded R46 patch with 0.025 mm overhang around
+the projected track preserves the branch at 0.200 and 0.350 mm
+but separates it at 0.395 mm. Keep the rectangular geometry for
+the larger-outline reconstruction. The combined check approximates
+the fill change and uses the original outline throughout.
+
+A second combined model applies a geometric minimum-width
+filter using the protected-battery zone's existing 0.200 mm
+minimum. With the original reference rectangles, it preserves
+all groups at the recorded 0.200 mm clearance and loses the
+same battery branch at an assumed 0.225 mm margin. This
+model identifies a small clearance sensitivity at the original
+fill neck. It remains separate from KiCad's native zone refill.
+
+A 0.005 mm sweep brackets that modeled cutoff between 0.210 mm
+with the original branch intact and 0.215 mm with the branch
+separated. A rectangular patch narrowed to 0.250 mm and a rounded
+patch matching the projected track edge each preserve the branch
+at 0.200 mm and lose it at 0.225 mm. The rounded patch with
+0.025 mm overhang loses the branch even at 0.200 mm after the
+width filter. These results keep the original projected rectangles
+as the larger-outline trial input and flag the R46 fill for
+inspection during native refill.
+
 ## Midboard-to-connector comparison
 
 The two resistor-side midboard leads coexist with both lower-edge
@@ -445,3 +475,8 @@ do not establish a viable pair.
 With the new interruption witnesses reserved and the search
 window extended to x = 113.300 mm, the reverse searches exhaust
 258,394 states for D+ and 262,896 for D−. Neither finds a join.
+
+Allowing an additional In1 crossing within x = 64.000–79.000 mm
+and y = 28.000–32.400 mm leaves the other reservations intact.
+The reverse comparisons exhaust 260,145 D+ and 264,651 D−
+states. Neither reaches a join on the current outline.
