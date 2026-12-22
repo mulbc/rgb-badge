@@ -2097,3 +2097,11 @@ retains the fixed TH1 and charger placement. A complete bridge must
 preserve the TH1.2 return, the original lower-edge ground stitch and
 all earlier pad groups and retained copper. The changed row anode path
 requires electrical review before selection.
+
+The [114 × 34 mm USB routing comparison](decisions/0453-usb-coupled-escape-comparison.md#separate-114--34-mm-routing-comparison)
+may move the lower edge of a disposable CAD copy to y = 34 mm.
+The selected outline remains 114 × 33 mm. Both USB joins and
+the proposed In4 reference must be compared together against
+every original pad group, retained conductor and inherited DRC
+finding before selection. The controlled-stack, electrical,
+enclosure-fit and independent Gate A requirements remain in force.

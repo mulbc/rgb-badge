@@ -238,8 +238,7 @@ from existing copper, and the 0.50 mm edge clearance require
 a lower edge at y = 33.700 mm or farther. This is a clearance
 envelope for the straight span. It assumes the existing zone
 outlines stay fixed and does not establish a USB reference
-path or verify all four approaches together. Owner approval
-is pending for a separate 114 × 34 mm outline comparison.
+path or verify all four approaches together.
 
 Both [U32 edge approaches](../../mechanical/review/usb-u32-lower-edge-access-study.json)
 replay together through three refills at four opens. All existing
@@ -463,6 +462,42 @@ refills. Coverage falls from 7.814 mm to 5.892 mm on D− at
 for the projected reference in the separate outline trial.
 The native stress check applies no change to the accepted
 zone priorities or clearance rules.
+
+## Separate 114 × 34 mm routing comparison
+
+The owner confirmed that the enclosure will be designed after
+the PCB. Use a disposable routing copy to test the effect of
+moving just the lower edge to y = 34 mm. The tracked 114 × 33 mm
+outline remains the selected source. Combine the recorded USB
+spans, six reference bonds and projected In4 ground zone, using
+the existing 0.20 mm clearance and reference priority 9 below
+the unchanged battery zone at priority 10. Preserve all original
+parts, conductor items, pad groups, original zone declarations and
+electrical settings. Compare the outline by itself, the two data
+joins, and the grounded reference together. The complete routing
+comparison requires matching native and physical opens, no orphans,
+all original conductors attached, and exact inherited DRC.
+Electrical skew, reference continuity, USB impedance, controlled
+stack, enclosure fit and independent Gate A apply before selection
+or release as appropriate.
+
+The outline-only control remains at four opens. Adding both
+data spans joins R46.2 to U32.2 and R45.2 to U32.6, leaving
+two opens. The complete data and reference trial retains both
+joins through three refills. It preserves all 192 prior pad
+groups and every original conductor, including the charger,
+protected-battery, APP and USB supply connections. There is zero
+orphan copper. All 35 new ground conductors attach to the live
+ground group, and a single 66.486 mm² In4 reference polygon
+contains every sampled projected USB track centreline.
+
+The combined trial reproduces the exact 104 inherited DRC
+findings, with no additions. Reversing the outline, 42 new
+conductors and one reference zone restores the original copper,
+fixed board declarations and filled zones. Replay with
+`tools/check-usb-paired-access-study.py --four-edge --wider-outline`.
+The remaining opens in this unselected routing study are
+`LED_LAT` and `LED_GCLK`. The 114 × 33 mm board remains selected.
 
 ## Midboard-to-connector comparison
 

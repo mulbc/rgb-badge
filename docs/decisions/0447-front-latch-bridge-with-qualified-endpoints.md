@@ -177,3 +177,10 @@ full-span search from 7,650 to 8,708 states. It adds reachable
 positions on In4.Cu within the same extent and still cannot reach
 the module. Moving those two segments alone has no verified
 end-to-end route.
+
+On the two-open 114 × 34 mm trial, the U1.27 offset In3 access
+and the existing R4.1 front access recipe coexist through
+three refills. The USB joins and all earlier groups survive,
+with zero orphans. The only additions to the 104 inherited
+findings are the two expected dangling latch captures. The two
+ends still require a connecting route.

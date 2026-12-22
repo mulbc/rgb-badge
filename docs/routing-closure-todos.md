@@ -8,6 +8,11 @@ pad groups, 20,613 attached copper items, and 104 inherited design-rule
 findings. Mark a connection complete only after a selected successor passes
 the acceptance checks below. Record partial trials separately.
 
+Best verified trial: [114 × 34 mm USB and reference comparison](decisions/0453-usb-coupled-escape-comparison.md#separate-114--34-mm-routing-comparison).
+Both USB nets are joined. The only opens are `LED_LAT` and
+`LED_GCLK`. Three refills preserve all original groups and the
+104 inherited findings. Continue clock routing from this trial.
+
 ## 1. Make room for the three U1 signals — in progress
 
 - [x] Map the existing U1 contacts and compare small U1 moves. All 288
@@ -46,6 +51,9 @@ provided the verified access inputs for the two links.
   the controlled stack and connector fit requirements.
 - [ ] Close `USB_D+` from R46.2 to U32.2 and `USB_D-` from R45.2 to U32.6
   in the same routing trial.
+  - [x] Join both in the disposable 114 × 34 mm trial with a
+    grounded In4 reference and the exact inherited DRC ledger.
+  - [ ] Complete selection review for the outline and pair.
 - [ ] Verify the pair, return path, skew, and impedance before selection.
 
 ## 4. Close the gauge supply and charger temperature input — reference checks pending

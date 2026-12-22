@@ -1,5 +1,11 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+**Unselected 114 × 34 mm USB trial — two opens.** Both USB data
+connections coexist with a grounded In4 reference. Native and
+independent counts leave `LED_LAT` and `LED_GCLK` open, with the
+exact 104 inherited DRC findings. Continue clock comparisons on
+the [two-open study](../../../docs/decisions/0453-usb-coupled-escape-comparison.md#separate-114--34-mm-routing-comparison).
+
 **2026-12-14 selected — seven opens.** The [heartbeat checkpoint](staging/led-seen-routing-trial-114x33mm.kicad_pcb)
 closes HEARTBEAT_SEEN, preserving all 196 earlier groups and all 20,465
 source conductors. Use it as the working routing source. Enclosure fit
