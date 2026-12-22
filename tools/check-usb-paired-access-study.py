@@ -21,6 +21,7 @@ CONNECTOR_EDGE_STUDY_SHA = 'df89093dc2591481767b0e1edd02eb25e8b903d298d0013bac52
 R45_EDGE_STUDY_SHA = 'd1c4b7ed95562f36ecf84654a6dbf4384b5cfb95c64d514b31e382a956971d56'
 R46_EDGE_STUDY_SHA = '64cad66861bc4d7702caabca309de22635c70da920be43abcd255419ad2643ef'
 EDGE_ENVELOPE_SHA = '498cedbd01716f0597a95d076aea489f9c448957bc01037a76356c0f8ee5bf52'
+REFERENCE_ACCESS_SHA = '6ece28a0d1bf7c2faf6a1f40ebd8d45f0351e7ce905a06a213c4b16f54036d6c'
 
 
 def move_resistors(board, poses, reverse=False):
@@ -59,9 +60,9 @@ def drc(path):
     return Counter(json.dumps(row, sort_keys=True) for row in findings), findings
 
 
-def verify_groups(old, trial, retired, captures):
+def verify_groups(old, trial, retired, captures, *, expected_original_copper=21686):
     old_pads, groups, original_copper = source.components(old)
-    assert len(groups) == 192 and len(original_copper) == 21686
+    assert len(groups) == 192 and len(original_copper) == expected_original_copper
     for _ in range(3):
         pcb.ZONE_FILLER(trial).Fill(trial.Zones())
         trial.BuildConnectivity()
@@ -139,6 +140,65 @@ def verify_edge_envelope(board, envelope, captures):
     assert abs(lengths['USB_D+'] - lengths['USB_D-']) < 1000
     print('USB projected single return clears existing track and pad copper '
           f'with {lengths["USB_D+"] / 1e6:.3f} mm per net in planar copper', flush=True)
+
+
+def verify_reference_access(path, plan, captures, add):
+    """Refill the ground bonds in memory on the existing outline."""
+    old = pcb.LoadBoard(str(path))
+    trial = pcb.LoadBoard(str(path))
+    study = plan['reference_access']
+    envelope = plan['edge_envelope']
+    assert all(study[key] is False for key in
+               ('selected', 'fabrication_release_allowed', 'reference_strip_added', 'outline_changed'))
+    rectangles = study['hypothetical_reference_rectangles_iu']
+    for points in envelope['routes'].values():
+        for a, b in zip(points, points[1:]):
+            assert any(left <= min(a[0], b[0]) <= max(a[0], b[0]) <= right
+                       and top <= min(a[1], b[1]) <= max(a[1], b[1]) <= bottom
+                       for left, top, right, bottom in rectangles)
+    layer = trial.GetLayerID(study['reference_layer'])
+    assert layer == pcb.In4_Cu
+    clearance = envelope['clearance_iu']
+    projected = []
+    for left, top, right, bottom in rectangles:
+        shape = pcb.SHAPE_RECT(pcb.VECTOR2I(left, top), pcb.VECTOR2I(right, bottom))
+        box = shape.BBox()
+        box.Inflate(clearance)
+        projected.append((shape, box))
+
+    for item in list(trial.GetTracks()) + [pad for fp in trial.GetFootprints() for pad in fp.Pads()]:
+        if not item.IsOnLayer(layer) or item.GetNetname() == 'GND':
+            continue
+        shape = (pcb.SHAPE_CIRCLE(item.GetPosition(), item.GetWidth(layer) // 2)
+                 if isinstance(item, pcb.PCB_VIA) else item.GetEffectiveShape(layer))
+        box = shape.BBox()
+        assert not any(bounds.Intersects(box) and pcb.SHAPE.Collide(region, shape, clearance - 10)
+                       for region, bounds in projected), item.m_Uuid.AsString()
+
+    rows = study['ground_bond_copper']
+    ids = {row['uuid'] for row in rows}
+    assert len(ids) == len(rows) == 35
+    captures_on_reference = set()
+    for row in rows:
+        signature = row['signature']
+        assert signature[1] == 'GND'
+        if row['via_type'] == 1:
+            _, _, x, y, top, bottom, diameter, _ = signature
+            assert (top, bottom) == ('In3.Cu', 'In4.Cu')
+            capture = diameter // 2
+            assert any(left + capture <= x <= right - capture
+                       and upper + capture <= y <= lower - capture
+                       for left, upper, right, lower in rectangles)
+            captures_on_reference.add((x, y))
+        add(trial, row)
+    assert captures_on_reference == {tuple(outer) for _, outer in study['representative_core_and_outer_sites_iu']}
+    source.hole_audit(trial, ids)
+    source.new_copper_clearance(trial, dict(poses={}, added_copper=rows))
+    ground_contacts = [('C71', '2', 'GND', uid) for uid in sorted(ids)]
+    verify_groups(old, trial, set(), captures + ground_contacts,
+                  expected_original_copper=len(list(old.GetTracks())))
+    print('USB projected reference: six candidate bonds attached to live ground, '
+          'four opens and all original copper preserved through three in-memory refills', flush=True)
 
 
 def verify_variant(parent, plan, baseline, with_captures, latch=None):
@@ -259,6 +319,8 @@ def verify_variant(parent, plan, baseline, with_captures, latch=None):
     assert source.fixed_structure(inverse_path) == source.fixed_structure(parent)
     print(f'{name}: three refills at four opens, exact retained groups, '
           f'{sum(ledger.values())} findings and exact inverse', flush=True)
+    if with_captures and plan.get('reference_access'):
+        verify_reference_access(path, plan, captures, add)
 
 
 def main():
@@ -267,6 +329,8 @@ def main():
                         help='Compare the USB study combined with the offset latch access')
     parser.add_argument('--front-r45', action='store_true',
                         help='Replay the alternate access with R45 on the front')
+    parser.add_argument('--reference-access', action='store_true',
+                        help='Check the six USB reference bonds in memory with --four-edge')
     extent = parser.add_mutually_exclusive_group()
     extent.add_argument('--dminus-midboard', action='store_true',
                         help='Extend the front-side D− access to the verified midboard endpoint')
@@ -281,6 +345,8 @@ def main():
     extent.add_argument('--four-edge', action='store_true',
                         help='Replay all four USB approaches to the lower edge')
     args = parser.parse_args()
+    if args.reference_access and not args.four_edge:
+        parser.error('--reference-access requires --four-edge')
     project = source.ROOT
     folder = project / 'mechanical/review'
     both_midboard = args.usb_midboard or args.midboard_connector
@@ -353,6 +419,12 @@ def main():
         envelope = json.loads(envelope_path.read_text())
         assert envelope['parent_study_sha256'] == R46_EDGE_STUDY_SHA
         plan['edge_envelope'] = envelope
+        if args.reference_access:
+            reference_path = folder / 'usb-lower-edge-reference-access-study.json'
+            assert source.sha(reference_path) == REFERENCE_ACCESS_SHA
+            reference = json.loads(reference_path.read_text())
+            assert reference['parent_envelope_sha256'] == EDGE_ENVELOPE_SHA
+            plan['reference_access'] = reference
     latch = None
     if args.include_latch:
         latch_path = folder / 'latch-offset-inner-access-study.json'

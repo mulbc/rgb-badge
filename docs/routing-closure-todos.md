@@ -185,10 +185,12 @@ provided the verified access inputs for the two links.
   open for an outline trial.
 - The projected In4 reference can extend under all four USB
   tips. Six candidate ground bonds preserve the four-open
-  baseline through three current-outline refills. The direct
-  west bond was rejected because it cuts the protected-battery
-  branch. Verify the full reference fill, impedance, electrical
-  skew and original connectivity in the separate outline trial.
+  baseline through three current-outline refills. Replay with
+  `tools/check-usb-paired-access-study.py --four-edge --include-latch --reference-access`.
+  The R46 reference patch is the first location to check for
+  protected-battery continuity in the separate outline trial.
+  The frozen-fill comparison preserves the branch at the recorded
+  0.20 mm clearance and disconnects it at an assumed 0.40 mm margin.
 - The two resistor-side midboard leads and both U32 edge leads
   coexist through three refills. Replay with
   `tools/check-usb-paired-access-study.py --midboard-connector --include-latch`.

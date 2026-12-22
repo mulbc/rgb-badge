@@ -384,6 +384,28 @@ with zero orphan copper. These refills use the 33 mm outline
 and only the bond copper. The reference fill, new USB spans
 and enlarged-outline DRC remain unverified.
 
+Replay the six-bond comparison with
+`tools/check-usb-paired-access-study.py --four-edge --include-latch --reference-access`.
+The check verifies the projected strip against the original
+track and pad copper, verifies that all six full In4 captures
+land inside it, and refills only the bonds in memory. The
+base routing study reproduces 104 inherited findings, with
+the four USB tips and optional latch adding five temporary
+dangling findings.
+
+A frozen-fill sensitivity comparison conservatively subtracts
+rectangular clearance margins around the projected In4 reference
+from existing foreign fill. At the recorded 0.20 mm zone
+clearance, the screen removes 0.271 mm² of protected-battery
+fill while preserving all connections. The 0.395 mm sample
+still preserves the branch. At 0.400 mm, the R46-side
+reference patch alone disconnects C53.1 and U41.2/U41.3 and
+their nine original conductors. Narrowing that patch from
+0.600 to 0.200 mm around the full track width does not recover
+the branch at that assumed margin. This identifies the fill
+region to verify on the larger-outline trial. The comparison
+does not generate a new zone fill.
+
 ## Midboard-to-connector comparison
 
 The two resistor-side midboard leads coexist with both lower-edge
