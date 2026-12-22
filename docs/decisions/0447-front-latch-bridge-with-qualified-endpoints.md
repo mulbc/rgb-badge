@@ -184,3 +184,8 @@ three refills. The USB joins and all earlier groups survive,
 with zero orphans. The only additions to the 104 inherited
 findings are the two expected dangling latch captures. The two
 ends still require a connecting route.
+
+The 0.00625 mm controller-side screen on that two-open input
+repeats the original LAT pocket counts on B.Cu, In4.Cu and
+In3.Cu. The wider outline and USB reference do not add a
+legal transition out of the controller pocket.

@@ -220,3 +220,8 @@ searches each reach the 425,001-state bound. The focused
 inner-layer searches west of the opening exhaust 16,275 states
 for LAT and 16,254 for GCLK without a join. The separated via
 centres therefore do not qualify a paired clock route.
+
+The 0.00625 mm GCLK scan on the two-open 114 × 34 mm input
+repeats the 2,702 reachable B.Cu sites with no legal adjacent
+or through-board transition. The enlarged lower edge does not
+remove the local U1.29 obstructions.
