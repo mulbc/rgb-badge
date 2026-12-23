@@ -284,3 +284,131 @@ the real module-side latch access. This test treats the target
 as a waypoint, creates no via, and preserves the charger and all
 other input copper. A waypoint route cannot qualify the clock
 or authorize a row, column or drill change.
+
+The F.Cu-only routes from R4.1 to each waypoint exhaust 17,357
+states, reaching no farther east than x = 36.700 mm. Supported
+multilayer searches reach the 450,001-state bound for each
+waypoint without a join. Neither result qualifies a portal.
+
+A 0.025 mm local F.Cu clearance scan from R4.1 identifies two
+individual segments of `DISPLAY_CLEAR_OK` whose conditional
+exclusion extends the east edge from x = 36.725 to 39.750 mm.
+Compare each independently against both distant F.Cu waypoints.
+The comparison may exclude that exact segment from the geometry
+model only. All display-clear connections, default behavior
+and retained copper are required for a physical successor.
+
+Across the full F.Cu graph, the two individual exclusions
+exhaust 48,072 and 48,495 states at both waypoints. They
+reach the top routing margin at y = 0.700 mm but stop east
+at x = 40.150 mm. Compare the top margin as a geometry-only
+continuation for both waypoint pockets. This checks whether
+a top-edge corridor could help before changing any outline
+or accepting any safety-control trace substitution.
+Also compare a direct supported-layer approach from R4.1 to
+the existing F.Cu top margin. Keep the display-clear copper
+in place. If a path reaches the margin, check its exact holes,
+reference continuity and every retained group before treating
+it as a usable routing lead.
+
+The R4.1 group reaches (32.700, 0.700) mm on F.Cu through a
+short In1 crossing and two F/In1 microvias. The exact lead
+passes native clearance, hole checks and three refills at two
+opens with every original connection retained. The end-of-track
+warning at the margin replaces the prior unused module via
+warning. The two unused U1 latch vias and 104 inherited
+findings remain. The lead is part of the same replay.
+
+The top-margin front graph cannot reach the projected targets
+with four through eight additional through-via obstructions.
+The first reachable sampled target, (85.150, 10.950) mm, has
+nine additional obstructions. Do not expand the outline based
+on this comparison. Screen staggered transitions through the
+inner layers as a geometry-only alternative to clearing the
+entire through-via footprint in one location.
+
+The smallest sampled In3/In2 core opening has three additional
+obstructions. Test the eleven-site pocket near (80.450, 10.325)
+mm with only the recorded charger segment and exact conflicting
+`COL_02_G`, `COL_12_G` and `ROW_03_A` intervals excluded
+from clearance. Search from U1.27 to the F.Cu top margin.
+The trial creates no copper. A viable path would still require
+full restoration of every excluded conductor group, independent
+row-path review and the original connectivity and DRC checks.
+
+The conditional U1 search reaches F.Cu at (94.250, 0.700) mm
+after 29,159 states. The route uses the In3/In2 core at
+(80.750, 10.650) mm and approximately 46.8 mm of track.
+Check the exact path in RAM for self-clearance, drill spacing,
+filled-zone continuity and the surviving groups. Report the
+four original interval conflicts individually before attempting
+replacement. The qualified R4.1 lead and the conditional
+U1 approach remain separate. No open is closed by this result.
+
+All 80 added conductors of the conditional approach pass the
+native copper check. The drill audit reports four close pairs
+with disjoint spans. The three RAM refills preserve the U1
+lead, all unrelated groups and zero orphan copper. The only
+split groups are the four deliberately interrupted nets.
+
+Retain the exactly collinear original tails while comparing
+restoration of these four groups. Both column intervals have
+remaining endpoints at x = 80.200 and 81.300 mm on y = 10.750
+mm. The charger-control interval runs from x = 83.850 to
+86.075 mm on y = 9.850 mm. The diagonal row interval runs from
+(80.472222, 9.785417) to (81.094444, 10.077083) mm. Keep the
+existing signal widths, supported via types, hole clearances,
+all other retained copper, and complete charger-control
+and row paths. The comparison remains in RAM.
+Compare a direct F.Cu continuation from the qualified module
+lead to the conditional U1 top-margin endpoint with the present
+outline and every original conductor in place. The far endpoint
+is a geometry waypoint until all four groups are restored.
+
+The existing F.Cu outline search exhausts 47,985 states at
+x = 40.150 mm. In a separate disposable comparison, move only
+the top edge from y = 0 to y = −1.000 mm to test a 114 × 35 mm
+outline. Project one 0.20 mm F.Cu track across the new margin
+on y = −0.350 mm, with short perpendicular leads to the two
+latch access points. Keep the lower edge, all parts, USB routes
+and all original electrical requirements. Verify the existing
+0.50 mm copper-to-edge rule and physical copper clearance.
+This comparison does not select the outline or establish fit.
+
+The proposed 114 × 35 mm outline leaves 0.55 mm from the
+0.20 mm span to the new top edge. The three projected pieces
+clear retained copper in the geometry check. No board was
+selected.
+
+In the first coupled restoration order, native refill checks
+accept `ROW_03_A`, `CHARGER_EN2` and `COL_12_G`. The remaining
+`COL_02_G` trials reach a 180,001-state bound and exhaust
+25,300 states from the other group. The remaining split is
+confined to `COL_02_G`. Check its actual separated-group
+frontier with the three verified restorations in place.
+Prefer comparisons that move only the new LAT approach
+before considering any further original-copper exception.
+
+Removing only the new latch core expands the column pocket
+slightly without reaching the far group. Excluding the eight new
+LAT items touching In2 together reaches 708 sites on the far
+column group. Compare replacing precisely that new LAT interval.
+First restore the exact original COL_02_G trace with the other
+three restorations in place. Use the upper margin span as actual
+module-connected copper in RAM so the replacement LAT search
+targets two real pad groups. Preserve all other copper and the
+full clearance, drill and connectivity acceptance conditions.
+
+The column-first ordering also restores the other three groups.
+With the original column reinstated and the eight proposed latch
+items omitted, the exact replacement search exhausts 22,304
+states at two opens with no split groups or orphan copper.
+The core inventory finds no location obstructed solely by
+proposed copper. At the original proposed core centre only
+`COL_02_G` blocks the capture.
+
+Compare the entire 114 × 35 mm routing window with the original
+conditional latch approach, the clear top span and the three
+restored groups in place. Seek only the actual `COL_02_G` join.
+Preserve every other connection and check the resulting board
+before qualifying either clock. This comparison remains in RAM.

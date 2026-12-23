@@ -25,6 +25,8 @@ EDGE_ENVELOPE_SHA = '498cedbd01716f0597a95d076aea489f9c448957bc01037a76356c0f8ee
 REFERENCE_ACCESS_SHA = '6ece28a0d1bf7c2faf6a1f40ebd8d45f0351e7ce905a06a213c4b16f54036d6c'
 LATCH_MODULE_SHA = '9e83d8cf81e71531fe564c55f12b6283b2ed92aea972f271e304e18a39a554a7'
 LATCH_DETOURS_SHA = '1189909604b54aaebbe5c5b58095084501a260bd80faba9551425a20c7e92886'
+LATCH_TOP_SHA = 'd8004ef52e0fc42711e67150ffdcc7c19747547f34aea1a6b82ea65c143b5e59'
+LATCH_MODULE_VIA = 'a5fc9944-ecb9-504c-a8a1-23b86cd5c902'
 
 
 def move_resistors(board, poses, reverse=False):
@@ -397,7 +399,7 @@ def verify_latch_column_detours(path, baseline, add):
     assert not baseline - ledger and len(extra) == 2
     assert all(row['type'] == 'via_dangling' and len(row['items']) == 1 for row in extra)
     assert {row['items'][0]['uuid'] for row in extra} == {
-        alternate, 'a5fc9944-ecb9-504c-a8a1-23b86cd5c902'}
+        alternate, LATCH_MODULE_VIA}
 
     inverse = pcb.LoadBoard(str(result))
     removed = [track for track in inverse.GetTracks() if track.m_Uuid.AsString() in ids]
@@ -412,6 +414,57 @@ def verify_latch_column_detours(path, baseline, add):
     assert source.serialized_copper(restored) == original
     assert source.fixed_structure(restored) == source.fixed_structure(path)
     print(f'{result.name}: three restored columns, two opens, '
+          f'{sum(ledger.values())} findings and exact inverse', flush=True)
+    verify_latch_top_margin(result, ledger, add)
+
+
+def verify_latch_top_margin(path, baseline, add):
+    recipe = source.ROOT / 'mechanical/review/latch-module-top-margin-access-study.json'
+    assert source.sha(recipe) == LATCH_TOP_SHA
+    plan = json.loads(recipe.read_text())
+    assert plan['parent_study_sha256'] == LATCH_DETOURS_SHA
+    assert not plan['selected'] and not plan['fabrication_release_allowed']
+    old = pcb.LoadBoard(str(path))
+    trial = pcb.LoadBoard(str(path))
+    additions = plan['added_copper']
+    ids = {row['uuid'] for row in additions}
+    assert len(additions) == len(ids) == 10
+    for row in additions:
+        add(trial, row)
+    captures = [('R4', '1', 'LED_LAT', row['uuid']) for row in additions]
+    source.hole_audit(trial, ids)
+    source.new_copper_clearance(trial, dict(poses={}, added_copper=additions))
+    verify_groups(old, trial, set(), captures,
+                  expected_original_copper=len(list(old.GetTracks())),
+                  expected_original_groups=190, expected_opens=2)
+
+    result = path.with_name(path.stem + '-module-top-access.kicad_pcb')
+    for ext in source.PROFILES:
+        shutil.copyfile(path.with_suffix(ext), result.with_suffix(ext))
+    assert pcb.SaveBoard(str(result), trial)
+    original, copper = map(source.serialized_copper, (path, result))
+    assert copper.keys() - original.keys() == ids
+    assert all(copper[uid] == row for uid, row in original.items())
+    assert source.fixed_structure(result) == source.fixed_structure(path)
+    ledger, _ = drc(result, expected_opens=2)
+    removed, = [json.loads(row) for row in (baseline - ledger).elements()]
+    extra, = [json.loads(row) for row in (ledger - baseline).elements()]
+    assert removed['type'] == 'via_dangling' and len(removed['items']) == 1
+    assert removed['items'][0]['uuid'] == LATCH_MODULE_VIA
+    assert extra['type'] == 'track_dangling' and len(extra['items']) == 1
+    assert extra['items'][0]['uuid'] == plan['top_track']
+
+    inverse = pcb.LoadBoard(str(result))
+    removed_tracks = [track for track in inverse.GetTracks() if track.m_Uuid.AsString() in ids]
+    assert len(removed_tracks) == len(ids)
+    for track in removed_tracks:
+        inverse.Remove(track)
+    verify_inverse_fill(old, inverse, expected_opens=2)
+    restored = result.with_name(result.stem + '-inverse.kicad_pcb')
+    assert pcb.SaveBoard(str(restored), inverse)
+    assert source.serialized_copper(restored) == original
+    assert source.fixed_structure(restored) == source.fixed_structure(path)
+    print(f'{result.name}: module LAT reaches the top margin, two opens, '
           f'{sum(ledger.values())} findings and exact inverse', flush=True)
 
 

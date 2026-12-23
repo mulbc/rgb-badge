@@ -2115,3 +2115,13 @@ The [GCLK corridor geometry comparison](decisions/0448-shared-u1-clock-corridor-
 may similarly exclude only the adjacent documented diagonal
 from the read-only clearance search, under the same physical
 restoration and electrical requirements.
+
+The [staggered latch comparison](decisions/0447-front-latch-bridge-with-qualified-endpoints.md)
+may test the recorded four source-interval exclusions in RAM.
+Any physical successor must restore every affected row, column
+and charger-control group and all retained copper, with the
+same electrical limits and the exact inherited DRC ledger.
+The [upper-edge latch geometry comparison](decisions/0447-front-latch-bridge-with-qualified-endpoints.md)
+may extend the top of the separate trial by 1 mm while keeping
+the 114 mm length and all component positions. Existing clearance,
+USB, safety, enclosure and selection requirements apply.

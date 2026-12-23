@@ -1,0 +1,19 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "parent_study_sha256": "1189909604b54aaebbe5c5b58095084501a260bd80faba9551425a20c7e92886",
+  "top_track": "09aeda62-12ad-5ea2-935f-180ce3c2566d",
+  "added_copper": [
+    {"signature": ["track", "LED_LAT", 33250000, 7550000, 33150000, 7450000, "F.Cu", 200000], "uuid": "e93f7410-5ea8-542e-9a8b-8fc1d5880bff", "via_type": null},
+    {"signature": ["track", "LED_LAT", 33150000, 7450000, 33150000, 5650000, "F.Cu", 200000], "uuid": "8271f7a3-2303-55c0-b3f4-7804b05b6ced", "via_type": null},
+    {"signature": ["track", "LED_LAT", 33150000, 5650000, 32700000, 5200000, "F.Cu", 200000], "uuid": "9c2aa9be-6fc5-592b-bd95-dc78e71e7b2c", "via_type": null},
+    {"signature": ["track", "LED_LAT", 32700000, 5200000, 32650000, 5200000, "F.Cu", 200000], "uuid": "41f0871e-1c70-52fe-81d3-8cc838661219", "via_type": null},
+    {"signature": ["track", "LED_LAT", 32650000, 5200000, 32650000, 5050000, "In1.Cu", 200000], "uuid": "79e62823-ea6a-5da7-bdb3-e69a8117e355", "via_type": null},
+    {"signature": ["track", "LED_LAT", 32650000, 5050000, 32700000, 5000000, "In1.Cu", 200000], "uuid": "0cf6f5bd-e869-5ab1-b474-e299d585843a", "via_type": null},
+    {"signature": ["track", "LED_LAT", 32700000, 5000000, 32700000, 3950000, "In1.Cu", 200000], "uuid": "124716b7-bcea-553f-8db6-8c6feba37187", "via_type": null},
+    {"signature": ["track", "LED_LAT", 32700000, 3950000, 32700000, 700000, "F.Cu", 200000], "uuid": "09aeda62-12ad-5ea2-935f-180ce3c2566d", "via_type": null},
+    {"signature": ["via", "LED_LAT", 32650000, 5200000, "F.Cu", "In1.Cu", 300000, 100000], "uuid": "a12fc797-8cee-570d-ad10-5e42450bcb1a", "via_type": 1},
+    {"signature": ["via", "LED_LAT", 32700000, 3950000, "F.Cu", "In1.Cu", 300000, 100000], "uuid": "39c1ef5b-d230-55a1-ae91-97e16e0a7ab6", "via_type": 1}
+  ]
+}

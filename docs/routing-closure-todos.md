@@ -24,6 +24,9 @@ Both USB nets are joined. The only opens are `LED_LAT` and
   - [x] Restore the three columns around the alternate U1 latch access
     on the separate two-open trial. The alternate access and the existing
     latch endpoints are temporary routing leads.
+  - [x] Bring the R4.1 latch group to the F.Cu top margin at
+    (32.700, 0.700) mm. Three refills preserve all original groups.
+    The unfinished lead remains part of the two-open trial.
   - [ ] Find a continuous path out of the U1 pocket. A read-only exclusion
     of the adjacent charger-control trace enlarges the pocket but still
     exhausts the complete latch search before reaching the module.
