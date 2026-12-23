@@ -8,10 +8,10 @@ pad groups, 20,613 attached copper items, and 104 inherited design-rule
 findings. Mark a connection complete only after a selected successor passes
 the acceptance checks below. Record partial trials separately.
 
-Best verified trial: [114 × 34 mm USB and reference comparison](decisions/0453-usb-coupled-escape-comparison.md#separate-114--34-mm-routing-comparison).
-Both USB nets are joined. The only opens are `LED_LAT` and
-`LED_GCLK`. Three refills preserve all original groups and the
-104 inherited findings. Continue clock routing from this trial.
+Best verified trial: [114 × 35 mm latch comparison](decisions/0447-front-latch-bridge-with-qualified-endpoints.md).
+Both USB nets and `LED_LAT` are joined. Only `LED_GCLK` is
+open in the independent count and KiCad. Three refills preserve
+all original groups and the exact 104 inherited findings.
 
 ## 1. Make room for the three U1 signals — in progress
 
@@ -21,6 +21,9 @@ Both USB nets are joined. The only opens are `LED_LAT` and
   the USB pair corridor available.
 - [ ] Close U1.27 `LED_LAT`. Reuse the verified latch endpoints as comparison
   evidence. Full bridge trials have cut supply groups or reached search bounds.
+  - [x] Join both latch groups on the 114 × 35 mm trial while
+    retaining the charger and row contacts, supply groups and
+    the exact DRC ledger.
   - [x] Restore the three columns around the alternate U1 latch access
     on the separate two-open trial. The alternate access and the existing
     latch endpoints are temporary routing leads.

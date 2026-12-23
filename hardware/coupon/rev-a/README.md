@@ -1,5 +1,11 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+**Unselected 114 × 35 mm latch trial — one open.** Both USB data
+connections and `LED_LAT` are joined. Three KiCad refills
+preserve all existing groups and the 104 inherited design-rule
+findings. Native and independent counts leave only `LED_GCLK`.
+[Replay and validation](../../../docs/decisions/0447-front-latch-bridge-with-qualified-endpoints.md).
+
 **Unselected 114 × 34 mm USB trial — two opens.** Both USB data
 connections coexist with a grounded In4 reference. Native and
 independent counts leave `LED_LAT` and `LED_GCLK` open, with the

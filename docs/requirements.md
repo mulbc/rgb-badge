@@ -2125,3 +2125,7 @@ The [upper-edge latch geometry comparison](decisions/0447-front-latch-bridge-wit
 may extend the top of the separate trial by 1 mm while keeping
 the 114 mm length and all component positions. Existing clearance,
 USB, safety, enclosure and selection requirements apply.
+The [one-open latch cleanup](decisions/0447-front-latch-bridge-with-qualified-endpoints.md)
+may prune the five exact dangling leaves in the disposable
+trial. All original pad groups and retained copper, including
+each charger contact, remain mandatory.

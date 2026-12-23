@@ -272,3 +272,79 @@ exhausts 5,506 states. It reaches neither the existing module
 group nor F.Cu. The two separate charger exclusions therefore
 show a shared routing obstacle without establishing either
 complete clock route.
+
+The separate 114 × 35 mm latch comparison leaves GCLK as
+the only open. Its new parallel path reconnects the charger
+group before GCLK work. Recheck the previously isolated
+`CHARGER_EN2` diagonal `1bb5ddf2-0998-45bf-8056-af1ed1a08034`
+against the actual restored topology in RAM. Compare the
+original groups before and after excluding that exact segment
+and require every other original conductor to remain attached.
+This is a continuity check before any physical successor,
+with the existing electrical limits and qualification gates.
+
+The one-open latch comparison retains all charger contacts
+after pruning the diagonal as a dangling leaf. Full GCLK
+search on that copy exhausts 3,848 states on B.Cu and In4.Cu.
+Compare the original five COL_15_B obstructions and the
+verified B/In4 GCLK landing together on this input in RAM,
+with the complete latch route reserved. The column group
+must be restored before considering a GCLK join.
+
+The additional five-column omission and the southern GCLK
+landing reach 4,819 states with no join, even with the restored
+charger path and original diagonal removed. Identify the
+remaining GCLK transition conflicts on the one-open copper
+before making another replacement. In parallel, check whether
+the driver-side group can reach a perimeter lane while keeping
+all original conductors in place.
+
+The one-open U1.29 frontier has no clear full-span transition
+at 0.025 mm. The smallest sampled obstruction group still
+contains ROW_01_A and all three column-08 traces. The TP6
+front top-edge search reaches a 250,001-state bound. The B.Cu
+lower-edge search exhausts 34,132 states. With supported
+layers available, TP6 reaches (28.150, 33.350) mm on B.Cu
+after 11,597 states. Verify that additive lead independently
+with the existing USB traces, reference fill and all pad groups.
+
+The TP6 lower-edge lead clears track and drill geometry but
+the refill separates part of GND. Reject it until the exact
+ground connection can be preserved. The smallest GCLK In4/In3
+transition conflict on the one-open trial is the established
+SCLK via and adjacent SCLK trace near (79.750, 10.200) mm.
+Neither is moved in this comparison.
+The lower-edge lead isolates only R5.2 from ground. Compare
+an additive local R5.2 return in memory with the TP6 lead
+reserved. Use only ordinary 0.20 mm copper and supported
+outer captures into an existing grounded pad or filled region.
+Require the original ground group and the USB reference fill
+through three refills before carrying the lead forward.
+
+On the DRC-matched one-open comparison, screen the two exact
+proposed SCLK landing items
+`9cd28ee8-32d6-5c64-b812-b1faefb0da71` and
+`feeaee5c-576e-5eed-b8b0-6330c56f026f` as conditional
+geometry exclusions. They obstruct the sampled GCLK In4/In3
+landing near (80.100, 10.175) mm. Seek only a complete
+geometry path to the existing driver group. Require the
+complete SCLK group and all retained copper before any
+route could qualify.
+
+The R5.2 ground repair uses two B/In4 accesses and a short
+parallel ground path on In4. With that repair, three refill
+checks preserve all original groups and the exact USB reference.
+The only additional finding is the unused GCLK track end at
+the lower margin. It is replayed as a separate output after the
+104-finding one-open checkpoint. The SCLK-exclusion geometry
+trial exhausts 4,375 states without reaching the driver group.
+
+Compare the four exact obstructions at the minimum west-side
+through-board pocket near (76.950, 5.475) mm with the verified
+TP6 lower lead present. Geometry may temporarily exclude
+`24c4b894-bba6-548d-b2ac-0726a69bacfd` (ROW_01_A),
+`347e585f-8d5a-5eaa-9895-7a6876da08c9` (COL_08_B),
+`47e108ad-20ff-5d69-86db-c0d953d8a5a8` (COL_08_G) and
+`ff651982-f2ad-58cc-90bf-2df983896897` (COL_08_R).
+The complete original row and column groups and electrical
+limits remain mandatory for any physical successor.

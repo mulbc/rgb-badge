@@ -412,3 +412,73 @@ conditional latch approach, the clear top span and the three
 restored groups in place. Seek only the actual `COL_02_G` join.
 Preserve every other connection and check the resulting board
 before qualifying either clock. This comparison remains in RAM.
+
+The full-window column search finds a geometric join from
+U1.15 after 37,292 states. Refill rejects it because it splits
+VLED and ground. Compare the same search while keeping new
+In2 copper away from the rejected diagonal and its nearby
+transition, inside x = 82.50–85.45 and y = 12.30–15.55 mm.
+Require original VLED and ground continuity after refill.
+The reverse approach sees a geometric join after 46,819 states
+and refill rejects it for splitting VLED. Both attempts occupy
+the same In1 crossing near (79.7, 20.3) mm. Test that area
+separately from the In2 guard to locate the actual plane cut.
+
+Layer-by-layer refill reproduces the VLED split with the In1
+subset of each rejected route and the two-pad ground split
+with the forward In2 subset. Neither F.Cu subset splits an
+existing group. The In2-only guard preserves ground on the
+next forward route, but both directions still split VLED.
+Compare both guarded areas together, adding the In1 exclusion
+at x = 78.40–83.10 and y = 19.40–20.80 mm.
+
+Both guards together reconnect the column after 48,427 states.
+Three refills record one matching native and physical open,
+`LED_GCLK`, with all 190 original groups preserved, no orphan
+copper and the same USB reference fill. KiCad retains all 104
+inherited findings and adds seven warnings for unused temporary
+tails and accesses. Clean up only those trial features and
+confirm the exact ledger before qualifying the one-open board.
+
+Cleaning the original seven temporary features leaves five
+revealed dangling leaf segments. Compare pruning these exact
+five warnings in the separate board, keeping every original
+pad group and retained conductor attached. The segments are
+`789421fc-3790-5c3a-90c2-177097170632` and
+`e6de39f5-1e58-55f3-a5a8-398c525de527` on COL_02_G,
+`1bb5ddf2-0998-45bf-8056-af1ed1a08034` and
+`ab7c21f7-432a-49a0-b5a4-1637ffc6511c` on CHARGER_EN2,
+and the trial access leaf `96c6074c-e0a6-5485-9e36-6803b8946bb1`
+on LAT. The charger contacts and existing electrical limits
+must be identical after the change.
+
+The first leaf cleanup preserves one open and reveals the
+next dead ends on the same three nets. Follow only these
+reported branches in the disposable trial. At each refill
+preserve every live pad group and every conductor outside the
+exact pruned items. Stop pruning a branch if it reaches a
+live contact, a net other than the recorded three, or an
+inherited finding. Record the complete changed-copper inventory.
+
+Two reported tracks contain the exact live taps for the new
+routes. Retain the COL_02_G trace from (75.500, 23.850) to
+(75.716666, 21.269696) mm on F.Cu and CHARGER_EN2 from
+(82.000, 4.050) to (82.000, 5.541477) mm on B.Cu. Trim only
+the ends beyond those contacts, and check both exact junctions
+and all original pad groups after refill.
+At the other charger tap, retain the In4 portion from
+(93.302941, 11.677941) to (94.250, 12.625) mm. Removal of
+the entire original interval fails the charger connectivity
+check, so preserve the live portion in the comparison.
+Retain the live In2 COL_02_G portion from (88.950, 9.400)
+to (85.878181, 9.400) mm at the other column tap. Verify
+the junction before treating the last dangling branch as removed.
+
+The cleaned 114 × 35 mm comparison has one matching native
+and independently counted open, `LED_GCLK`, and the exact 104
+inherited DRC findings. The selected 114 × 33 mm checkpoint
+remains unchanged. Replay the full comparison with
+`tools/check-usb-paired-access-study.py --four-edge --wider-outline --include-latch --latch-column-detours --latch-one-open`.
+The comparison changes the physical charger trace and row
+current path. Electrical review, fabrication stack and Gate A
+requirements remain in force.

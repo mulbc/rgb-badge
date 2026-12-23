@@ -26,6 +26,8 @@ REFERENCE_ACCESS_SHA = '6ece28a0d1bf7c2faf6a1f40ebd8d45f0351e7ce905a06a213c4b16f
 LATCH_MODULE_SHA = '9e83d8cf81e71531fe564c55f12b6283b2ed92aea972f271e304e18a39a554a7'
 LATCH_DETOURS_SHA = '1189909604b54aaebbe5c5b58095084501a260bd80faba9551425a20c7e92886'
 LATCH_TOP_SHA = 'd8004ef52e0fc42711e67150ffdcc7c19747547f34aea1a6b82ea65c143b5e59'
+LATCH_ONE_OPEN_SHA = '103d68f5fbf8ac376520fe722788b53ff84c8f6d8cadb24ac9c30e4dea670264'
+GCLK_MODULE_SHA = '297b6875a87100fd29c28d2b94b7c000b7999a7bd551527aa9d3d1948123de16'
 LATCH_MODULE_VIA = 'a5fc9944-ecb9-504c-a8a1-23b86cd5c902'
 
 
@@ -340,10 +342,10 @@ def verify_wider_trial(path, plan, captures, expected_drc, add, move_edge):
     print(f'{result.name}: two opens through three refills, {sum(ledger.values())} findings, '
           f'{fill.Area() / 1e12:.3f} mm² of continuous reference and exact inverse', flush=True)
     if plan.get('latch_column_detours'):
-        verify_latch_column_detours(result, ledger, add)
+        verify_latch_column_detours(result, ledger, add, plan.get('latch_one_open'))
 
 
-def verify_latch_column_detours(path, baseline, add):
+def verify_latch_column_detours(path, baseline, add, one_open):
     review = source.ROOT / 'mechanical/review'
     detours_path = review / 'latch-alternate-column-detours-study.json'
     module_path = review / 'latch-module-front-access-study.json'
@@ -415,10 +417,10 @@ def verify_latch_column_detours(path, baseline, add):
     assert source.fixed_structure(restored) == source.fixed_structure(path)
     print(f'{result.name}: three restored columns, two opens, '
           f'{sum(ledger.values())} findings and exact inverse', flush=True)
-    verify_latch_top_margin(result, ledger, add)
+    verify_latch_top_margin(result, ledger, add, one_open)
 
 
-def verify_latch_top_margin(path, baseline, add):
+def verify_latch_top_margin(path, baseline, add, one_open):
     recipe = source.ROOT / 'mechanical/review/latch-module-top-margin-access-study.json'
     assert source.sha(recipe) == LATCH_TOP_SHA
     plan = json.loads(recipe.read_text())
@@ -466,6 +468,145 @@ def verify_latch_top_margin(path, baseline, add):
     assert source.fixed_structure(restored) == source.fixed_structure(path)
     print(f'{result.name}: module LAT reaches the top margin, two opens, '
           f'{sum(ledger.values())} findings and exact inverse', flush=True)
+    if one_open:
+        temporary = {plan['top_track'], 'b4c8a128-56b0-5333-a30c-c1674c715cb1',
+                     '2646672b-cd27-5056-8494-ba13423386cf'}
+        inherited = Counter()
+        for item, count in ledger.items():
+            if any(marker['uuid'] in temporary for marker in json.loads(item)['items']):
+                continue
+            inherited[item] = count
+        assert sum(inherited.values()) == 104
+        verify_latch_one_open(result, inherited, add)
+
+
+def move_top_edge(board, old_y, new_y, expected_height):
+    moved = 0
+    for edge in board.GetDrawings():
+        if edge.GetLayer() != pcb.Edge_Cuts:
+            continue
+        for point, setter in [(edge.GetStart(), edge.SetStart), (edge.GetEnd(), edge.SetEnd)]:
+            if point.y == old_y:
+                setter(pcb.VECTOR2I(point.x, new_y))
+                moved += 1
+    outline = pcb.SHAPE_POLY_SET()
+    assert moved == 4 and board.GetBoardPolygonOutlines(outline, False)
+    assert (outline.BBox().GetWidth(), outline.BBox().GetHeight()) == (114000000, expected_height)
+
+
+def verify_latch_one_open(path, inherited, add):
+    recipe = source.ROOT / 'mechanical/review/latch-one-open-top-span-study.json'
+    assert source.sha(recipe) == LATCH_ONE_OPEN_SHA
+    plan = json.loads(recipe.read_text())
+    assert plan['parent_study_sha256'] == LATCH_TOP_SHA
+    assert not plan['selected'] and not plan['fabrication_release_allowed']
+    assert plan['outline_iu'] == [114000000, 35000000]
+    old = pcb.LoadBoard(str(path))
+    trial = pcb.LoadBoard(str(path))
+    move_top_edge(trial, 0, -1000000, plan['outline_iu'][1])
+    retired = {row['uuid']: row for row in plan['retired_copper']}
+    removed = [track for track in trial.GetTracks() if track.m_Uuid.AsString() in retired]
+    assert len(removed) == len(retired)
+    signature = source.helper()['signature']
+    for track in removed:
+        assert list(signature(trial, track)) == retired[track.m_Uuid.AsString()]['signature']
+        trial.Remove(track)
+    additions = plan['added_copper']
+    ids = {row['uuid'] for row in additions}
+    assert len(additions) == len(ids)
+    for row in additions:
+        add(trial, row)
+    source.hole_audit(trial, ids)
+    source.new_copper_clearance(trial, dict(poses={}, added_copper=additions))
+    latch = [next(pad.m_Uuid.AsString() for pad in trial.FindFootprintByReference(ref).Pads()
+                  if pad.GetNumber() == pin) for ref, pin in (('U1', '27'), ('R4', '1'))]
+    verify_groups(old, trial, retired.keys(), [],
+                  expected_original_copper=len(list(old.GetTracks())),
+                  expected_original_groups=190, expected_opens=1, joins=[latch])
+    reference, = [zone for zone in trial.Zones()
+                  if zone.GetZoneName() == 'USB lower edge reference trial']
+    original_reference = next(zone for zone in old.Zones() if zone.m_Uuid == reference.m_Uuid)
+    layer = reference.GetLayer()
+    delta = pcb.SHAPE_POLY_SET(reference.GetFilledPolysList(layer))
+    delta.BooleanXor(original_reference.GetFilledPolysList(layer))
+    assert not delta.OutlineCount()
+
+    result = path.with_name('clock-one-open-114x35mm.kicad_pcb')
+    for ext in source.PROFILES:
+        shutil.copyfile(path.with_suffix(ext), result.with_suffix(ext))
+    assert pcb.SaveBoard(str(result), trial)
+    original, copper = map(source.serialized_copper, (path, result))
+    assert copper.keys() - original.keys() == ids
+    assert original.keys() - copper.keys() == retired.keys()
+    assert all(copper[uid] == original[uid] for uid in copper.keys() & original.keys())
+    ledger, _ = drc(result, expected_opens=1)
+    assert ledger == inherited
+    report = json.loads(result.with_suffix('.drc.json').read_text())
+    assert any('Pad 29 [LED_GCLK] of U1' in item['description']
+               for item in report['unconnected_items'][0]['items'])
+
+    inverse = pcb.LoadBoard(str(result))
+    added_tracks = [track for track in inverse.GetTracks() if track.m_Uuid.AsString() in ids]
+    assert len(added_tracks) == len(ids)
+    for track in added_tracks:
+        inverse.Remove(track)
+    for row in retired.values():
+        add(inverse, row)
+    move_top_edge(inverse, -1000000, 0, 34000000)
+    verify_inverse_fill(old, inverse, expected_opens=2)
+    restored = result.with_name(result.stem + '-inverse.kicad_pcb')
+    assert pcb.SaveBoard(str(restored), inverse)
+    assert source.serialized_copper(restored) == original
+    assert source.fixed_structure(restored) == source.fixed_structure(path)
+    print(f'{result.name}: LAT joined, only GCLK open, '
+          f'{sum(ledger.values())} findings and exact inverse', flush=True)
+    verify_gclk_module_access(result, inherited, add)
+
+
+def verify_gclk_module_access(path, inherited, add):
+    recipe = source.ROOT / 'mechanical/review/gclk-module-lower-margin-access-study.json'
+    assert source.sha(recipe) == GCLK_MODULE_SHA
+    plan = json.loads(recipe.read_text())
+    assert plan['parent_study_sha256'] == LATCH_ONE_OPEN_SHA
+    assert not plan['selected'] and not plan['fabrication_release_allowed']
+    old = pcb.LoadBoard(str(path))
+    trial = pcb.LoadBoard(str(path))
+    additions = plan['added_copper']
+    ids = {row['uuid'] for row in additions}
+    assert len(additions) == len(ids) == 11
+    captures = []
+    for row in additions:
+        add(trial, row)
+        net = row['signature'][1]
+        ref, pin = {'LED_GCLK': ('TP6', '1'), 'GND': ('R5', '2')}[net]
+        captures.append((ref, pin, net, row['uuid']))
+    source.hole_audit(trial, ids)
+    source.new_copper_clearance(trial, dict(poses={}, added_copper=additions))
+    verify_groups(old, trial, set(), captures,
+                  expected_original_copper=len(list(old.GetTracks())),
+                  expected_original_groups=189, expected_opens=1)
+    reference, = [zone for zone in trial.Zones()
+                  if zone.GetZoneName() == 'USB lower edge reference trial']
+    old_reference = next(zone for zone in old.Zones() if zone.m_Uuid == reference.m_Uuid)
+    layer = reference.GetLayer()
+    delta = pcb.SHAPE_POLY_SET(reference.GetFilledPolysList(layer))
+    delta.BooleanXor(old_reference.GetFilledPolysList(layer))
+    assert not delta.OutlineCount()
+    result = path.with_name(path.stem + '-gclk-module-access.kicad_pcb')
+    for ext in source.PROFILES:
+        shutil.copyfile(path.with_suffix(ext), result.with_suffix(ext))
+    assert pcb.SaveBoard(str(result), trial)
+    original, copper = map(source.serialized_copper, (path, result))
+    assert copper.keys() - original.keys() == ids
+    assert all(copper[uid] == row for uid, row in original.items())
+    assert source.fixed_structure(result) == source.fixed_structure(path)
+    ledger, _ = drc(result, expected_opens=1)
+    assert not inherited - ledger
+    extra, = [json.loads(row) for row in (ledger - inherited).elements()]
+    assert extra['type'] == 'track_dangling' and len(extra['items']) == 1
+    assert extra['items'][0]['uuid'] == plan['gclk_tip']
+    print(f'{result.name}: module GCLK reaches the lower margin with the R5 ground path intact',
+          flush=True)
 
 
 def verify_variant(parent, plan, baseline, with_captures, latch=None):
@@ -598,6 +739,8 @@ def main():
                         help='Build and verify the unselected 114 × 34 mm USB reference trial with --four-edge')
     parser.add_argument('--latch-column-detours', action='store_true',
                         help='Replay the alternate latch access and three restored LED columns')
+    parser.add_argument('--latch-one-open', action='store_true',
+                        help='Replay the complete latch route on the disposable 114 × 35 mm outline')
     extent = parser.add_mutually_exclusive_group()
     extent.add_argument('--dminus-midboard', action='store_true',
                         help='Extend the front-side D− access to the verified midboard endpoint')
@@ -616,6 +759,8 @@ def main():
         parser.error('--reference-access and --wider-outline require --four-edge')
     if args.latch_column_detours and not (args.wider_outline and args.include_latch):
         parser.error('--latch-column-detours requires --wider-outline and --include-latch')
+    if args.latch_one_open and not args.latch_column_detours:
+        parser.error('--latch-one-open requires --latch-column-detours')
     project = source.ROOT
     folder = project / 'mechanical/review'
     both_midboard = args.usb_midboard or args.midboard_connector
@@ -706,6 +851,7 @@ def main():
     if args.wider_outline:
         plan['move_edge'] = bridge['move_lower_edge']
         plan['latch_column_detours'] = args.latch_column_detours
+        plan['latch_one_open'] = args.latch_one_open
     bridge['verify_bridge_study'](
         source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb'), include_sclk=True)
     parent = project / 'hardware/coupon/rev-a/build/th1-bridge-replay/sclk-four-open-trial.kicad_pcb'
