@@ -1,0 +1,1206 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-04",
+  "fabrication_release_allowed": false,
+  "interpretation": "Finite unsuccessful searches only; no route, no adopted narrow rule. The separately authorized ADR0383 coupled replacement is outside this unchanged-source snapshot.",
+  "local_screens": [
+    {
+      "path": "hardware/coupon/rev-a/build/led-lat-12-discovery/fine-access.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "clear_capture_iu": null,
+        "close_drill_policy": "conservative reject all; any success must pass global supported-span hole audit",
+        "expanded_or_queued": 7038,
+        "fabrication_release_allowed": false,
+        "foreign_blockers": [
+          [
+            "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee",
+            2058
+          ],
+          [
+            "b8bfafc1-60a9-53ab-a8e7-f3ebe99f7295",
+            1722
+          ],
+          [
+            "e7d73f36-70c0-5722-abf6-4b77093b18a2",
+            1366
+          ],
+          [
+            "df5724e4-dc31-4269-9a45-13d0073f902d",
+            848
+          ],
+          [
+            "2966644c-8926-53da-b492-45a0b792bff9",
+            614
+          ],
+          [
+            "1d156336-1523-50d9-800d-45ae98fbf560",
+            439
+          ],
+          [
+            "ca13cbaa-a9e0-5668-acb9-82a474545ed8",
+            379
+          ],
+          [
+            "1bb5ddf2-0998-45bf-8056-af1ed1a08034",
+            108
+          ],
+          [
+            "2babf65b-6dc1-5134-ab72-b91e140c4e16",
+            53
+          ],
+          [
+            "ac978873-bd09-5af7-8b70-05dca20f8a95",
+            39
+          ]
+        ],
+        "frontier": 0,
+        "grid_iu": 5000,
+        "native_opens": 12,
+        "path_iu": [],
+        "pcb_written": false,
+        "selected": false,
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77"
+      },
+      "sha256": "8e51d99b3a01f179f388acdd8c7f8ad12214a2704e60f9e4c008ec2ad2a2ee5e"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/led-lat-12-discovery/fine-access-supported.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "blocker_objects": {
+          "1bb5ddf2-0998-45bf-8056-af1ed1a08034": [
+            "PCB_TRACK",
+            "CHARGER_EN2",
+            [
+              82025000,
+              8500000
+            ]
+          ],
+          "1d156336-1523-50d9-800d-45ae98fbf560": [
+            "PCB_TRACK",
+            "COL_05_R",
+            [
+              85400000,
+              9400000
+            ]
+          ],
+          "2966644c-8926-53da-b492-45a0b792bff9": [
+            "PCB_TRACK",
+            "LED_SIN",
+            [
+              84250000,
+              8900000
+            ]
+          ],
+          "2babf65b-6dc1-5134-ab72-b91e140c4e16": [
+            "PCB_TRACK",
+            "LED_SIN",
+            [
+              84250000,
+              8375000
+            ]
+          ],
+          "ac978873-bd09-5af7-8b70-05dca20f8a95": [
+            "PCB_TRACK",
+            "+3V3_APP",
+            [
+              83500000,
+              8199999
+            ]
+          ],
+          "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee": [
+            "PCB_TRACK",
+            "COL_05_B",
+            [
+              84750000,
+              8900000
+            ]
+          ],
+          "b8bfafc1-60a9-53ab-a8e7-f3ebe99f7295": [
+            "PAD",
+            "LED_SCLK",
+            [
+              83250000,
+              8900000
+            ]
+          ],
+          "ca13cbaa-a9e0-5668-acb9-82a474545ed8": [
+            "PCB_VIA",
+            "+3V3_APP",
+            [
+              83500000,
+              8199999
+            ]
+          ],
+          "df5724e4-dc31-4269-9a45-13d0073f902d": [
+            "PCB_TRACK",
+            "CHARGER_EN2",
+            [
+              83375000,
+              9850000
+            ]
+          ],
+          "e7d73f36-70c0-5722-abf6-4b77093b18a2": [
+            "PAD",
+            "LED_SIN",
+            [
+              84250000,
+              8900000
+            ]
+          ]
+        },
+        "clear_capture_iu": null,
+        "close_drill_policy": "actual supported disjoint/adjacent outer cases only",
+        "expanded_or_queued": 7038,
+        "fabrication_release_allowed": false,
+        "foreign_blockers": [
+          [
+            "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee",
+            2058
+          ],
+          [
+            "b8bfafc1-60a9-53ab-a8e7-f3ebe99f7295",
+            1722
+          ],
+          [
+            "e7d73f36-70c0-5722-abf6-4b77093b18a2",
+            1366
+          ],
+          [
+            "df5724e4-dc31-4269-9a45-13d0073f902d",
+            848
+          ],
+          [
+            "2966644c-8926-53da-b492-45a0b792bff9",
+            614
+          ],
+          [
+            "1d156336-1523-50d9-800d-45ae98fbf560",
+            439
+          ],
+          [
+            "ca13cbaa-a9e0-5668-acb9-82a474545ed8",
+            379
+          ],
+          [
+            "1bb5ddf2-0998-45bf-8056-af1ed1a08034",
+            108
+          ],
+          [
+            "2babf65b-6dc1-5134-ab72-b91e140c4e16",
+            53
+          ],
+          [
+            "ac978873-bd09-5af7-8b70-05dca20f8a95",
+            39
+          ]
+        ],
+        "frontier": 0,
+        "grid_iu": 5000,
+        "native_opens": 12,
+        "path_iu": [],
+        "pcb_written": false,
+        "selected": false,
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "statistics": {}
+      },
+      "sha256": "af9238924243b7c2daededaa97f9cc90774906b55b499b1ed735a434150bef9a"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/led-lat-12-discovery/fine-access-neck.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "blocker_objects": {
+          "1bb5ddf2-0998-45bf-8056-af1ed1a08034": [
+            "PCB_TRACK",
+            "CHARGER_EN2",
+            [
+              82025000,
+              8500000
+            ]
+          ],
+          "1d156336-1523-50d9-800d-45ae98fbf560": [
+            "PCB_TRACK",
+            "COL_05_R",
+            [
+              85400000,
+              9400000
+            ]
+          ],
+          "1f22f6fc-284c-5d84-bdc9-1a7e6527462c": [
+            "PCB_TRACK",
+            "+3V3_APP",
+            [
+              83500000,
+              8150000
+            ]
+          ],
+          "2966644c-8926-53da-b492-45a0b792bff9": [
+            "PCB_TRACK",
+            "LED_SIN",
+            [
+              84250000,
+              8900000
+            ]
+          ],
+          "2babf65b-6dc1-5134-ab72-b91e140c4e16": [
+            "PCB_TRACK",
+            "LED_SIN",
+            [
+              84250000,
+              8375000
+            ]
+          ],
+          "2fafb801-c1ff-5e85-968d-2f42c5522e43": [
+            "PAD",
+            "COL_05_B",
+            [
+              84750000,
+              8900000
+            ]
+          ],
+          "85cef0fe-7e78-5860-afa5-340e1d65346b": [
+            "PCB_TRACK",
+            "+3V3_APP",
+            [
+              83450000,
+              8150000
+            ]
+          ],
+          "ac978873-bd09-5af7-8b70-05dca20f8a95": [
+            "PCB_TRACK",
+            "+3V3_APP",
+            [
+              83500000,
+              8199999
+            ]
+          ],
+          "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee": [
+            "PCB_TRACK",
+            "COL_05_B",
+            [
+              84750000,
+              8900000
+            ]
+          ],
+          "b8bfafc1-60a9-53ab-a8e7-f3ebe99f7295": [
+            "PAD",
+            "LED_SCLK",
+            [
+              83250000,
+              8900000
+            ]
+          ],
+          "ca13cbaa-a9e0-5668-acb9-82a474545ed8": [
+            "PCB_VIA",
+            "+3V3_APP",
+            [
+              83500000,
+              8199999
+            ]
+          ],
+          "df5724e4-dc31-4269-9a45-13d0073f902d": [
+            "PCB_TRACK",
+            "CHARGER_EN2",
+            [
+              83375000,
+              9850000
+            ]
+          ],
+          "e7d73f36-70c0-5722-abf6-4b77093b18a2": [
+            "PAD",
+            "LED_SIN",
+            [
+              84250000,
+              8900000
+            ]
+          ]
+        },
+        "clear_capture_iu": null,
+        "close_drill_policy": "actual supported disjoint/adjacent outer cases only",
+        "expanded_or_queued": 12432,
+        "fabrication_release_allowed": false,
+        "foreign_blockers": [
+          [
+            "b8bfafc1-60a9-53ab-a8e7-f3ebe99f7295",
+            2908
+          ],
+          [
+            "df5724e4-dc31-4269-9a45-13d0073f902d",
+            2541
+          ],
+          [
+            "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee",
+            2058
+          ],
+          [
+            "e7d73f36-70c0-5722-abf6-4b77093b18a2",
+            1990
+          ],
+          [
+            "2966644c-8926-53da-b492-45a0b792bff9",
+            1455
+          ],
+          [
+            "ca13cbaa-a9e0-5668-acb9-82a474545ed8",
+            505
+          ],
+          [
+            "1f22f6fc-284c-5d84-bdc9-1a7e6527462c",
+            505
+          ],
+          [
+            "1bb5ddf2-0998-45bf-8056-af1ed1a08034",
+            500
+          ],
+          [
+            "1d156336-1523-50d9-800d-45ae98fbf560",
+            439
+          ],
+          [
+            "2babf65b-6dc1-5134-ab72-b91e140c4e16",
+            303
+          ],
+          [
+            "85cef0fe-7e78-5860-afa5-340e1d65346b",
+            84
+          ],
+          [
+            "ac978873-bd09-5af7-8b70-05dca20f8a95",
+            39
+          ],
+          [
+            "2fafb801-c1ff-5e85-968d-2f42c5522e43",
+            1
+          ]
+        ],
+        "frontier": 0,
+        "grid_iu": 5000,
+        "length_mm": 0.0,
+        "native_opens": 12,
+        "neck_width_iu": 120000,
+        "partial_only": true,
+        "path_iu": [],
+        "pcb_written": false,
+        "selected": false,
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "statistics": {}
+      },
+      "sha256": "ca07d9644ccc70cf81e6ae1a6d8dced7351a152db11dcfadfa9b5798030155a6"
+    }
+  ],
+  "native_opens": 12,
+  "new_selected_copper": 0,
+  "original_groups": 200,
+  "pcb_written": false,
+  "physical_opens": 12,
+  "retained_source_copper": 19653,
+  "searches": [
+    {
+      "path": "hardware/coupon/rev-a/build/esp-en-12-discovery/lower-forward.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_copper": [],
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "ESP_EN"
+        ],
+        "board_sha256": null,
+        "clear_via_candidates": 11833,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "full_new_copper_clearance": {
+          "checked_new_conductors_and_moved_pads": 0,
+          "numerical_collision_threshold_iu": 199990,
+          "ordinary_clearance_mm": 0.2
+        },
+        "grid_mm": 0.025,
+        "heuristic": "weighted_scaled_empty_grid_eight_neighbour",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 33475560,
+        "hole_audit": {
+          "aligned_adjacent_stacks": [],
+          "disjoint_supported_close_pairs": [],
+          "fabrication_qualified": false,
+          "minimum_unchanged_hole_clearance_mm": 0.25,
+          "other_close_pairs": 0
+        },
+        "kicad_version": "10.0.6",
+        "main_cc1_pads": 3,
+        "main_cc2_pads": 3,
+        "main_charger_reference_pads": 3,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 600000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 6188,
+          "native_clear_masked_points": 2178,
+          "native_edge_queries": 6188,
+          "native_point_queries": 19696
+        },
+        "new_copper_clearance_pass": true,
+        "new_holes": 0,
+        "open_edges": 12,
+        "original_groups": 200,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 12,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": false,
+        "routes": [
+          {
+            "expanded_nodes": 600001,
+            "net": "ESP_EN",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U51",
+              "3"
+            ]
+          }
+        ],
+        "search_tool_sha256": "d32510b4806a755ae487c29b55821596aa4864692096f2e366b3effca327d1f9",
+        "search_weight": 6.0,
+        "selected": false,
+        "source_reference": "U51",
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "split_source_groups": [],
+        "status": "UNSELECTED_ADR0377_RAM_GEOMETRY",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tool_source_sha256": {
+          "hardware/coupon/rev-a/build/esp-en-12-discovery/route.py": "d32510b4806a755ae487c29b55821596aa4864692096f2e366b3effca327d1f9",
+          "tools/generate-colour-fanout-grid-trial.py": "8bca8c0edd3d981dadb5f3fca8b34689bc3280a1e7e3fdbcb3780b59f1aa76f2",
+          "tools/generate-paired-charger-114mm-routing.py": "807eaba5aea8e92ecbf514ca16ab767c30d006703c6697a9fec10cf2e46e1441",
+          "tools/routing_clearance.py": "d1797c13ac7f5df4d066fc5e245fb143a67f002ad6bf7c0a67b96ff456d7db91",
+          "tools/routing_contact_endpoints.py": "049f65e4cb2c5bec9dc1110d38113f4033b8f987fce763b76b9cc1a5cb5d0d70",
+          "tools/routing_goal_distance.py": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+          "tools/routing_group_targets.py": "ce0385afd0fd66baeb3731883677ea71c5175c61d2afba24a400f1d80cfba9bc",
+          "tools/routing_zone_targets.py": "11a75781e561cb9ef59098af2c208c3ebc294d73ef4100b95ad012f07d5e049e"
+        },
+        "tracks_and_vias": 19653,
+        "unattached_source_copper": [],
+        "via_candidates_tested": 13774,
+        "width_mm": 0.2
+      },
+      "sha256": "5d4d27869192e7d2b215cc4001fcdc83686874b15f605fa2e17ec7f739346852"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/esp-en-12-discovery/full-forward.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_copper": [],
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "ESP_EN"
+        ],
+        "board_sha256": null,
+        "clear_via_candidates": 16384,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "full_new_copper_clearance": {
+          "checked_new_conductors_and_moved_pads": 0,
+          "numerical_collision_threshold_iu": 199990,
+          "ordinary_clearance_mm": 0.2
+        },
+        "grid_mm": 0.025,
+        "heuristic": "weighted_scaled_empty_grid_eight_neighbour",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 100426680,
+        "hole_audit": {
+          "aligned_adjacent_stacks": [],
+          "disjoint_supported_close_pairs": [],
+          "fabrication_qualified": false,
+          "minimum_unchanged_hole_clearance_mm": 0.25,
+          "other_close_pairs": 0
+        },
+        "kicad_version": "10.0.6",
+        "main_cc1_pads": 3,
+        "main_cc2_pads": 3,
+        "main_charger_reference_pads": 3,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 600000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 5329,
+          "native_clear_masked_points": 2222,
+          "native_edge_queries": 5329,
+          "native_point_queries": 43056
+        },
+        "new_copper_clearance_pass": true,
+        "new_holes": 0,
+        "open_edges": 12,
+        "original_groups": 200,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 12,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": false,
+        "routes": [
+          {
+            "expanded_nodes": 600001,
+            "net": "ESP_EN",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U51",
+              "3"
+            ]
+          }
+        ],
+        "search_tool_sha256": "d32510b4806a755ae487c29b55821596aa4864692096f2e366b3effca327d1f9",
+        "search_weight": 6.0,
+        "selected": false,
+        "source_reference": "U51",
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "split_source_groups": [],
+        "status": "UNSELECTED_ADR0377_RAM_GEOMETRY",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tool_source_sha256": {
+          "hardware/coupon/rev-a/build/esp-en-12-discovery/route.py": "d32510b4806a755ae487c29b55821596aa4864692096f2e366b3effca327d1f9",
+          "tools/generate-colour-fanout-grid-trial.py": "8bca8c0edd3d981dadb5f3fca8b34689bc3280a1e7e3fdbcb3780b59f1aa76f2",
+          "tools/generate-paired-charger-114mm-routing.py": "807eaba5aea8e92ecbf514ca16ab767c30d006703c6697a9fec10cf2e46e1441",
+          "tools/routing_clearance.py": "d1797c13ac7f5df4d066fc5e245fb143a67f002ad6bf7c0a67b96ff456d7db91",
+          "tools/routing_contact_endpoints.py": "049f65e4cb2c5bec9dc1110d38113f4033b8f987fce763b76b9cc1a5cb5d0d70",
+          "tools/routing_goal_distance.py": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+          "tools/routing_group_targets.py": "ce0385afd0fd66baeb3731883677ea71c5175c61d2afba24a400f1d80cfba9bc",
+          "tools/routing_zone_targets.py": "11a75781e561cb9ef59098af2c208c3ebc294d73ef4100b95ad012f07d5e049e"
+        },
+        "tracks_and_vias": 19653,
+        "unattached_source_copper": [],
+        "via_candidates_tested": 20028,
+        "width_mm": 0.2
+      },
+      "sha256": "5a4f03c0d5ea737cc6883a58d42f1e825395f1a5e986f45eeee8b86039daaa30"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/esp-en-12-discovery/full-reverse.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_copper": [],
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "ESP_EN"
+        ],
+        "board_sha256": null,
+        "clear_via_candidates": 11515,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "full_new_copper_clearance": {
+          "checked_new_conductors_and_moved_pads": 0,
+          "numerical_collision_threshold_iu": 199990,
+          "ordinary_clearance_mm": 0.2
+        },
+        "grid_mm": 0.025,
+        "heuristic": "weighted_scaled_empty_grid_eight_neighbour",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 100426680,
+        "hole_audit": {
+          "aligned_adjacent_stacks": [],
+          "disjoint_supported_close_pairs": [],
+          "fabrication_qualified": false,
+          "minimum_unchanged_hole_clearance_mm": 0.25,
+          "other_close_pairs": 0
+        },
+        "kicad_version": "10.0.6",
+        "main_cc1_pads": 3,
+        "main_cc2_pads": 3,
+        "main_charger_reference_pads": 3,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 600000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 12847,
+          "native_clear_masked_points": 4620,
+          "native_edge_queries": 12847,
+          "native_point_queries": 56850
+        },
+        "new_copper_clearance_pass": true,
+        "new_holes": 0,
+        "open_edges": 12,
+        "original_groups": 200,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 12,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": true,
+        "routes": [
+          {
+            "expanded_nodes": 600001,
+            "net": "ESP_EN",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U51",
+              "3"
+            ]
+          }
+        ],
+        "search_tool_sha256": "d32510b4806a755ae487c29b55821596aa4864692096f2e366b3effca327d1f9",
+        "search_weight": 6.0,
+        "selected": false,
+        "source_reference": "U51",
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "split_source_groups": [],
+        "status": "UNSELECTED_ADR0377_RAM_GEOMETRY",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tool_source_sha256": {
+          "hardware/coupon/rev-a/build/esp-en-12-discovery/route.py": "d32510b4806a755ae487c29b55821596aa4864692096f2e366b3effca327d1f9",
+          "tools/generate-colour-fanout-grid-trial.py": "8bca8c0edd3d981dadb5f3fca8b34689bc3280a1e7e3fdbcb3780b59f1aa76f2",
+          "tools/generate-paired-charger-114mm-routing.py": "807eaba5aea8e92ecbf514ca16ab767c30d006703c6697a9fec10cf2e46e1441",
+          "tools/routing_clearance.py": "d1797c13ac7f5df4d066fc5e245fb143a67f002ad6bf7c0a67b96ff456d7db91",
+          "tools/routing_contact_endpoints.py": "049f65e4cb2c5bec9dc1110d38113f4033b8f987fce763b76b9cc1a5cb5d0d70",
+          "tools/routing_goal_distance.py": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+          "tools/routing_group_targets.py": "ce0385afd0fd66baeb3731883677ea71c5175c61d2afba24a400f1d80cfba9bc",
+          "tools/routing_zone_targets.py": "11a75781e561cb9ef59098af2c208c3ebc294d73ef4100b95ad012f07d5e049e"
+        },
+        "tracks_and_vias": 19653,
+        "unattached_source_copper": [],
+        "via_candidates_tested": 19659,
+        "width_mm": 0.2
+      },
+      "sha256": "3dc4caae836f6932eaf153da824c4fefaa73c159a7442b9292d59b5a29125c6e"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/esp-en-12-discovery/through-forward.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_copper": [],
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "ESP_EN"
+        ],
+        "board_sha256": null,
+        "clear_via_candidates": 1,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "full_new_copper_clearance": {
+          "checked_new_conductors_and_moved_pads": 0,
+          "numerical_collision_threshold_iu": 199990,
+          "ordinary_clearance_mm": 0.2
+        },
+        "grid_mm": 0.025,
+        "heuristic": "weighted_scaled_empty_grid_eight_neighbour",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 33475560,
+        "hole_audit": {
+          "aligned_adjacent_stacks": [],
+          "disjoint_supported_close_pairs": [],
+          "fabrication_qualified": false,
+          "minimum_unchanged_hole_clearance_mm": 0.25,
+          "other_close_pairs": 0
+        },
+        "kicad_version": "10.0.6",
+        "main_cc1_pads": 3,
+        "main_cc2_pads": 3,
+        "main_charger_reference_pads": 3,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 600000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 4679,
+          "native_clear_masked_points": 1558,
+          "native_edge_queries": 4679,
+          "native_point_queries": 26457
+        },
+        "new_copper_clearance_pass": true,
+        "new_holes": 0,
+        "open_edges": 12,
+        "original_groups": 200,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 12,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": false,
+        "routes": [
+          {
+            "expanded_nodes": 600001,
+            "net": "ESP_EN",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U51",
+              "3"
+            ]
+          }
+        ],
+        "search_tool_sha256": "7ee2ac0f9ec4a1b42c8952bd1214f8a34ef591d3f83564c21959255dfa1ca40f",
+        "search_weight": 6.0,
+        "selected": false,
+        "source_reference": "U51",
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "split_source_groups": [],
+        "status": "UNSELECTED_ADR0379_RAM_GEOMETRY",
+        "through_diameter_drill_mm": [
+          0.5,
+          0.3
+        ],
+        "through_vias_enabled": true,
+        "tool_source_sha256": {
+          "hardware/coupon/rev-a/build/esp-en-12-discovery/through.py": "7ee2ac0f9ec4a1b42c8952bd1214f8a34ef591d3f83564c21959255dfa1ca40f",
+          "tools/generate-colour-fanout-grid-trial.py": "8bca8c0edd3d981dadb5f3fca8b34689bc3280a1e7e3fdbcb3780b59f1aa76f2",
+          "tools/generate-paired-charger-114mm-routing.py": "807eaba5aea8e92ecbf514ca16ab767c30d006703c6697a9fec10cf2e46e1441",
+          "tools/routing_clearance.py": "d1797c13ac7f5df4d066fc5e245fb143a67f002ad6bf7c0a67b96ff456d7db91",
+          "tools/routing_contact_endpoints.py": "049f65e4cb2c5bec9dc1110d38113f4033b8f987fce763b76b9cc1a5cb5d0d70",
+          "tools/routing_goal_distance.py": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+          "tools/routing_group_targets.py": "ce0385afd0fd66baeb3731883677ea71c5175c61d2afba24a400f1d80cfba9bc",
+          "tools/routing_zone_targets.py": "11a75781e561cb9ef59098af2c208c3ebc294d73ef4100b95ad012f07d5e049e"
+        },
+        "tracks_and_vias": 19653,
+        "unattached_source_copper": [],
+        "via_candidates_tested": 2672,
+        "width_mm": 0.2
+      },
+      "sha256": "207138f5ce7a0aac34eb98fe387a1462a700b9461c76cb7077ae34b6ee731f8c"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/esp-en-12-discovery/deeper-forward.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_copper": [],
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "ESP_EN"
+        ],
+        "board_sha256": null,
+        "clear_via_candidates": 53811,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "full_new_copper_clearance": {
+          "checked_new_conductors_and_moved_pads": 0,
+          "numerical_collision_threshold_iu": 199990,
+          "ordinary_clearance_mm": 0.2
+        },
+        "grid_mm": 0.025,
+        "heuristic": "weighted_scaled_empty_grid_eight_neighbour",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 100426680,
+        "hole_audit": {
+          "aligned_adjacent_stacks": [],
+          "disjoint_supported_close_pairs": [],
+          "fabrication_qualified": false,
+          "minimum_unchanged_hole_clearance_mm": 0.25,
+          "other_close_pairs": 0
+        },
+        "kicad_version": "10.0.6",
+        "main_cc1_pads": 3,
+        "main_cc2_pads": 3,
+        "main_charger_reference_pads": 3,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 2000000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 17372,
+          "native_clear_masked_points": 5992,
+          "native_edge_queries": 17372,
+          "native_point_queries": 115305
+        },
+        "new_copper_clearance_pass": true,
+        "new_holes": 0,
+        "open_edges": 12,
+        "original_groups": 200,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 12,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": false,
+        "routes": [
+          {
+            "expanded_nodes": 2000001,
+            "net": "ESP_EN",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U51",
+              "3"
+            ]
+          }
+        ],
+        "search_tool_sha256": "5150c008ecacab7e04796f1ae7fdd028242aee5cde91d0f87be44efca89747bf",
+        "search_weight": 6.0,
+        "selected": false,
+        "source_reference": "U51",
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "split_source_groups": [],
+        "status": "UNSELECTED_ADR0380_RAM_GEOMETRY",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tool_source_sha256": {
+          "hardware/coupon/rev-a/build/esp-en-12-discovery/deeper.py": "5150c008ecacab7e04796f1ae7fdd028242aee5cde91d0f87be44efca89747bf",
+          "tools/generate-colour-fanout-grid-trial.py": "8bca8c0edd3d981dadb5f3fca8b34689bc3280a1e7e3fdbcb3780b59f1aa76f2",
+          "tools/generate-paired-charger-114mm-routing.py": "807eaba5aea8e92ecbf514ca16ab767c30d006703c6697a9fec10cf2e46e1441",
+          "tools/routing_clearance.py": "d1797c13ac7f5df4d066fc5e245fb143a67f002ad6bf7c0a67b96ff456d7db91",
+          "tools/routing_contact_endpoints.py": "049f65e4cb2c5bec9dc1110d38113f4033b8f987fce763b76b9cc1a5cb5d0d70",
+          "tools/routing_goal_distance.py": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+          "tools/routing_group_targets.py": "ce0385afd0fd66baeb3731883677ea71c5175c61d2afba24a400f1d80cfba9bc",
+          "tools/routing_zone_targets.py": "11a75781e561cb9ef59098af2c208c3ebc294d73ef4100b95ad012f07d5e049e"
+        },
+        "tracks_and_vias": 19653,
+        "unattached_source_copper": [],
+        "via_candidates_tested": 65656,
+        "width_mm": 0.2
+      },
+      "sha256": "b24866d76a135f38626cb0fbef1b5f8f8c114fa9532ff7314b7f8b9085406214"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/esp-en-12-discovery/deeper-reverse.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_copper": [],
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "ESP_EN"
+        ],
+        "board_sha256": null,
+        "clear_via_candidates": 11856,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "full_new_copper_clearance": {
+          "checked_new_conductors_and_moved_pads": 0,
+          "numerical_collision_threshold_iu": 199990,
+          "ordinary_clearance_mm": 0.2
+        },
+        "grid_mm": 0.025,
+        "heuristic": "weighted_scaled_empty_grid_eight_neighbour",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 100426680,
+        "hole_audit": {
+          "aligned_adjacent_stacks": [],
+          "disjoint_supported_close_pairs": [],
+          "fabrication_qualified": false,
+          "minimum_unchanged_hole_clearance_mm": 0.25,
+          "other_close_pairs": 0
+        },
+        "kicad_version": "10.0.6",
+        "main_cc1_pads": 3,
+        "main_cc2_pads": 3,
+        "main_charger_reference_pads": 3,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 2000000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 14663,
+          "native_clear_masked_points": 5104,
+          "native_edge_queries": 14663,
+          "native_point_queries": 70774
+        },
+        "new_copper_clearance_pass": true,
+        "new_holes": 0,
+        "open_edges": 12,
+        "original_groups": 200,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 12,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": true,
+        "routes": [
+          {
+            "expanded_nodes": 2000001,
+            "net": "ESP_EN",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U51",
+              "3"
+            ]
+          }
+        ],
+        "search_tool_sha256": "5150c008ecacab7e04796f1ae7fdd028242aee5cde91d0f87be44efca89747bf",
+        "search_weight": 6.0,
+        "selected": false,
+        "source_reference": "U51",
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "split_source_groups": [],
+        "status": "UNSELECTED_ADR0380_RAM_GEOMETRY",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tool_source_sha256": {
+          "hardware/coupon/rev-a/build/esp-en-12-discovery/deeper.py": "5150c008ecacab7e04796f1ae7fdd028242aee5cde91d0f87be44efca89747bf",
+          "tools/generate-colour-fanout-grid-trial.py": "8bca8c0edd3d981dadb5f3fca8b34689bc3280a1e7e3fdbcb3780b59f1aa76f2",
+          "tools/generate-paired-charger-114mm-routing.py": "807eaba5aea8e92ecbf514ca16ab767c30d006703c6697a9fec10cf2e46e1441",
+          "tools/routing_clearance.py": "d1797c13ac7f5df4d066fc5e245fb143a67f002ad6bf7c0a67b96ff456d7db91",
+          "tools/routing_contact_endpoints.py": "049f65e4cb2c5bec9dc1110d38113f4033b8f987fce763b76b9cc1a5cb5d0d70",
+          "tools/routing_goal_distance.py": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+          "tools/routing_group_targets.py": "ce0385afd0fd66baeb3731883677ea71c5175c61d2afba24a400f1d80cfba9bc",
+          "tools/routing_zone_targets.py": "11a75781e561cb9ef59098af2c208c3ebc294d73ef4100b95ad012f07d5e049e"
+        },
+        "tracks_and_vias": 19653,
+        "unattached_source_copper": [],
+        "via_candidates_tested": 21145,
+        "width_mm": 0.2
+      },
+      "sha256": "3edcc983bc3d560b63eafd56fc603d56ac08b8cf87db1c1ec2391656e28efa5c"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/led-lat-12-discovery/full-forward.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_copper": [],
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "LED_LAT"
+        ],
+        "board_sha256": null,
+        "clear_via_candidates": 0,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "full_new_copper_clearance": {
+          "checked_new_conductors_and_moved_pads": 0,
+          "numerical_collision_threshold_iu": 199990,
+          "ordinary_clearance_mm": 0.2
+        },
+        "grid_mm": 0.025,
+        "heuristic": "weighted_scaled_empty_grid_eight_neighbour",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 100426680,
+        "hole_audit": {
+          "aligned_adjacent_stacks": [],
+          "disjoint_supported_close_pairs": [],
+          "fabrication_qualified": false,
+          "minimum_unchanged_hole_clearance_mm": 0.25,
+          "other_close_pairs": 0
+        },
+        "kicad_version": "10.0.6",
+        "main_cc1_pads": 3,
+        "main_cc2_pads": 3,
+        "main_charger_reference_pads": 3,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 600000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 381,
+          "native_clear_masked_points": 244,
+          "native_edge_queries": 381,
+          "native_point_queries": 1908
+        },
+        "new_copper_clearance_pass": true,
+        "new_holes": 0,
+        "open_edges": 12,
+        "original_groups": 200,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 12,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": false,
+        "routes": [
+          {
+            "expanded_nodes": 299,
+            "net": "LED_LAT",
+            "routed": false,
+            "search_outcome": "exhausted_grid",
+            "source": [
+              "U1",
+              "27"
+            ]
+          }
+        ],
+        "search_tool_sha256": "ce93db7d76a00560fa9a6dff659ffc60190d676a74c4e6e53a3bdd3c96c574b3",
+        "search_weight": 6.0,
+        "selected": false,
+        "source_reference": "U1",
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "split_source_groups": [],
+        "status": "UNSELECTED_ADR0378_RAM_GEOMETRY",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tool_source_sha256": {
+          "hardware/coupon/rev-a/build/led-lat-12-discovery/route.py": "ce93db7d76a00560fa9a6dff659ffc60190d676a74c4e6e53a3bdd3c96c574b3",
+          "tools/generate-colour-fanout-grid-trial.py": "8bca8c0edd3d981dadb5f3fca8b34689bc3280a1e7e3fdbcb3780b59f1aa76f2",
+          "tools/generate-paired-charger-114mm-routing.py": "807eaba5aea8e92ecbf514ca16ab767c30d006703c6697a9fec10cf2e46e1441",
+          "tools/routing_clearance.py": "d1797c13ac7f5df4d066fc5e245fb143a67f002ad6bf7c0a67b96ff456d7db91",
+          "tools/routing_contact_endpoints.py": "049f65e4cb2c5bec9dc1110d38113f4033b8f987fce763b76b9cc1a5cb5d0d70",
+          "tools/routing_goal_distance.py": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+          "tools/routing_group_targets.py": "ce0385afd0fd66baeb3731883677ea71c5175c61d2afba24a400f1d80cfba9bc",
+          "tools/routing_zone_targets.py": "11a75781e561cb9ef59098af2c208c3ebc294d73ef4100b95ad012f07d5e049e"
+        },
+        "tracks_and_vias": 19653,
+        "unattached_source_copper": [],
+        "via_candidates_tested": 0,
+        "width_mm": 0.2
+      },
+      "sha256": "054eb4beb336b2845aa98f1e8352d866bf7bb055c452dddcdc1b705f8dbb5812"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/led-lat-12-discovery/full-reverse.json",
+      "result": {
+        "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+        "added_copper": [],
+        "added_tracks_and_vias": 0,
+        "all_group_targets": true,
+        "allowed_nets": [
+          "LED_LAT"
+        ],
+        "board_sha256": null,
+        "clear_via_candidates": 14449,
+        "clearance_mm": 0.2,
+        "complete_restoration": false,
+        "conductor_mm": 0,
+        "connected_copper_endpoints": true,
+        "exact_native_grid_fallback": true,
+        "fabrication_release_allowed": false,
+        "full_new_copper_clearance": {
+          "checked_new_conductors_and_moved_pads": 0,
+          "numerical_collision_threshold_iu": 199990,
+          "ordinary_clearance_mm": 0.2
+        },
+        "grid_mm": 0.025,
+        "heuristic": "weighted_scaled_empty_grid_eight_neighbour",
+        "heuristic_sha256": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+        "heuristic_storage_bytes": 100426680,
+        "hole_audit": {
+          "aligned_adjacent_stacks": [],
+          "disjoint_supported_close_pairs": [],
+          "fabrication_qualified": false,
+          "minimum_unchanged_hole_clearance_mm": 0.25,
+          "other_close_pairs": 0
+        },
+        "kicad_version": "10.0.6",
+        "main_cc1_pads": 3,
+        "main_cc2_pads": 3,
+        "main_charger_reference_pads": 3,
+        "main_gauge_pads": 2,
+        "main_ground_pads": 197,
+        "main_usb_pads": 33,
+        "main_vled_pads": 42,
+        "max_nodes": 600000,
+        "microvia_diameter_drill_mm": [
+          0.3,
+          0.1
+        ],
+        "native_grid_statistics": {
+          "native_clear_masked_edges": 21582,
+          "native_clear_masked_points": 7218,
+          "native_edge_queries": 21582,
+          "native_point_queries": 94091
+        },
+        "new_copper_clearance_pass": true,
+        "new_holes": 0,
+        "open_edges": 12,
+        "original_groups": 200,
+        "orphan_copper": [],
+        "pcb_written": false,
+        "physical_opens": 12,
+        "preserve_clusters_after_each_join": true,
+        "reverse_search": true,
+        "routes": [
+          {
+            "expanded_nodes": 600001,
+            "net": "LED_LAT",
+            "routed": false,
+            "search_outcome": "node_bound",
+            "source": [
+              "U1",
+              "27"
+            ]
+          }
+        ],
+        "search_tool_sha256": "ce93db7d76a00560fa9a6dff659ffc60190d676a74c4e6e53a3bdd3c96c574b3",
+        "search_weight": 6.0,
+        "selected": false,
+        "source_reference": "U1",
+        "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77",
+        "split_source_groups": [],
+        "status": "UNSELECTED_ADR0378_RAM_GEOMETRY",
+        "through_diameter_drill_mm": null,
+        "through_vias_enabled": false,
+        "tool_source_sha256": {
+          "hardware/coupon/rev-a/build/led-lat-12-discovery/route.py": "ce93db7d76a00560fa9a6dff659ffc60190d676a74c4e6e53a3bdd3c96c574b3",
+          "tools/generate-colour-fanout-grid-trial.py": "8bca8c0edd3d981dadb5f3fca8b34689bc3280a1e7e3fdbcb3780b59f1aa76f2",
+          "tools/generate-paired-charger-114mm-routing.py": "807eaba5aea8e92ecbf514ca16ab767c30d006703c6697a9fec10cf2e46e1441",
+          "tools/routing_clearance.py": "d1797c13ac7f5df4d066fc5e245fb143a67f002ad6bf7c0a67b96ff456d7db91",
+          "tools/routing_contact_endpoints.py": "049f65e4cb2c5bec9dc1110d38113f4033b8f987fce763b76b9cc1a5cb5d0d70",
+          "tools/routing_goal_distance.py": "1d6914698111c660a852172efbedb5b28559344046f8f93fd0adb88e01a8d8b4",
+          "tools/routing_group_targets.py": "ce0385afd0fd66baeb3731883677ea71c5175c61d2afba24a400f1d80cfba9bc",
+          "tools/routing_zone_targets.py": "11a75781e561cb9ef59098af2c208c3ebc294d73ef4100b95ad012f07d5e049e"
+        },
+        "tracks_and_vias": 19653,
+        "unattached_source_copper": [],
+        "via_candidates_tested": 28234,
+        "width_mm": 0.2
+      },
+      "sha256": "cf797b2b99dcd55a86916838f790df1331f2bde1b044cdc6d6614d479500603f"
+    }
+  ],
+  "selected": false,
+  "source_sha256": "6332098d25a231f6e82782a1b5b03375293883606d88a04fc815ebbd7dcadc77"
+}

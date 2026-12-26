@@ -1,0 +1,20 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "parent_study_sha256": "103d68f5fbf8ac376520fe722788b53ff84c8f6d8cadb24ac9c30e4dea670264",
+  "gclk_tip": "c93a05ae-e1b2-53ca-8d47-9855f3a08a9b",
+  "added_copper": [
+    {"signature": ["track", "GND", 25800000, 30375000, 25800000, 30350000, "B.Cu", 200000], "uuid": "9b2e924a-90e6-54af-b8a0-859e91e376b3", "via_type": null},
+    {"signature": ["via", "GND", 25800000, 30375000, "In4.Cu", "B.Cu", 300000, 100000], "uuid": "8e7a5a5f-a024-5b6e-ad83-b75805f26d86", "via_type": 1},
+    {"signature": ["track", "GND", 25800000, 29525000, 25800000, 30375000, "In4.Cu", 200000], "uuid": "a07ae43f-67e7-517d-a73a-6a676fa120b8", "via_type": null},
+    {"signature": ["via", "GND", 25800000, 29525000, "In4.Cu", "B.Cu", 300000, 100000], "uuid": "9b9f723c-547a-5a9f-8220-deadb29ffaf5", "via_type": 1},
+    {"signature": ["track", "GND", 25800000, 29550000, 25800000, 29525000, "B.Cu", 200000], "uuid": "b1d85e4a-05c5-5f75-a2fc-17d1dce0527f", "via_type": null},
+    {"signature": ["via", "LED_GCLK", 28150000, 30400000, "In4.Cu", "B.Cu", 300000, 100000], "uuid": "08f67fea-6630-589a-a469-3db994d6a4ec", "via_type": 1},
+    {"signature": ["via", "LED_GCLK", 28150000, 29500000, "In4.Cu", "B.Cu", 300000, 100000], "uuid": "399e95fa-89d3-5c40-ac39-f56efc600881", "via_type": 1},
+    {"signature": ["track", "LED_GCLK", 28150000, 30400000, 28150000, 33350000, "B.Cu", 200000], "uuid": "c93a05ae-e1b2-53ca-8d47-9855f3a08a9b", "via_type": null},
+    {"signature": ["track", "LED_GCLK", 28150000, 29500000, 28150000, 30400000, "In4.Cu", 200000], "uuid": "0e5aa95c-6dad-5b58-928b-63ae924150d2", "via_type": null},
+    {"signature": ["track", "LED_GCLK", 28150000, 28700000, 28150000, 29500000, "B.Cu", 200000], "uuid": "36df1b7d-187c-5e16-9a87-e14571dedd18", "via_type": null},
+    {"signature": ["track", "LED_GCLK", 28751262, 28095001, 28150000, 28700000, "B.Cu", 200000], "uuid": "bb1a0f25-3050-56d9-ab21-bded76ea7fe1", "via_type": null}
+  ]
+}

@@ -1,0 +1,2458 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76800000,
+        9550000,
+        76925000,
+        9650000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "950c73a0-4ab9-59e6-b3a9-dd581cd3e547",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76250000,
+        9550000,
+        76800000,
+        9550000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "fd8b8734-a632-5ecd-a1e8-605ab65559ce",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76200000,
+        9500000,
+        76250000,
+        9550000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "fbfffddb-bcc2-5f9c-8910-a5dc81879aee",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76200000,
+        9425000,
+        76200000,
+        9500000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "d692a44f-e146-5f9a-aaaf-e0c6a18849eb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75975000,
+        9200000,
+        76200000,
+        9425000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "9cb9ea1a-c0b3-5391-a3fd-937404deb9b8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        75975000,
+        9200000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "5592fdf2-9671-591b-9888-fc562bdbd36f",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75950000,
+        9175000,
+        75975000,
+        9200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "c9518b56-16f5-5c2e-a06e-de56f4209968",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75950000,
+        8300000,
+        75950000,
+        9175000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "f0a6acd9-0dd7-5237-8eba-74c5a62f0049",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75975000,
+        8275000,
+        75950000,
+        8300000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "6e3819a6-501f-5b53-a62e-f2e22998a9ea",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75975000,
+        8250000,
+        75975000,
+        8275000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "ad7a6028-b2b4-596c-bcf8-8a85963d7d98",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76025000,
+        8199999,
+        75975000,
+        8250000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "0bf2f4b4-7b5b-58bf-97e3-0f581996a591",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76025000,
+        8150000,
+        76025000,
+        8199999,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "1be3f333-48c8-5176-afb2-cd2a49a3f9dd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76050000,
+        8125000,
+        76025000,
+        8150000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "aa6cff1b-eaed-5f55-b784-b31ed3dba0fc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76050000,
+        7875000,
+        76050000,
+        8125000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "5076b164-1dda-5085-84bc-b5a8960d1061",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76025000,
+        7850000,
+        76050000,
+        7875000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "0eee6f05-39b8-57a2-8c38-03a15f8aca51",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76025000,
+        7800000,
+        76025000,
+        7850000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "bbafdbb4-05ad-5ddc-b8a5-6b0767d88d26",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75975000,
+        7750000,
+        76025000,
+        7800000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "144ae8ff-2fa4-5b7d-a5fd-40b0647614a1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75975000,
+        7725000,
+        75975000,
+        7750000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "7e9c2485-9192-5c9b-b87e-d0e29ebcb382",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75875000,
+        7625000,
+        75975000,
+        7725000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "2e44a913-3dc4-5c77-b95e-fc90a8a40dab",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75850000,
+        7625000,
+        75875000,
+        7625000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "7d6ff52a-b94b-5990-a406-bc9a27f6abc6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75800000,
+        7575000,
+        75850000,
+        7625000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "6d6f9db8-8800-53eb-a9a1-2644daf72daf",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75750000,
+        7575000,
+        75800000,
+        7575000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "c6a731da-c824-54e1-870a-621a8276b367",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75700000,
+        7525000,
+        75750000,
+        7575000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "7628ffa4-4779-51ad-8dab-c9fe1cfb9495",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75700000,
+        5800000,
+        75700000,
+        7525000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "814ae192-ae69-5012-88cb-40128d688cd1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75650000,
+        5750000,
+        75700000,
+        5800000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "477513f6-0231-5dee-b981-cbe4a1f50612",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        75650000,
+        5750000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "105c3a00-8213-5657-b898-c9b58d62feb8",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75700000,
+        5800000,
+        75650000,
+        5750000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "9738b78f-9b0f-5451-86ed-35bafe644fe5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76125000,
+        5800000,
+        75700000,
+        5800000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "fa7a095e-51c9-5070-9183-6f92392398b1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76150000,
+        5775000,
+        76125000,
+        5800000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "dc840c8c-67b8-5acd-99d8-f64d96798711",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76150000,
+        5650000,
+        76150000,
+        5775000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "92a65f3d-4c07-5121-aec4-ca1ff4998892",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        76150000,
+        5650000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "26b3f53a-d997-5ecc-b788-837d3e8e91ad",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76650000,
+        6150000,
+        76150000,
+        5650000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "206f6226-45bc-5f46-9353-c6fb886f4553",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76675000,
+        6150000,
+        76650000,
+        6150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "30a831e2-be88-587d-8da1-ae57b9c5779e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76750000,
+        6225000,
+        76675000,
+        6150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "56bacc6a-a02c-51e6-9b55-194d781ba6d0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76775000,
+        6225000,
+        76750000,
+        6225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c33a2c94-bc48-50eb-a64c-375277276a72",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76800000,
+        6250000,
+        76775000,
+        6225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "59ec7899-25b7-5c74-8fcf-4e24c755fac5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76825000,
+        6250000,
+        76800000,
+        6250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9f855aa4-30b4-5665-9aa6-8a04ce60b0ce",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76875000,
+        6300000,
+        76825000,
+        6250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "aecbbcc3-da2d-5bec-aeaf-19d5ded5a215",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        77575000,
+        6300000,
+        76875000,
+        6300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f09ef744-a96b-5f48-946e-954a36099643",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        77600000,
+        6275000,
+        77575000,
+        6300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f92a0d41-aec8-56d2-a5bf-164b170da8ab",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        77650000,
+        6275000,
+        77600000,
+        6275000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d32480b7-261d-5260-ac20-ac967f676fe8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        77675000,
+        6250000,
+        77650000,
+        6275000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0886bcc8-3d97-5aa0-93f7-52061daecb20",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78050000,
+        6250000,
+        77675000,
+        6250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "99c29b12-d601-5017-bce1-300ba3e77a55",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78125000,
+        6325000,
+        78050000,
+        6250000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e697b579-7eb6-5bd7-8ece-5a9c9e67ea0e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78200000,
+        6325000,
+        78125000,
+        6325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0899df32-7393-5e68-aaf3-271f8260670c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78225000,
+        6300000,
+        78200000,
+        6325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e45068d9-a823-5780-a365-2bd0172a8e4d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78475000,
+        6300000,
+        78225000,
+        6300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d19f983e-bf92-501d-807f-93b8f48ba414",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78500000,
+        6325000,
+        78475000,
+        6300000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "0534425d-bb22-5775-8ca6-5d0bd8e52fd3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78550000,
+        6325000,
+        78500000,
+        6325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "9eba2006-569f-5892-b3c5-49c0c84dbea8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78600000,
+        6375000,
+        78550000,
+        6325000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "d0ddd24f-c474-5b7e-89b1-563d42adb624",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78700000,
+        6375000,
+        78600000,
+        6375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "1c6952fb-6d55-55c5-83b4-120fce6a1fd5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78725000,
+        6350000,
+        78700000,
+        6375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "84cdb714-5488-59f4-9d7f-dbc1180532fe",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        78975000,
+        6350000,
+        78725000,
+        6350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "621f93a9-990d-5960-93d9-d52680421a5f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        79000000,
+        6375000,
+        78975000,
+        6350000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "505f9972-1410-509a-8e94-f606e788e22a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        79050000,
+        6375000,
+        79000000,
+        6375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "df5fbb22-a47e-58dd-84ea-c91b077dfbf5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        79100000,
+        6425000,
+        79050000,
+        6375000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "a274724e-9f37-50bb-83e2-b031cfb55901",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        79125000,
+        6425000,
+        79100000,
+        6425000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "5173e53c-6e2f-540f-a147-10fcdb722298",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        79425000,
+        6725000,
+        79125000,
+        6425000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "28bded3d-6414-5e06-b5b5-8b723d11bfcd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        79450000,
+        6700000,
+        79425000,
+        6725000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "034b125b-18d9-5a51-a0b7-03202270e585",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        79450000,
+        6700000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "25b217c8-4e7d-5539-b3ab-55ca8b11d33d",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        80600000,
+        7850000,
+        79450000,
+        6700000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "a4ca68d3-dfb2-5863-add2-501a6bbad6ac",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        80850000,
+        7850000,
+        80600000,
+        7850000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "a369b0b4-b832-54dd-a7ab-854f0c0fcca6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81500000,
+        7200000,
+        80850000,
+        7850000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "c78bbc45-03fe-51e8-a94b-c4209ccac66e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        81500000,
+        7200000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "c58ed001-4ac9-56c6-9de5-6599a94a8e4c",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        81500000,
+        7200000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "7eb6366c-a838-5095-8461-4e2b9dad925b",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81675000,
+        7025000,
+        81500000,
+        7200000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "98a938fb-8697-59b6-9b47-790a2d8fd521",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81675000,
+        7000000,
+        81675000,
+        7025000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "1969d226-9d46-5988-98ab-d0bebdaec0ba",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81750000,
+        6925000,
+        81675000,
+        7000000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "04455ed1-1179-5bbe-bb66-5602e5aea8ab",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81750000,
+        6900000,
+        81750000,
+        6925000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "93453af3-a2d3-587b-9f53-1ba3b064a88a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81775000,
+        6875000,
+        81750000,
+        6900000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "f6ad3a67-a198-5fed-8bc5-8a8f6228255f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81775000,
+        6825000,
+        81775000,
+        6875000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "3f72d257-d6e2-5314-b357-821af91c8fff",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81800000,
+        6800000,
+        81775000,
+        6825000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "bed54108-9730-56c3-80e9-82206ac813db",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81800000,
+        6500000,
+        81800000,
+        6800000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "aa5a2738-d13a-5be9-87b9-a99875881428",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81775000,
+        6475000,
+        81800000,
+        6500000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "c61181ea-1f58-5251-af24-c7165b01f891",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        81775000,
+        6425000,
+        81775000,
+        6475000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "3d73811a-5cdd-50c2-b625-e7b3233c33c0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82175000,
+        6025000,
+        81775000,
+        6425000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "20206ec5-535b-5244-8f58-d10a70f21270",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82200000,
+        6025000,
+        82175000,
+        6025000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "cab3e3f6-6624-5608-803b-fdf8d92945cc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82250000,
+        5975000,
+        82200000,
+        6025000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "d7424509-a47f-5ed0-b85c-c7c09e8e8e58",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82300000,
+        5975000,
+        82250000,
+        5975000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "142ccb43-d24d-5de1-9f5d-d55b55704f2c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82325000,
+        5950000,
+        82300000,
+        5975000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "1a4bbf09-0409-5495-bb55-a94adcf278ea",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82575000,
+        5950000,
+        82325000,
+        5950000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "7b9d7f62-95a6-5323-bb5c-9fd3410e5c80",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82600000,
+        5975000,
+        82575000,
+        5950000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "de5f3694-7244-5620-bd8b-4b422ddbf6d3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82650000,
+        5975000,
+        82600000,
+        5975000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "be908c16-8da0-5f34-b471-0ecf250a02b9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82700000,
+        6025000,
+        82650000,
+        5975000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "3e60fa7b-8a6a-5ee8-a88b-47a93d200638",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        82725000,
+        6025000,
+        82700000,
+        6025000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "5a55d610-4e6d-5db6-be6a-34c46c6fc46c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        83550000,
+        6850000,
+        82725000,
+        6025000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "32e29ca5-81a7-510f-8ef4-f396f783d614",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        83775000,
+        6850000,
+        83550000,
+        6850000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "03baf384-8621-58f1-97a8-cb892cadf717",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        83800000,
+        6825000,
+        83775000,
+        6850000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "fe5137ec-727b-5dc4-a35b-f0a2a6d71c40",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        83850000,
+        6825000,
+        83800000,
+        6825000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "a4e95e35-3b68-507f-bb38-c1887f849876",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        83875000,
+        6800000,
+        83850000,
+        6825000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "498d119d-a403-5217-9946-4e59418b74ee",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        83950000,
+        6800000,
+        83875000,
+        6800000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "7b62bbb2-407b-5959-99d6-0ccc49c9b13d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84000000,
+        6750000,
+        83950000,
+        6800000,
+        "F.Cu",
+        200000
+      ],
+      "uuid": "b83ed144-ca4e-572c-b788-7866f928295f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        84000000,
+        6750000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "5cc8df4c-3b67-5f7b-8a6b-b111e493800e",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84050000,
+        6800000,
+        84000000,
+        6750000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "2c029a1d-9628-557d-ad6a-6acc0ba6fb64",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84125000,
+        6800000,
+        84050000,
+        6800000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "0e89d7eb-9c84-5bca-b6be-acaa077a747c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84150000,
+        6825000,
+        84125000,
+        6800000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "523a2cb2-9874-5429-888c-8678bc3ae85a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84200000,
+        6825000,
+        84150000,
+        6825000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "03442c4e-8f90-56fd-abb5-76d2f08645aa",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84250000,
+        6875000,
+        84200000,
+        6825000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "6cef6a00-ed4b-5bc6-8293-868e6f288da9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84275000,
+        6875000,
+        84250000,
+        6875000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "89923dda-f943-5ca6-a524-e530a7f05c1d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84400000,
+        7000000,
+        84275000,
+        6875000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "8553bfc1-b0ca-5046-902d-94522de651f2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84425000,
+        7000000,
+        84400000,
+        7000000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "55849abf-7046-5f62-91e0-e4b52b48f743",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84450000,
+        6975000,
+        84425000,
+        7000000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "e8c15e40-2113-5052-8493-80ad9cd0c85c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        84450000,
+        6975000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "cc2e2b6b-0035-5515-9bf0-8ae1b6232aac",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84450000,
+        7000000,
+        84450000,
+        6975000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "badf8061-5a2d-5b90-96e6-cc79eb8d18a4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84650000,
+        7200000,
+        84450000,
+        7000000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "1553f6fd-1328-5866-b6e7-31eb48f9e5e4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84770000,
+        7260000,
+        84650000,
+        7200000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "cfda736d-c3cf-5fe0-b239-0b8c5ecadd01",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        76925000,
+        9650000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "b840812e-124b-5423-a37a-8baa1245d875",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        76925000,
+        9650000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "a79cb60b-7e8f-588a-ad99-21f9cedcea23",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        76575000,
+        10000000,
+        76925000,
+        9650000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "7dbd2440-7fe8-5ca3-a3f4-c2c38aa03746",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        76575000,
+        10000000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "b6cc56c0-f5b4-5080-8e6c-9b304ed04e98",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        75775000,
+        9200000,
+        76575000,
+        10000000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "dbb57fd9-8108-52b7-bc58-8b36349fff16",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        75775000,
+        9200000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "57e4741e-7756-5afb-8199-9c557f8a9cd3",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        77100000,
+        9225000,
+        77750000,
+        9650000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "431880d2-55b4-5f77-a703-a31d7d2b7edd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        76975000,
+        9200000,
+        77100000,
+        9225000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "a33cb7b9-189f-534d-ab78-af06fdf8f4d2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        76800000,
+        9200000,
+        76975000,
+        9200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "b22c003e-049f-51b0-a2d9-32a7ee4d1bca",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        76625000,
+        9300000,
+        76800000,
+        9200000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "1ca0ba1f-f754-5f24-8907-4a1f7929da3f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        76050000,
+        9700000,
+        76625000,
+        9300000,
+        "In1.Cu",
+        200000
+      ],
+      "uuid": "eff4b6d6-479c-5f9d-ba42-11470ac197b4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        75700000,
+        10650000,
+        76050000,
+        9700000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "1397eb7c-d0fe-57b1-9f28-0661947d1bc8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "ROW_SEL_00",
+        76050000,
+        9700000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "141c6e65-f6dd-5844-b986-af19ef65e156",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        86450000,
+        7800000,
+        85150000,
+        7700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "641b6915-2c03-549d-8ac1-9d28d230512d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        7900000,
+        84950000,
+        8450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        85150000,
+        7700000,
+        84950000,
+        7900000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "dc764226-1668-5109-9539-ebb9d8f65115",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "MODE_BOOT_N",
+        86450000,
+        7800000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "736dfc98-7f7f-5567-bef7-52c0e59a9360",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        6800000,
+        86450000,
+        7800000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "48b69f3e-9169-595c-95b4-7aad48262449",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "MODE_BOOT_N",
+        84950000,
+        6800000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        4100000,
+        84950000,
+        6800000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84630000,
+        7400000,
+        84770000,
+        7260000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "c4cca03c-1f9d-593f-85d4-d05c4b3d8f57",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        84630000,
+        7400000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "27ecfd8b-eb40-56c5-bee1-4e9f458505a3",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84280000,
+        7750000,
+        84630000,
+        7400000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f45e06d6-a682-5c06-8d5a-8b9614d25841",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        84280000,
+        7750000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "9b32342f-82d6-51af-b992-d80994063536",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84750000,
+        8220000,
+        84280000,
+        7750000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "03bff408-88b3-5ebc-91ae-fac965fe1625",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84750000,
+        8900000,
+        84750000,
+        8220000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e4188590-1e7b-5a57-9ff7-e76c047d8b27",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        83750000,
+        8900000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "bf77dca2-f63a-5c42-a5fd-11199647ca97",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "GND",
+        76900000,
+        6850000,
+        76500000,
+        6350000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "3e4deefb-4de6-5b29-99ff-781326952adc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "GND",
+        76500000,
+        6350000,
+        76450000,
+        6300000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "3b4f8ac7-0a2b-56ee-81d8-67db34818c33",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "GND",
+        76450000,
+        6300000,
+        76400000,
+        6300000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "17e5ddd1-8037-5ae2-8df7-7fed43921456",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_03_A",
+        74700000,
+        8450000,
+        80450000,
+        9775000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "cb6dc122-26e5-56e5-aecf-2f80c5bfb518",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_03_A",
+        80450000,
+        9775000,
+        81250000,
+        10150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2d970ec9-cc5c-5e73-8297-10c0d0ab01a2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        79400000,
+        9700000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "0ddd1f62-bc76-4737-872e-2fe9629e680e",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        79400000,
+        9700000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "49ab1a9d-82e2-454d-bbdb-d66d66eaf275",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79350000,
+        9750000,
+        79400000,
+        9700000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "cb8e0791-08a9-45a0-a02b-34b0c8c1155b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79350000,
+        9799999,
+        79350000,
+        9750000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "ac68cb75-2d81-4e00-b08f-ce6bec7b3a74",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79750000,
+        10200000,
+        79350000,
+        9799999,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "2bca049d-f74e-42d2-bb77-f8626aee73e8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        79750000,
+        10200000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "56946003-acdf-47c9-a11b-d65ce90ba22d",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79300000,
+        10200000,
+        79750000,
+        10200000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "ed27cdb4-53e5-4f12-a5e4-e13af44d936b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        79300000,
+        10200000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "3dcf02de-df07-484d-afc1-b4e8ec44ad25",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79250000,
+        10150000,
+        79300000,
+        10200000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e8fa0e47-e44f-407b-a94f-88c8160098c6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79250000,
+        9950000,
+        79250000,
+        10150000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "633c95df-e6dc-4e5e-a8f5-bd072809fad0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79200000,
+        9900000,
+        79250000,
+        9950000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "63789d04-ea72-46b9-96f6-4bc30a6bbf80",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79200000,
+        9850000,
+        79200000,
+        9900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "6185b372-40fb-41cf-bfac-ae51869bc8ca",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        79200000,
+        9850000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "91f7d201-4427-454a-8f65-44b6b154d997",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79950000,
+        9100000,
+        79200000,
+        9850000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "7c2641f5-b574-4b77-9481-c789c64cbabe",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79950000,
+        9049999,
+        79950000,
+        9100000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "9a25230f-78fa-4adb-9c2e-f70768e66a55",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79900000,
+        9000000,
+        79950000,
+        9049999,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "ac1f449e-199b-4c93-9702-eb9bfcaa8686",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79900000,
+        8950000,
+        79900000,
+        9000000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "c68a1884-c5ca-4c4c-b5c2-b5133de7b4f2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        79900000,
+        8950000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "06e33d3b-030d-4594-aca8-303d512e0efd",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        79900000,
+        8950000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "3c7388c7-44e7-4867-b1db-19536e385409",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79900000,
+        8850000,
+        79900000,
+        8950000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e5c157da-d867-43f3-8346-0fad1dde877a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        79950000,
+        8799999,
+        79900000,
+        8850000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "51a4c21a-0608-4ec1-b1a9-ef0a140b90c8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        81400000,
+        8799999,
+        79950000,
+        8799999,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "21bb1c77-3d92-4d0f-91d6-605f934512bc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        81400000,
+        8799999,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "9d9c6e14-e8e0-4e85-b714-e5752f77ef31",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83450000,
+        8799999,
+        81400000,
+        8799999,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "d876e5da-a05d-4c6d-bcae-cf7bad0bb0ab",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        83535000,
+        8900000,
+        83450000,
+        8799999,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "aadbeeaf-1c87-48ca-9b4c-c43c5d4b51ce",
+      "via_type": null
+    }
+  ],
+  "column_mm": 20.591001255957217,
+  "complete_restoration": true,
+  "complete_signal_join": false,
+  "conductor_mm": 30.984995471835962,
+  "cores": 5,
+  "current_copper_items": 20404,
+  "fabrication_release_allowed": false,
+  "front_capture_uuid": "0ddd1f62-bc76-4737-872e-2fe9629e680e",
+  "frozen_input_sha256": "e085a9f0be0c1c7d5df4d822eb097e068cc7b621a86c9ec2a53585bcc0932093",
+  "interpretation": "Local latch endpoint access only. Module-side join remains open.",
+  "native_opens": 9,
+  "native_refills": [
+    {
+      "all_original_groups_preserved": 197,
+      "native": 9,
+      "orphan_copper": 0,
+      "physical": 9,
+      "retained_original_copper": 20241
+    },
+    {
+      "all_original_groups_preserved": 197,
+      "native": 9,
+      "orphan_copper": 0,
+      "physical": 9,
+      "retained_original_copper": 20241
+    },
+    {
+      "all_original_groups_preserved": 197,
+      "native": 9,
+      "orphan_copper": 0,
+      "physical": 9,
+      "retained_original_copper": 20241
+    }
+  ],
+  "original_groups": 197,
+  "outer_microvias": 21,
+  "parent_untrimmed_plan_sha256": "00552273f5f5fa4bdcfe2d036f792151d4a15e7c8b73b939fdeffec289c14d8e",
+  "pcb_written": false,
+  "physical_opens": 9,
+  "poses": {},
+  "profiles": {
+    ".kicad_dru": "80c92b0cdef868dd0ef0037aa2f63d1266f709a2dd0326094735c75ffbd31a2e",
+    ".kicad_pro": "1141b004ecffd1e7e8e0c30cf21aeae7ce6381093df674998133d226ab9c27fb"
+  },
+  "proposed_only_trim": {
+    "modified": [
+      {
+        "new": {
+          "signature": [
+            "track",
+            "COL_05_B",
+            84630000,
+            7400000,
+            84770000,
+            7260000,
+            "In2.Cu",
+            200000
+          ],
+          "uuid": "c4cca03c-1f9d-593f-85d4-d05c4b3d8f57",
+          "via_type": null
+        },
+        "old": {
+          "signature": [
+            "track",
+            "COL_05_B",
+            84630000,
+            7400000,
+            84980000,
+            7050000,
+            "In2.Cu",
+            200000
+          ],
+          "uuid": "a394cc77-c4a0-572e-bd1d-4b3048a8372a",
+          "via_type": null
+        }
+      }
+    ],
+    "removed": [
+      {
+        "signature": [
+          "via",
+          "COL_05_B",
+          84980000,
+          7050000,
+          "In1.Cu",
+          "In2.Cu",
+          300000,
+          100000
+        ],
+        "uuid": "2e2620d9-6777-5c99-95c4-404cc0f8ec46",
+        "via_type": 1
+      },
+      {
+        "signature": [
+          "via",
+          "COL_05_B",
+          84980000,
+          7050000,
+          "F.Cu",
+          "In1.Cu",
+          300000,
+          100000
+        ],
+        "uuid": "0414a0c8-b30f-5095-b5d9-f80a052ede0b",
+        "via_type": 1
+      }
+    ]
+  },
+  "retained_original_copper": 20241,
+  "retired_copper": [
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84750000,
+        8900000,
+        77950000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        4100000,
+        84950000,
+        8450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_SEL_00",
+        75700000,
+        9650000,
+        77750000,
+        9650000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "987a9505-c355-5306-a183-4fa4d5ec0b07",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "ROW_03_A",
+        74700000,
+        8450000,
+        81250000,
+        10150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "afbfbc21-4e7f-5288-b524-9ced85e21f71",
+      "via_type": null
+    }
+  ],
+  "row_parallel_verified": true,
+  "selected": false,
+  "source_cad_only": true,
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+}

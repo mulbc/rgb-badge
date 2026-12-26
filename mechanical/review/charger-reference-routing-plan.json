@@ -1,0 +1,1626 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-03",
+  "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+  "selected": false,
+  "fabrication_release_allowed": false,
+  "poses": {},
+  "retired_copper": [],
+  "profiles": {
+    ".kicad_pro": "1141b004ecffd1e7e8e0c30cf21aeae7ce6381093df674998133d226ab9c27fb",
+    ".kicad_dru": "80c92b0cdef868dd0ef0037aa2f63d1266f709a2dd0326094735c75ffbd31a2e"
+  },
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        105800000,
+        18250000,
+        106400000,
+        18500000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "b800d08e-53a0-472a-9ed3-29d2aa57d8c9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        105800000,
+        18275000,
+        105800000,
+        18250000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "1d5c26b7-125b-4219-aa57-c672b4e4319d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "CHARGER_EN2",
+        105800000,
+        18275000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "104148a9-844e-4c44-8be1-144e71d2ea2c",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        105775000,
+        18250000,
+        105800000,
+        18275000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "c4615c32-f250-4ead-b0a5-8f88087bd9b9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        105300000,
+        18250000,
+        105775000,
+        18250000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "6fbda5bc-13df-47cb-b08c-7e5aab25d830",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        104175000,
+        17125000,
+        105300000,
+        18250000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "f40fa54e-cfde-42ac-ab36-114778587467",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        104150000,
+        17125000,
+        104175000,
+        17125000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "73af1b9c-883d-4b4f-aaef-5d0452b4dd64",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        104100000,
+        17075000,
+        104150000,
+        17125000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "f5b14de5-4488-4f5e-a7d4-462554dd5816",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        104050000,
+        17075000,
+        104100000,
+        17075000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "5ef0df77-355f-49eb-be4e-115f72699ba8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        104025000,
+        17050000,
+        104050000,
+        17075000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "f51cc6a7-7716-49d4-88a4-4bf6f1dded13",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103750000,
+        17050000,
+        104025000,
+        17050000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "ed07a9dc-e228-4f1d-ab44-c34151842a04",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103725000,
+        17075000,
+        103750000,
+        17050000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e605be61-2b6b-40bb-820c-56a22af2b0c1",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103700000,
+        17075000,
+        103725000,
+        17075000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "7314533c-436e-4d94-aa04-cc4b4cd8021b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103675000,
+        17100000,
+        103700000,
+        17075000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "a0ba3c53-0eee-4e4b-90c8-ea57b8839a7e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103650000,
+        17100000,
+        103675000,
+        17100000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "04cb6452-dcb7-4207-8c98-cdcb4fcf3257",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103500000,
+        17250000,
+        103650000,
+        17100000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "5aecf66d-bdaa-4271-9dff-ef505d3f54ba",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103475000,
+        17250000,
+        103500000,
+        17250000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "d82bed18-973a-4414-842d-49562f1a3689",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103450000,
+        17275000,
+        103475000,
+        17250000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "d009c2fd-27a7-49e7-afa9-0f86620deb56",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103425000,
+        17275000,
+        103450000,
+        17275000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "2d754e45-003c-4bc9-891d-b01a16f38a9d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103400000,
+        17300000,
+        103425000,
+        17275000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "1d6ce38c-fcbd-441d-9f01-677e42be731a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103375000,
+        17300000,
+        103400000,
+        17300000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "7136729e-d904-41ca-827b-9beb02bf0cb7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103350000,
+        17325000,
+        103375000,
+        17300000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "d5bdb2b7-47f0-4175-9c4f-02995c89f8fe",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103325000,
+        17325000,
+        103350000,
+        17325000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "3ec6b1bf-8bea-401c-86e0-ffa46c5d2b2b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103300000,
+        17350000,
+        103325000,
+        17325000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "91f37cc5-998b-4791-abfd-4255a32a8f23",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103275000,
+        17350000,
+        103300000,
+        17350000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "20bf58d9-2dda-453b-bcc2-72eaf020f94e",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103250000,
+        17375000,
+        103275000,
+        17350000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "9aba79d4-7ea3-4af3-80f0-ebccb453c1db",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103225000,
+        17375000,
+        103250000,
+        17375000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "95824a53-f237-4a7b-9279-f19eaf4ebfae",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103200000,
+        17400000,
+        103225000,
+        17375000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "5f175787-c1e2-4d1c-957e-fbb278df7c20",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103175000,
+        17400000,
+        103200000,
+        17400000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "c0491a35-8104-41fd-8934-74a57301a45a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103150000,
+        17425000,
+        103175000,
+        17400000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "a5a38fd0-6c0e-4f4e-9e97-cd00b64783d5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103125000,
+        17425000,
+        103150000,
+        17425000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "64962245-5628-46eb-8580-c9b517924d62",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103100000,
+        17450000,
+        103125000,
+        17425000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "de9a7721-2023-4477-9f49-727169f8a891",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103075000,
+        17450000,
+        103100000,
+        17450000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "9c6ffd4c-38cb-4524-b00a-0529c867adf6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103025000,
+        17500000,
+        103075000,
+        17450000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "54c4b785-ab2a-45e3-8a69-c3735c2f01ff",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        103000000,
+        17500000,
+        103025000,
+        17500000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "b4b40788-f6e5-455e-af41-4daa700270be",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102975000,
+        17525000,
+        103000000,
+        17500000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "fc04fde1-aa58-4410-ad76-55df848b16e6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102950000,
+        17525000,
+        102975000,
+        17525000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "a71499f4-ca65-4437-980c-171c01a32917",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102925000,
+        17550000,
+        102950000,
+        17525000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "01be2358-e408-4399-be75-991aafc71e0f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102900000,
+        17550000,
+        102925000,
+        17550000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "bcc20c1d-baeb-4020-94c9-d7ad700b7d28",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102875000,
+        17575000,
+        102900000,
+        17550000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "a52fb7ed-bc0e-48f4-91c9-b719f97abafd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102850000,
+        17575000,
+        102875000,
+        17575000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "9d4c1a94-35c6-4dcc-b356-ffdcd7bc76e9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102825000,
+        17600000,
+        102850000,
+        17575000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "b7def2c4-f063-4d60-8165-7a3ecb3d0332",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102800000,
+        17600000,
+        102825000,
+        17600000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "0969c874-f30e-48d9-8360-f074ac27fbc9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102775000,
+        17625000,
+        102800000,
+        17600000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "d99c4242-af75-4419-8109-dd31bf35d814",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102750000,
+        17625000,
+        102775000,
+        17625000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "463b0d28-fcf7-41a7-8397-55010b7717f2",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102725000,
+        17650000,
+        102750000,
+        17625000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "27a4cdc8-5c38-4ba5-8ecc-fd5947b27191",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102700000,
+        17650000,
+        102725000,
+        17650000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "70848de6-f6e2-43c4-916d-8de4e6a3ec2c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102675000,
+        17675000,
+        102700000,
+        17650000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "9c778931-41d1-4dfe-9e4e-771b44a47f3f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        102625000,
+        17675000,
+        102675000,
+        17675000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "68de2c0a-a431-4dbb-b059-0fe703a26a16",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        101675000,
+        16725000,
+        102625000,
+        17675000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "71fc129a-179b-4902-b916-8a10f40b34b6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        101650000,
+        16725000,
+        101675000,
+        16725000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "98711fda-c8d4-4070-a3f8-dc083acccc42",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        101600000,
+        16675000,
+        101650000,
+        16725000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "86056da3-935f-428f-8879-7d0edb53bbdd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        101550000,
+        16675000,
+        101600000,
+        16675000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "6545e165-663f-4456-aad0-1989c08c09c5",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        101525000,
+        16650000,
+        101550000,
+        16675000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "9e453082-71f5-47b9-884b-d95654c23396",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        101250000,
+        16650000,
+        101525000,
+        16650000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "86fa2e48-b618-437b-8c6e-e501119e2b8f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        101200000,
+        16600000,
+        101250000,
+        16650000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "931ff882-16e6-48a3-a002-37477fe9bdd9",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "CHARGER_EN2",
+        101200000,
+        16600000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "3775a488-4821-4170-ad89-93c1c5dff192",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100825000,
+        16225000,
+        101200000,
+        16600000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2d036f6a-261f-4e2b-9f0e-b0663b0b2b35",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100800000,
+        16225000,
+        100825000,
+        16225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2b12fa51-190e-46f3-89d1-08004080b426",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100750000,
+        16175000,
+        100800000,
+        16225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "e03669d1-0fdc-4a0a-9d5e-dae0695a5182",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100700000,
+        16175000,
+        100750000,
+        16175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "86a05952-6bed-444b-8663-e7d5e4217c8b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100675000,
+        16150000,
+        100700000,
+        16175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2bc5466a-642d-46ff-8825-018803278d53",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100425000,
+        16150000,
+        100675000,
+        16150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "848e56aa-9b56-44d2-91e7-f4d62a90d909",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100400000,
+        16175000,
+        100425000,
+        16150000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "74a950f8-d8d7-476f-9a7c-ef505d056268",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100350000,
+        16175000,
+        100400000,
+        16175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "248d6b82-ddc5-4885-8555-84bacf0d1545",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100300000,
+        16225000,
+        100350000,
+        16175000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "98c42614-ac88-41d5-8b72-1cfcce6b5ae0",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100275000,
+        16225000,
+        100300000,
+        16225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "895ff31c-832e-4ef9-95d2-c553369fb143",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        100075000,
+        16425000,
+        100275000,
+        16225000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "6bebee46-f99d-4ad8-a54f-52890217f39d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        94475000,
+        13475000,
+        95125000,
+        14125000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "4fe51876-6f6d-4ee7-8317-10232dfff805",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "CHARGER_EN2",
+        94475000,
+        13475000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "034f8b7a-7977-4363-80e5-4e32380ac81f",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        94475000,
+        13425000,
+        94475000,
+        13475000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "fc6dde31-f418-4e2b-be32-df0e2045c94b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        94325000,
+        13275000,
+        94475000,
+        13425000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "98e3b74a-fdad-4db5-950d-2f8253c2663f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        94325000,
+        13250000,
+        94325000,
+        13275000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "b48af766-f4ce-4f3d-9f3a-c8fbfa21c749",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        94275000,
+        13200000,
+        94325000,
+        13250000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "8ee91e51-87e1-4d37-8418-f47461107a48",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        94275000,
+        13150000,
+        94275000,
+        13200000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "387d16d2-53b2-4592-95a2-ee138e8fba37",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        94250000,
+        13125000,
+        94275000,
+        13150000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "475178d4-d876-46d4-ae59-b43388931c54",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        94250000,
+        12625000,
+        94250000,
+        13125000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "6aa28273-1a81-49ed-a759-669d77f741b3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        93100000,
+        11475000,
+        94250000,
+        12625000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "91b69484-f426-4c4c-b12a-471521dfab13",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "CHARGER_EN2",
+        93100000,
+        11475000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "c63766cb-8e0e-493b-a64b-d0fa686cfea9",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        92875000,
+        11250000,
+        93100000,
+        11475000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "d508b469-2985-4c78-ad21-9a36f82e988f",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        92850000,
+        11250000,
+        92875000,
+        11250000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "e33f83ec-9b99-49b8-af52-2b3bbc9a02cb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        92825000,
+        11225000,
+        92850000,
+        11250000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "2318de97-64fc-41a5-96c8-0b8bb9762266",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        91750000,
+        11225000,
+        92825000,
+        11225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "6d37a64d-4eba-4a5e-b608-8e196072dec8",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        91525000,
+        11000000,
+        91750000,
+        11225000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "ba60e186-787a-4a8b-8895-5d9bffe71b99",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        91500000,
+        11000000,
+        91525000,
+        11000000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "0c92fe8f-b3b1-41e6-8c9d-93e8500fe7a6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        91475000,
+        10975000,
+        91500000,
+        11000000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "d80a1b8f-3ff3-49d2-ae18-e6af7b04bce3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        91450000,
+        10975000,
+        91475000,
+        10975000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "72dea4f8-58f9-4faa-ab1e-23eb708df6ea",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        91425000,
+        10950000,
+        91450000,
+        10975000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "cf66e3e0-3f1a-4677-a61b-d41a0c171603",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        88150000,
+        10950000,
+        91425000,
+        10950000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "4c3fde89-15fa-4f20-a766-f21a6a74b576",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        87050000,
+        9850000,
+        88150000,
+        10950000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "ab7c21f7-432a-49a0-b5a4-1637ffc6511c",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        83375000,
+        9850000,
+        87050000,
+        9850000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "df5724e4-dc31-4269-9a45-13d0073f902d",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        82025000,
+        8500000,
+        83375000,
+        9850000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "1bb5ddf2-0998-45bf-8056-af1ed1a08034",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        82025000,
+        8450000,
+        82025000,
+        8500000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "17f50899-a026-4995-8bf4-2e8f29a9e358",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        82000000,
+        8425000,
+        82025000,
+        8450000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "fb6e95c7-bdd5-433b-ab50-b91fd9b4fee6",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        82000000,
+        4050000,
+        82000000,
+        8425000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "58618644-41f0-4350-83b3-105dc014a1eb",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        81850000,
+        3900000,
+        82000000,
+        4050000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "8371b580-d654-4db4-b1be-ac8fa71672cd",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        81250000,
+        3275000,
+        81850000,
+        3900000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "80f55ee7-a764-4715-98cc-5dd3c2c9e32b",
+      "via_type": null
+    },
+    {
+      "uuid": "a5c47cf0-9d3e-5952-adb1-59f2e81186b0",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        95125000,
+        14125000,
+        95225000,
+        14225000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "9ab05dea-d725-522b-b016-3969d76c3d79",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        95225000,
+        14225000,
+        95250000,
+        14225000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "70f679b1-55a2-5d6e-82c1-19d2c7474b1f",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        95250000,
+        14225000,
+        95275000,
+        14250000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "6db94f43-64cf-58c0-a577-30fc65b1353f",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        95275000,
+        14250000,
+        96125000,
+        14250000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "f6dca51e-38d1-5547-928e-32a8e653eb6d",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        96125000,
+        14250000,
+        96825000,
+        14950000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "7434e205-fe80-5337-a99f-80b57943adf9",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        96825000,
+        14950000,
+        96850000,
+        14950000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "bac25798-b17f-52a4-87d1-de09adfa8883",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        96850000,
+        14950000,
+        96875000,
+        14975000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "78a48345-d61e-5346-915e-fa51e551e6e7",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        96875000,
+        14975000,
+        96900000,
+        14975000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "ff8e3d9a-7cfe-555b-ae6f-404842c7eb0a",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        96900000,
+        14975000,
+        98350000,
+        16425000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    },
+    {
+      "uuid": "8845d1cb-5f99-5a12-835f-5f4fc4a3485d",
+      "signature": [
+        "track",
+        "CHARGER_EN2",
+        98350000,
+        16425000,
+        100075000,
+        16425000,
+        "In3.Cu",
+        200000
+      ],
+      "via_type": null
+    }
+  ],
+  "expected_native_opens": 13,
+  "expected_physical_opens": 13,
+  "expected_original_groups_preserved": 202,
+  "expected_retained_attached_source_copper": 19161,
+  "expected_copper_items": 19268,
+  "conductor_mm": 35.14951205395885,
+  "ram_validation": {
+    "source_sha256": "d1fcc722695419f282b3edeebf4d6071d59c11e99a9920b2c1b399d013893709",
+    "source_plan_sha256": "fcb6018b2854549b46f07d010eaa8ae976d576cd30b3853f6c5a6be006190aa3",
+    "omitted_proposed_copper": [
+      "05859e72-93ba-4ed2-95d3-a5ea187d8f05",
+      "38080fe0-81eb-498d-a764-44b7197eae89",
+      "4e8ddd21-b66a-4edd-bb89-841b7e1ba763",
+      "4eaa4b7b-c7d7-4613-8333-92f05677dc8e",
+      "5265a003-89d4-4f28-a7f7-af6b1801cf00",
+      "5b87a1dc-5a5b-4f5d-9c48-7955e0be89d8",
+      "7a64a26b-263b-4be0-ac64-acbb77dfd125",
+      "7d957afd-1199-4d47-bacb-d07028c7d23e",
+      "82afaa53-824f-4379-87dc-746b95e275ca",
+      "8c5edad7-9959-4ee3-bf75-b3af08f5435c",
+      "941b4fdf-b319-4ac4-aa9d-240cf6cac9cc",
+      "94405004-5dce-488b-bd2f-4710d3b40c6d",
+      "9a61cab7-9c8e-47aa-9ffd-1452119577e1",
+      "a5e5e3be-1bad-49d5-844c-d71ca3928c2b",
+      "e2619e24-8059-4404-959d-5c88d2b7a1fc"
+    ],
+    "retained_proposed_copper": 97,
+    "expanded": 10780,
+    "path_found": true,
+    "selected": false,
+    "pcb_written": false,
+    "fabrication_release_allowed": false,
+    "path_iu": [
+      [
+        95125000,
+        14125000
+      ],
+      [
+        95225000,
+        14225000
+      ],
+      [
+        95250000,
+        14225000
+      ],
+      [
+        95275000,
+        14250000
+      ],
+      [
+        96125000,
+        14250000
+      ],
+      [
+        96825000,
+        14950000
+      ],
+      [
+        96850000,
+        14950000
+      ],
+      [
+        96875000,
+        14975000
+      ],
+      [
+        96900000,
+        14975000
+      ],
+      [
+        98350000,
+        16425000
+      ],
+      [
+        100075000,
+        16425000
+      ]
+    ],
+    "conductor_mm": 35.14951205395885,
+    "native_opens": 13,
+    "physical_opens": 13,
+    "split_source_groups": [],
+    "unattached_source_copper": [],
+    "orphans": [],
+    "application_pads": 47,
+    "ground_pads": 197,
+    "vled_pads": 42,
+    "usb_pads": 33,
+    "gauge_pads": 2,
+    "charger_reference_pads": 3,
+    "hole_audit": {
+      "disjoint_supported_close_pairs": [],
+      "aligned_adjacent_stacks": [],
+      "other_close_pairs": 0,
+      "minimum_unchanged_hole_clearance_mm": 0.25,
+      "fabrication_qualified": false
+    },
+    "new_copper_clearance": {
+      "checked_new_conductors_and_moved_pads": 107,
+      "ordinary_clearance_mm": 0.2,
+      "numerical_collision_threshold_iu": 199990
+    },
+    "complete_restoration": true
+  },
+  "rejected_plan_sha256": "fcb6018b2854549b46f07d010eaa8ae976d576cd30b3853f6c5a6be006190aa3",
+  "source_port": [
+    "U38",
+    "1"
+  ],
+  "target_port": [
+    "R88",
+    "2"
+  ]
+}

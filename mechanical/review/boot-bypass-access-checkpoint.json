@@ -1,0 +1,113 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "board_sha256": "0b014a4a6ae40233d559b34ea2ddac92aae6185c92dea315082c6f603ca1b5cb",
+  "fabrication_release_allowed": false,
+  "fixed_parts": 483,
+  "full_captures": 2,
+  "holes": {
+    "aligned_adjacent_stacks": [],
+    "disjoint_supported_close_pairs": [],
+    "fabrication_qualified": false,
+    "minimum_unchanged_hole_clearance_mm": 0.25,
+    "other_close_pairs": 0
+  },
+  "intrinsic_findings": 104,
+  "inverse_hashes": [
+    "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+    "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+    "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838"
+  ],
+  "native_opens": 9,
+  "new_only_fault_rejections": [
+    "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+    "486165fa-98e6-539a-ae10-807a71101a21",
+    "48b69f3e-9169-595c-95b4-7aad48262449",
+    "641b6915-2c03-549d-8ac1-9d28d230512d",
+    "736dfc98-7f7f-5567-bef7-52c0e59a9360",
+    "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+    "dc764226-1668-5109-9539-ebb9d8f65115"
+  ],
+  "new_supported_microvias": 2,
+  "new_tracks": 5,
+  "original_contacts": [
+    {
+      "added_uuid": "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad"
+    },
+    {
+      "added_uuid": "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "f1683924-cfbd-547a-bade-13951d677e73"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "0aac96aa-fc3b-5a55-8831-2799d2c685f3"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "146bdd9f-22af-5dbc-bb7c-796c874d2d0f"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "555b41ff-4419-5180-9a16-8a3050c84858"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "61e9b702-7691-5df1-aa0a-6fe9bdd23f9d"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c2b91fc1-523b-514b-92de-237164abc7f5"
+    },
+    {
+      "added_uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "ee874c00-add8-571e-88a9-06c600bf1c20"
+    },
+    {
+      "added_uuid": "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad"
+    },
+    {
+      "added_uuid": "dc764226-1668-5109-9539-ebb9d8f65115",
+      "layer": "In3.Cu",
+      "pad": null,
+      "source_uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad"
+    }
+  ],
+  "original_copper": 20245,
+  "original_groups": 197,
+  "physical_opens": 9,
+  "plan_sha256": "ede919beadabfa7b90b14dceaa857dcd8a803ad977c99e2cd7685773be557de1",
+  "selected": false,
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "stable_hashes": [
+    "0b014a4a6ae40233d559b34ea2ddac92aae6185c92dea315082c6f603ca1b5cb",
+    "0b014a4a6ae40233d559b34ea2ddac92aae6185c92dea315082c6f603ca1b5cb",
+    "0b014a4a6ae40233d559b34ea2ddac92aae6185c92dea315082c6f603ca1b5cb"
+  ],
+  "status": "PASS_ADDITIVE_CAD_ONLY",
+  "validated_geometry_plan_sha256": "1bac3bed68d81dbfe19fe4210dbbf7ac922721ca33e9403ddc6f0724d4c83cee"
+}

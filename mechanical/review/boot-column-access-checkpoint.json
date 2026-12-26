@@ -1,0 +1,434 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "GND",
+        76450000,
+        6300000,
+        76400000,
+        6300000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "17e5ddd1-8037-5ae2-8df7-7fed43921456",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "GND",
+        76500000,
+        6350000,
+        76450000,
+        6300000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "3b4f8ac7-0a2b-56ee-81d8-67db34818c33",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "GND",
+        76900000,
+        6850000,
+        76500000,
+        6350000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "3e4deefb-4de6-5b29-99ff-781326952adc",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        83750000,
+        8900000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "bf77dca2-f63a-5c42-a5fd-11199647ca97",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84750000,
+        8900000,
+        84750000,
+        8220000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e4188590-1e7b-5a57-9ff7-e76c047d8b27",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84750000,
+        8220000,
+        84280000,
+        7750000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "03bff408-88b3-5ebc-91ae-fac965fe1625",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        84280000,
+        7750000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "9b32342f-82d6-51af-b992-d80994063536",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84280000,
+        7750000,
+        84630000,
+        7400000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "f45e06d6-a682-5c06-8d5a-8b9614d25841",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        84630000,
+        7400000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "27ecfd8b-eb40-56c5-bee1-4e9f458505a3",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84630000,
+        7400000,
+        84980000,
+        7050000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "a394cc77-c4a0-572e-bd1d-4b3048a8372a",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        84980000,
+        7050000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "0414a0c8-b30f-5095-b5d9-f80a052ede0b",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "COL_05_B",
+        84980000,
+        7050000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "2e2620d9-6777-5c99-95c4-404cc0f8ec46",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        4100000,
+        84950000,
+        6800000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "2c0f9ed6-5b26-58d5-be14-8bc1e813f282",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "MODE_BOOT_N",
+        84950000,
+        6800000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        6800000,
+        86450000,
+        7800000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "48b69f3e-9169-595c-95b4-7aad48262449",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "MODE_BOOT_N",
+        86450000,
+        7800000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "736dfc98-7f7f-5567-bef7-52c0e59a9360",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        85150000,
+        7700000,
+        84950000,
+        7900000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "dc764226-1668-5109-9539-ebb9d8f65115",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        7900000,
+        84950000,
+        8450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "486165fa-98e6-539a-ae10-807a71101a21",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        86450000,
+        7800000,
+        85150000,
+        7700000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "641b6915-2c03-549d-8ac1-9d28d230512d",
+      "via_type": null
+    }
+  ],
+  "boot_physical_pads": 6,
+  "complete_restoration": false,
+  "current_copper_items": 20262,
+  "fabrication_release_allowed": false,
+  "fixed_parts": 483,
+  "full_captures": 7,
+  "geometry_pass": true,
+  "holes": {
+    "aligned_adjacent_stacks": [
+      {
+        "first_position_iu": [
+          84980000,
+          7050000
+        ],
+        "first_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "first_uuid": "2e2620d9-6777-5c99-95c4-404cc0f8ec46",
+        "second_position_iu": [
+          84980000,
+          7050000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "0414a0c8-b30f-5095-b5d9-f80a052ede0b",
+          "2e2620d9-6777-5c99-95c4-404cc0f8ec46"
+        ]
+      }
+    ],
+    "disjoint_supported_close_pairs": [
+      {
+        "first_position_iu": [
+          84950000,
+          6800000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+        "second_position_iu": [
+          84980000,
+          7050000
+        ],
+        "second_span": [
+          "In1.Cu",
+          "In2.Cu"
+        ],
+        "uuids": [
+          "2e2620d9-6777-5c99-95c4-404cc0f8ec46",
+          "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46"
+        ]
+      },
+      {
+        "first_position_iu": [
+          84950000,
+          6800000
+        ],
+        "first_span": [
+          "In3.Cu",
+          "In4.Cu"
+        ],
+        "first_uuid": "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46",
+        "second_position_iu": [
+          84980000,
+          7050000
+        ],
+        "second_span": [
+          "F.Cu",
+          "In1.Cu"
+        ],
+        "uuids": [
+          "0414a0c8-b30f-5095-b5d9-f80a052ede0b",
+          "a3a116f3-15cc-5ae5-a2b0-3e00ab3f8e46"
+        ]
+      }
+    ],
+    "fabrication_qualified": false,
+    "minimum_unchanged_hole_clearance_mm": 0.25,
+    "other_close_pairs": 0
+  },
+  "input_plan_sha256": "12c112c90c1e9a3d91b7c16bafd6b18ec353e849563a1231443834e6a7d1bb1f",
+  "original_groups": 197,
+  "pcb_written": false,
+  "refills": [
+    {
+      "native": 10,
+      "original_faces": true,
+      "orphan_copper": [],
+      "physical": 10,
+      "source_splits": [
+        {
+          "lost_pads": 1,
+          "lost_retained_cu": 1,
+          "net": "COL_05_B"
+        }
+      ]
+    },
+    {
+      "native": 10,
+      "original_faces": true,
+      "orphan_copper": [],
+      "physical": 10,
+      "source_splits": [
+        {
+          "lost_pads": 1,
+          "lost_retained_cu": 1,
+          "net": "COL_05_B"
+        }
+      ]
+    },
+    {
+      "native": 10,
+      "original_faces": true,
+      "orphan_copper": [],
+      "physical": 10,
+      "source_splits": [
+        {
+          "lost_pads": 1,
+          "lost_retained_cu": 1,
+          "net": "COL_05_B"
+        }
+      ]
+    }
+  ],
+  "retained_original_copper": 20243,
+  "retired_copper": [
+    {
+      "signature": [
+        "track",
+        "COL_05_B",
+        84750000,
+        8900000,
+        77950000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "b5fba1d8-a4db-52d4-aa02-4b3fb7d808ee",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "MODE_BOOT_N",
+        84950000,
+        4100000,
+        84950000,
+        8450000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "c14ad5bc-a9d2-5f19-8cc6-f0e1edad35ad",
+      "via_type": null
+    }
+  ],
+  "selected": false,
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "status": "PASS_PARTIAL_TWO_SIGNAL_ACCESS_ONLY"
+}

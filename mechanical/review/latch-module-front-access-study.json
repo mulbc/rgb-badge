@@ -1,0 +1,136 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        32800000,
+        8000000,
+        32750000,
+        8500000,
+        "B.Cu",
+        200000
+      ],
+      "uuid": "97779819-e9da-4f71-8fd3-6bdef374f8d7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        32800000,
+        8000000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "208dba33-756d-4051-9103-0fface6bbd17",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        32800000,
+        8000000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "9accfc2e-994d-4a89-a72a-3af9195895eb",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        33250000,
+        8000000,
+        32800000,
+        8000000,
+        "In3.Cu",
+        200000
+      ],
+      "uuid": "52a1d281-6922-4d26-87a0-3837c4e66570",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        33250000,
+        8000000,
+        "In2.Cu",
+        "In3.Cu",
+        500000,
+        300000
+      ],
+      "uuid": "87df74f6-ccae-4ee3-ba51-9427ec2d6f0d",
+      "via_type": 3
+    },
+    {
+      "signature": [
+        "track",
+        "LED_LAT",
+        33250000,
+        8000000,
+        33250000,
+        7550000,
+        "In2.Cu",
+        200000
+      ],
+      "uuid": "9c19cdce-c063-5a95-bc97-7a09ce5c4d23",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        33250000,
+        7550000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "eacadaba-1f16-50a0-8337-f03e06593925",
+      "via_type": 1
+    },
+    {
+      "signature": [
+        "via",
+        "LED_LAT",
+        33250000,
+        7550000,
+        "F.Cu",
+        "In1.Cu",
+        300000,
+        100000
+      ],
+      "uuid": "a5fc9944-ecb9-504c-a8a1-23b86cd5c902",
+      "via_type": 1
+    }
+  ],
+  "combined_copper_items": 20412,
+  "combined_cores": 6,
+  "combined_input_sha256": "5c354ef51a85f3c2d907e69372435eb9d494ae70c37306ac35ce7138bafb83bf",
+  "combined_outer_microvias": 25,
+  "complete_signal_join": false,
+  "fabrication_release_allowed": false,
+  "module_front_capture_iu": [
+    33250000,
+    7550000
+  ],
+  "native_opens": 9,
+  "original_groups_preserved": 197,
+  "parent_study_sha256": "92d9a1c5206e88526061d99427c4e3918932ed886e994d9a511b69829961a490",
+  "pcb_written": false,
+  "physical_opens": 9,
+  "retained_original_copper": 20241,
+  "selected": false,
+  "source_sha256": "6b4f116f7d78d1094c59dc79399172c7375d1b3a47f1cd3812dc8d48c1e97838",
+  "verified_native_refills": 3
+}

@@ -1,0 +1,86 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "date": "2026-12-01",
+  "source_sha256": "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+  "status": "PASS_BOUNDED_DISCOVERY_ONLY",
+  "selected": false,
+  "pcb_written": false,
+  "fabrication_release_allowed": false,
+  "r13_counts": {
+    "courtyard": 24442,
+    "pad_copper": 242
+  },
+  "r13_tested_poses": 24684,
+  "r13_complete_poses": 0,
+  "front_geometry": {
+    "source_sha256": "4db2f9aaeae8bffb0bf4a45946a0ae8c7b59a8f256ab964cb46d4148c8dabf0c",
+    "source_groups": 206,
+    "source_copper": 19476,
+    "all480_other_poses_fixed": true,
+    "exact_original13_contacts": true,
+    "front_parts_checked": 265,
+    "courtyard_collisions": [],
+    "moved_pad_clearance": {
+      "checked_new_conductors_and_moved_pads": 12,
+      "ordinary_clearance_mm": 0.2,
+      "numerical_collision_threshold_iu": 199990
+    },
+    "poses": {
+      "PAIR09": {
+        "position_iu": [
+          83400000,
+          20100000
+        ],
+        "orientation_degrees": 270,
+        "layer": "F.Cu"
+      },
+      "R14": {
+        "position_iu": [
+          83100000,
+          22100000
+        ],
+        "orientation_degrees": 0,
+        "layer": "F.Cu"
+      },
+      "R30": {
+        "position_iu": [
+          83700000,
+          17900000
+        ],
+        "orientation_degrees": 0,
+        "layer": "F.Cu"
+      }
+    },
+    "selected": false,
+    "pcb_written": false,
+    "routing_allowed": false,
+    "fabrication_release_allowed": false
+  },
+  "next_required_work": "Freeze exact front-cell original contacts and restore every source group before any PCB qualification",
+  "evidence": [
+    {
+      "path": "hardware/coupon/rev-a/build/r13-gate-discovery/screen.json",
+      "sha256": "b8835b02c6bd6bd4dae5f3bafc2339fc6c9021b6898479797279f3fbc5bfade7"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/pair09-cell-discovery/public-front-check.json",
+      "sha256": "c301eb9acd04468ff13702c83a203ea5d23cd5770204a95b4c077bc46cc4c7dc"
+    },
+    {
+      "path": "hardware/coupon/rev-a/build/r13-gate-discovery/public-screen.log",
+      "sha256": "fb308b58a9bb94db84fc3f97334bd153bd209df3f561030d1bba995ec4b64641"
+    },
+    {
+      "path": "tools/screen-r13-bottom-gate.py",
+      "sha256": "0eb9a1d5ee55a37e909a1526a5b212f5e9e02396efd4198db867eed9916e9089"
+    },
+    {
+      "path": "tools/screen-pair09-front-cell.py",
+      "sha256": "686f7debfdec0d5ff6d412c146854fec6002dc6bf0b7881782ffbbf15409aefb"
+    },
+    {
+      "path": "tools/check-next-routing-discovery.py",
+      "sha256": "7eee7187b3aec708a57bc57a7db88e8ad817f04f537c44acc3cb67b0b90bbb42"
+    }
+  ]
+}

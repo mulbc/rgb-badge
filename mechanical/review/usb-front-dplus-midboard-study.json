@@ -1,0 +1,196 @@
+{
+  "SPDX-License-Identifier": "CERN-OHL-S-2.0",
+  "added_copper": [
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        47250000,
+        6650000,
+        47750000,
+        6150000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e5579ddd-3888-528d-9491-1fef956f2c71",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        47750000,
+        6150000,
+        48500000,
+        6900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "0d4e1e69-f986-5722-a98a-a390d6e3f9d7",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        48500000,
+        6900000,
+        48900000,
+        6900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e62d25ea-691f-5d43-b2bb-a9a05e4a7e24",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        48900000,
+        6900000,
+        48950000,
+        6850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "01b74786-9e2d-5cdc-a392-b8efb4ff0707",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        48950000,
+        6850000,
+        49250000,
+        6850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "5bbca144-824c-5961-9bbb-d243a39de79b",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        49250000,
+        6850000,
+        49300000,
+        6800000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "276caea3-e513-5f0f-bf58-84d0e7608a66",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        49300000,
+        6800000,
+        49350000,
+        6800000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "4520d123-6ef6-56b2-81e7-66046b8d43d4",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        49350000,
+        6800000,
+        50000000,
+        6150000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "4b5e09e7-39e3-5d20-9d84-bd58af7d76fe",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        50000000,
+        6150000,
+        51350000,
+        6150000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "b60bbd95-3115-5cd2-92c0-ec532e5c1d46",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        51350000,
+        6150000,
+        54050000,
+        8850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "1f525c64-5c46-5e13-96b0-f8ac9146cfe3",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        54050000,
+        8850000,
+        54100000,
+        8850000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "d0639997-9b18-5d85-8fcc-02c4227d6318",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        54100000,
+        8850000,
+        54150000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "e2df3449-0c40-5c96-a2b6-7b25d2981c15",
+      "via_type": null
+    },
+    {
+      "signature": [
+        "track",
+        "USB_D+",
+        54150000,
+        8900000,
+        55000000,
+        8900000,
+        "In4.Cu",
+        200000
+      ],
+      "uuid": "bd1a5b96-0bf4-5e24-9fbd-607322d02dc4",
+      "via_type": null
+    }
+  ],
+  "d_plus_tip": "bd1a5b96-0bf4-5e24-9fbd-607322d02dc4",
+  "endpoint": [
+    10,
+    55000000,
+    8900000
+  ],
+  "fabrication_release_allowed": false,
+  "parent_study_sha256": "0e2db7fe14d3dd5560134e94702f6f0e0462d91c26c521db8f8e0c8df7134204",
+  "selected": false
+}

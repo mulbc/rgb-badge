@@ -1,0 +1,300 @@
+{
+  "spdx_license_identifier": "CERN-OHL-S-2.0",
+  "source_sha256": "4110fe9ea0e9cb35def1ebdff1c0707c67b9c020be7881ea8c26762b34edd8aa",
+  "source_copper_items": 19155,
+  "retired_copper": [
+    {
+      "uuid": "28915f10-d163-5bd0-a9e5-2094c8aa0c6d",
+      "signature": [
+        "via",
+        "VLED",
+        32750000,
+        11750000,
+        "In1.Cu",
+        "In2.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1
+    },
+    {
+      "uuid": "8788bfac-1d23-5cad-96c8-8647cdde68ac",
+      "signature": [
+        "via",
+        "VLED",
+        32750000,
+        11750000,
+        "In3.Cu",
+        "In4.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1
+    },
+    {
+      "uuid": "de44f345-3997-579e-8dc5-1006ef2261e9",
+      "signature": [
+        "via",
+        "VLED",
+        32750000,
+        11750000,
+        "In4.Cu",
+        "B.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1
+    },
+    {
+      "uuid": "f70d6092-b722-59ec-a2d9-7ec34a7b5e68",
+      "signature": [
+        "via",
+        "VLED",
+        32750000,
+        11750000,
+        "In2.Cu",
+        "In3.Cu",
+        300000,
+        100000
+      ],
+      "via_type": 1
+    }
+  ],
+  "original_contacts": {
+    "28915f10-d163-5bd0-a9e5-2094c8aa0c6d": {
+      "In1.Cu": {
+        "copper_and_pads": [],
+        "filled_polygons": [
+          {
+            "uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9",
+            "polygon": 0
+          }
+        ]
+      },
+      "In2.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "f70d6092-b722-59ec-a2d9-7ec34a7b5e68",
+            "signature": [
+              "via",
+              "VLED",
+              32750000,
+              11750000,
+              "In2.Cu",
+              "In3.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      }
+    },
+    "8788bfac-1d23-5cad-96c8-8647cdde68ac": {
+      "In3.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "f70d6092-b722-59ec-a2d9-7ec34a7b5e68",
+            "signature": [
+              "via",
+              "VLED",
+              32750000,
+              11750000,
+              "In2.Cu",
+              "In3.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      },
+      "In4.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "de44f345-3997-579e-8dc5-1006ef2261e9",
+            "signature": [
+              "via",
+              "VLED",
+              32750000,
+              11750000,
+              "In4.Cu",
+              "B.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      }
+    },
+    "f70d6092-b722-59ec-a2d9-7ec34a7b5e68": {
+      "In2.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "28915f10-d163-5bd0-a9e5-2094c8aa0c6d",
+            "signature": [
+              "via",
+              "VLED",
+              32750000,
+              11750000,
+              "In1.Cu",
+              "In2.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      },
+      "In3.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "8788bfac-1d23-5cad-96c8-8647cdde68ac",
+            "signature": [
+              "via",
+              "VLED",
+              32750000,
+              11750000,
+              "In3.Cu",
+              "In4.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      }
+    },
+    "de44f345-3997-579e-8dc5-1006ef2261e9": {
+      "In4.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "8788bfac-1d23-5cad-96c8-8647cdde68ac",
+            "signature": [
+              "via",
+              "VLED",
+              32750000,
+              11750000,
+              "In3.Cu",
+              "In4.Cu",
+              300000,
+              100000
+            ]
+          }
+        ],
+        "filled_polygons": []
+      },
+      "B.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "61a76e15-bd69-56c2-9081-84139629b10a",
+            "pad": [
+              "R9",
+              "1"
+            ]
+          }
+        ],
+        "filled_polygons": []
+      }
+    }
+  },
+  "outside_contacts": {
+    "28915f10-d163-5bd0-a9e5-2094c8aa0c6d": {
+      "In1.Cu": {
+        "copper_and_pads": [],
+        "filled_polygons": [
+          {
+            "uuid": "566adf1a-30fb-5b01-a217-ee87a01be9a9",
+            "polygon": 0
+          }
+        ]
+      },
+      "In2.Cu": {
+        "copper_and_pads": [],
+        "filled_polygons": []
+      }
+    },
+    "8788bfac-1d23-5cad-96c8-8647cdde68ac": {
+      "In3.Cu": {
+        "copper_and_pads": [],
+        "filled_polygons": []
+      },
+      "In4.Cu": {
+        "copper_and_pads": [],
+        "filled_polygons": []
+      }
+    },
+    "f70d6092-b722-59ec-a2d9-7ec34a7b5e68": {
+      "In2.Cu": {
+        "copper_and_pads": [],
+        "filled_polygons": []
+      },
+      "In3.Cu": {
+        "copper_and_pads": [],
+        "filled_polygons": []
+      }
+    },
+    "de44f345-3997-579e-8dc5-1006ef2261e9": {
+      "In4.Cu": {
+        "copper_and_pads": [],
+        "filled_polygons": []
+      },
+      "B.Cu": {
+        "copper_and_pads": [
+          {
+            "uuid": "61a76e15-bd69-56c2-9081-84139629b10a",
+            "pad": [
+              "R9",
+              "1"
+            ]
+          }
+        ],
+        "filled_polygons": []
+      }
+    }
+  },
+  "retained_source_copper_items": 19151,
+  "poses": {
+    "R9": {
+      "position_iu": [
+        79300000,
+        16850000
+      ],
+      "orientation_degrees": 0,
+      "layer": "B.Cu"
+    }
+  },
+  "source_identity": {
+    "ref": "R9",
+    "footprint": "rgb-badge-coupon:R_Panasonic_ERJ2_0402",
+    "value": "1k 1%",
+    "fields": {
+      "Reference": "R9",
+      "Value": "1k 1%",
+      "Datasheet": "",
+      "Description": "",
+      "MPN": "ERJ2RKF1001X",
+      "Manufacturer": "Panasonic"
+    },
+    "source_position_iu": [
+      32250000,
+      11750000
+    ],
+    "source_angle": 180.0
+  },
+  "actual_supply_port_uuids": [
+    "7dfe7323-088f-5873-8b9c-c01259e88c61",
+    "a2347f98-f44b-5e5e-868c-53541e538ca0"
+  ],
+  "retired_historical_centre_microvias": 1,
+  "remaining_historical_centre_microvias": 541,
+  "expected_native_opens": 15,
+  "expected_physical_opens": 15,
+  "expected_original_groups_preserved": 204,
+  "maximum_new_outer_microvias": 4,
+  "maximum_new_centre_or_mechanical_vias": 0,
+  "selected": false,
+  "pcb_written": false,
+  "fabrication_release_allowed": false
+}
