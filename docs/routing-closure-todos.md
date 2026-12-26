@@ -8,10 +8,10 @@ pad groups, 20,613 attached copper items, and 104 inherited design-rule
 findings. Mark a connection complete only after a selected successor passes
 the acceptance checks below. Record partial trials separately.
 
-Best verified trial: [114 × 35 mm latch comparison](decisions/0447-front-latch-bridge-with-qualified-endpoints.md).
-Both USB nets and `LED_LAT` are joined. Only `LED_GCLK` is
-open in the independent count and KiCad. Three refills preserve
-all original groups and the exact 104 inherited findings.
+Best verified trial: [114 × 35 mm zero-open study](decisions/0448-shared-u1-clock-corridor-placement-comparison.md#zero-open-routing-study).
+KiCad and the physical count agree on zero opens. All 195
+selected pad groups survive, with exactly 104 inherited findings.
+The selection and electrical review tasks below remain open.
 
 ## 1. Make room for the three U1 signals — in progress
 
@@ -39,6 +39,10 @@ all original groups and the exact 104 inherited findings.
   - [ ] Review the clock timing and altered VLED and row paths for
     selection.
 - [ ] Close U1.29 `LED_GCLK`.
+  - [x] Join U1.29 to TP6.1 in the zero-open trial and restore
+    COL_08_B, the eastern ground group and the U38 reference return.
+  - [ ] Review clock timing, the rerouted column and ground paths
+    before selection.
 
 Prior evidence: [clock pocket and placement tests](development/clock-seen-routing-continuation-2026-12-08.md)
 and [latch endpoint and bridge tests](decisions/0447-front-latch-bridge-with-qualified-endpoints.md).

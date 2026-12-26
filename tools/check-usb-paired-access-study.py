@@ -28,6 +28,7 @@ LATCH_DETOURS_SHA = '1189909604b54aaebbe5c5b58095084501a260bd80faba9551425a20c7e
 LATCH_TOP_SHA = 'd8004ef52e0fc42711e67150ffdcc7c19747547f34aea1a6b82ea65c143b5e59'
 LATCH_ONE_OPEN_SHA = '103d68f5fbf8ac376520fe722788b53ff84c8f6d8cadb24ac9c30e4dea670264'
 GCLK_MODULE_SHA = '297b6875a87100fd29c28d2b94b7c000b7999a7bd551527aa9d3d1948123de16'
+CLOCK_ZERO_SHA = '32e8d46aa264ca33fa8c287d69ed6bf4437e7ce191a28e7194052d6bb7c0f8be'
 LATCH_MODULE_VIA = 'a5fc9944-ecb9-504c-a8a1-23b86cd5c902'
 
 
@@ -86,7 +87,9 @@ def verify_groups(old, trial, retired, captures, *, expected_original_copper=216
         for first, second in joins:
             assert second in lookup[first][0]
         assert attached == {track.m_Uuid.AsString() for track in trial.GetTracks()}
-        assert trial.GetConnectivity().GetUnconnectedCount(False) == len(current) - 188 == expected_opens
+        nets = {pad.GetNetname() for pad in pads.values()}
+        assert len(nets) == 188
+        assert trial.GetConnectivity().GetUnconnectedCount(False) == len(current) - len(nets) == expected_opens
         source.original_via_faces(trial)
         source.ground_faces(trial)
 
@@ -560,7 +563,8 @@ def verify_latch_one_open(path, inherited, add):
     assert source.fixed_structure(restored) == source.fixed_structure(path)
     print(f'{result.name}: LAT joined, only GCLK open, '
           f'{sum(ledger.values())} findings and exact inverse', flush=True)
-    verify_gclk_module_access(result, inherited, add)
+    module_result = verify_gclk_module_access(result, inherited, add)
+    verify_clock_zero_open(module_result, inherited, add)
 
 
 def verify_gclk_module_access(path, inherited, add):
@@ -607,6 +611,84 @@ def verify_gclk_module_access(path, inherited, add):
     assert extra['items'][0]['uuid'] == plan['gclk_tip']
     print(f'{result.name}: module GCLK reaches the lower margin with the R5 ground path intact',
           flush=True)
+    return result
+
+
+def verify_clock_zero_open(path, inherited, add):
+    recipe = source.ROOT / 'mechanical/review/clock-zero-open-study.json'
+    assert source.sha(recipe) == CLOCK_ZERO_SHA
+    plan = json.loads(recipe.read_text())
+    assert plan['parent_study_sha256'] == GCLK_MODULE_SHA
+    assert not plan['selected'] and not plan['fabrication_release_allowed']
+    old = pcb.LoadBoard(str(path))
+    trial = pcb.LoadBoard(str(path))
+    retired = {row['uuid']: row for row in plan['retired_copper']}
+    removed = [track for track in trial.GetTracks() if track.m_Uuid.AsString() in retired]
+    assert len(removed) == len(retired)
+    signature = source.helper()['signature']
+    for track in removed:
+        assert list(signature(trial, track)) == retired[track.m_Uuid.AsString()]['signature']
+        trial.Remove(track)
+    additions = plan['added_copper']
+    ids = {row['uuid'] for row in additions}
+    assert len(additions) == len(ids)
+    for row in additions:
+        add(trial, row)
+    source.hole_audit(trial, ids)
+    source.new_copper_clearance(trial, dict(poses={}, added_copper=additions))
+    gclk = [next(pad.m_Uuid.AsString() for pad in trial.FindFootprintByReference(ref).Pads()
+                 if pad.GetNumber() == pin) for ref, pin in (('U1', '29'), ('TP6', '1'))]
+    verify_groups(old, trial, retired.keys(), [],
+                  expected_original_copper=len(list(old.GetTracks())),
+                  expected_original_groups=189, expected_opens=0, joins=[gclk])
+    reference, = [zone for zone in trial.Zones()
+                  if zone.GetZoneName() == 'USB lower edge reference trial']
+    old_reference = next(zone for zone in old.Zones() if zone.m_Uuid == reference.m_Uuid)
+    layer = reference.GetLayer()
+    delta = pcb.SHAPE_POLY_SET(reference.GetFilledPolysList(layer))
+    delta.BooleanXor(old_reference.GetFilledPolysList(layer))
+    assert not delta.OutlineCount()
+    result = path.with_name('clock-zero-open-114x35mm.kicad_pcb')
+    for ext in source.PROFILES:
+        shutil.copyfile(path.with_suffix(ext), result.with_suffix(ext))
+    assert pcb.SaveBoard(str(result), trial)
+    original, copper = map(source.serialized_copper, (path, result))
+    assert copper.keys() - original.keys() == ids
+    assert original.keys() - copper.keys() == retired.keys()
+    assert all(copper[uid] == original[uid] for uid in copper.keys() & original.keys())
+    assert source.fixed_structure(result) == source.fixed_structure(path)
+    ledger, _ = drc(result, expected_opens=0)
+    assert ledger == inherited
+    selected = pcb.LoadBoard(str(source.OUTPUT.with_name('led-seen-routing-trial-114x33mm.kicad_pcb')))
+    final = pcb.LoadBoard(str(result))
+    original_pads, prior, _ = source.components(selected)
+    final_pads, groups, attached = source.components(final)
+    assert len(prior) == 195 and original_pads.keys() == final_pads.keys()
+    assert all(original_pads[uid].GetNetname() == pad.GetNetname()
+               for uid, pad in final_pads.items())
+    nets = {pad.GetNetname() for pad in final_pads.values()}
+    assert len(groups) == len(nets) == 188
+    assert final.GetConnectivity().GetUnconnectedCount(False) == 0
+    connected = {uid: group for group in groups for uid in group}
+    assert all(group <= connected[anchor] for group, (anchor, _) in prior.items())
+    assert attached == {track.m_Uuid.AsString() for track in final.GetTracks()}
+    print(f'Reloaded board: {len(final_pads)} live pads, {len(groups)} groups, '
+          f'{len(attached)} attached conductors, all {len(prior)} selected groups preserved', flush=True)
+
+    inverse = pcb.LoadBoard(str(result))
+    added_tracks = [track for track in inverse.GetTracks() if track.m_Uuid.AsString() in ids]
+    assert len(added_tracks) == len(ids)
+    for track in added_tracks:
+        inverse.Remove(track)
+    for row in retired.values():
+        add(inverse, row)
+    verify_inverse_fill(old, inverse, expected_opens=1)
+    restored = result.with_name(result.stem + '-inverse.kicad_pcb')
+    assert pcb.SaveBoard(str(restored), inverse)
+    assert source.serialized_copper(restored) == original
+    assert source.fixed_structure(restored) == source.fixed_structure(path)
+    print(f'{result.name}: zero opens through three refills, '
+          f'{sum(ledger.values())} inherited findings and exact inverse', flush=True)
 
 
 def verify_variant(parent, plan, baseline, with_captures, latch=None):

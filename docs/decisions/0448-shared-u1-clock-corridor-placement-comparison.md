@@ -348,3 +348,162 @@ TP6 lower lead present. Geometry may temporarily exclude
 `ff651982-f2ad-58cc-90bf-2df983896897` (COL_08_R).
 The complete original row and column groups and electrical
 limits remain mandatory for any physical successor.
+
+The conditional west-side search reaches the actual TP6
+group after 110,823 states. The roughly 91.8 mm path uses
+a full-board drill at (29.450, 6.500) mm to contact In2.
+Check the actual KiCad copper, hole spans and three refills
+in RAM before attempting restoration of the four groups.
+A geometry join alone does not qualify the GCLK connection.
+
+The conditional route passes copper and drill checks and
+connects the two GCLK groups on three refills. It also splits
+ten ground pads and the APP branch feeding R43, R79 and R80,
+in addition to the four intentionally interrupted row and
+column groups. Isolate the supply cuts by route section before
+attempting to clean up the column topology.
+
+The exact routed copper conflicts only with COL_08_B. Its
+otherwise-straight In4 interval must leave a gap between
+x = 72.900 and 77.325 mm. The ROW_01_A, COL_08_G and COL_08_R
+tracks clear the actual route and should stay in place in the
+next comparison. Section refills reproduce the APP split with
+the In4 legs, nine ground losses with the eastern B.Cu span
+and one ground loss with the module-side B.Cu lead. Locate
+those cuts more narrowly with the three untouched tracks present.
+
+The two In4 track segments near the module reproduce the APP
+split on their own. Compare a GCLK path that keeps new In4
+copper out of x = 29.15–31.35 and y = 13.60–17.00 mm. Only
+the exact COL_08_B interval remains conditional. The eastern
+bottom-layer ground cuts depend on the combined span, so
+check the whole filled ground group after each new route.
+
+The guarded route joins GCLK in memory after 105,627 states
+with only COL_08_B temporarily interrupted. Three refills
+preserve the full APP branch. Ground still splits. Removing
+the B.Cu subsection sampled at x = 70.0–72.5 mm from the
+earlier route restores the nine-pad eastern ground group.
+Compare that region as a route guard while retaining the
+successful APP guard.
+
+With the current conditional approach held, the two blue
+column restoration searches exhaust 115,617 and 69,398
+states without a join. The next GCLK path must avoid the
+long In4 conflict or provide another usable column transition.
+
+The APP and east-ground guarded route reaches GCLK again
+after 105,999 states. Three refills retain APP and the R103
+ground contact. The nine-pad eastern ground group still
+splits. Compare an additive local bridge from the actual
+R23.2 ground group while the GCLK geometry is held. Also
+compare a full-board restoration of COL_08_B. Bound the
+ground comparison to the original copper widths and supported
+via types and preserve all other groups after refill.
+
+The R23.2 search on the lower three layers exhausts 30,166
+states and reaches the search window boundary. Extend the
+ground comparison across all supported layers and more of the
+existing ground connections without changing the GCLK route.
+
+The cleaned board without exclusions exhausts 4,353 states
+with no GCLK join. On the guarded conditional route, both
+full-board blue-column approaches reach the opposite group,
+then refill separates U38.3 from its ground group. Preserve
+the eastern B.Cu area near the two rejected transitions
+while searching again. The charger reference and all its
+original contacts remain required.
+
+The larger supported-layer R23.2 comparison reconnects the
+eastern ground group after 59,889 states while retaining the
+provisional GCLK join. Reserve that exact return in the next
+blue-column comparison and check that the two repairs coexist
+with the charger reference return, APP supply and retained
+copper. Native and independent counts must both reach zero.
+
+If the paired blue-column trial leaves only the U38 ground
+branch interrupted, compare a short additive return between
+the actual separated ground groups in RAM. Do not change any
+charger pin assignment, control limit, or source trace outside
+the already recorded candidates. Preserve all existing ground
+connections and compare the complete board after every refill.
+
+With the restored eastern ground group reserved, the exact
+blue-column detour joins its two original groups. One charger
+reference ground connection remains open in that combined
+trial. The immediate U38.3 return search exhausts 8,722 states
+and reaches the search boundaries. Extend the additive return
+comparison along the verified upper margin.
+
+The expanded upper-margin return reaches the main ground
+group after 3,972 states. Native and independent counts
+both reach zero on the disposable 114 × 35 mm board and
+all original pad groups and USB reference copper survive.
+Native DRC has the 104 inherited findings and three extra
+dangling-end warnings for the unused blue-column tails and
+the temporary TP6 perimeter lead. Compare removing only
+these unused branches before qualifying the zero-open result.
+
+Removing the unused TP6 perimeter lead and the two temporary
+column tails keeps zero opens. Continue cleanup only along
+the two dead COL_08_B ends reported by KiCad. Before accepting
+each removal, verify every original pad group and retained
+conductor through three fresh refills. Stop at a live tap and
+preserve its exact copper contact.
+
+The last COL_08_B segment carries a live connection. Keep its
+In4 portion from (82.600, 3.750) to the new tap at
+(79.833333, 3.750) mm. Trim only the unused end beyond the tap.
+
+## Zero-open routing study
+
+The 114 × 35 mm trial connects U1.29 to the TP6.1 group.
+The final tap trim preserves the live column connection and
+clears the last dangling warning. The [exact transaction](../../mechanical/review/clock-zero-open-study.json)
+retires 17 COL_08_B items and six temporary GCLK items.
+It adds 229 conductors, including the blue-column replacement
+and two ground returns. The final route retains the R5.2
+ground repair, the eastern ground group and the U38 return.
+
+Run the complete replay with KiCad's Python from the repo root.
+
+```sh
+/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/bin/python3 tools/check-usb-paired-access-study.py --four-edge --wider-outline --include-latch --latch-column-detours --latch-one-open
+```
+
+The checker builds the seven-open source's successors in
+`hardware/coupon/rev-a/build/th1-bridge-replay/`. The complete
+study is `clock-zero-open-114x35mm.kicad_pcb`. The intermediate
+module access has a temporary track-end warning. The last step
+removes that lead, tests the exact final DRC ledger and reverses
+the transaction to compare the original copper and zone fills.
+The saved replay PCB's SHA-256 is
+`aac6c5b9a0057837c025463421e7007b93a7233a6b0a74355a02fa0fbdf67bba`.
+
+| CAD check | Selected source | Zero-open study |
+| --- | ---: | ---: |
+| KiCad unconnected items | 7 | 0 |
+| Live pad groups | 195 | 188 |
+| Distinct live nets | 188 | 188 |
+| Physical opens (groups minus nets) | 7 | 0 |
+| Live pads | 1,822 | 1,822 |
+| Attached conductors | 20,613 | 22,667 |
+| Orphan conductors | 0 | 0 |
+| DRC findings | 104 | 104 |
+
+Three refills and a separate comparison of the saved board
+preserve every selected group, all 483 component identities
+and values, and every pad assignment. Only R45 and R46 change
+placement. The USB reference fill is unchanged by the last
+routing transaction. The checker compares the complete set of
+DRC entries, including their affected items, against the selected
+source.
+
+The 92.069 mm of added GCLK track uses six microvias, one buried
+core and two full-board drills. The blue-column detour includes
+an aligned microvia pair at (54.600, 0.550) mm. The hole audit
+also records three close pairs on disjoint spans. These are CAD
+results. The controlled stack, drill and plating process,
+charger and row-path review, clock timing, USB impedance and
+skew, enclosure fit and independent Gate A remain open before
+fabrication. The 114 × 33 mm board remains selected.

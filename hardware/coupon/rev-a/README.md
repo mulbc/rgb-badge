@@ -1,5 +1,10 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+**Unselected 114 × 35 mm study — zero opens.** The GCLK join
+completes routing with the original pad groups intact and the
+same 104 DRC findings. See the [replay and validation record](../../../docs/decisions/0448-shared-u1-clock-corridor-placement-comparison.md#zero-open-routing-study).
+The selected board remains the 114 × 33 mm heartbeat checkpoint.
+
 **Unselected 114 × 35 mm latch trial — one open.** Both USB data
 connections and `LED_LAT` are joined. Three KiCad refills
 preserve all existing groups and the 104 inherited design-rule

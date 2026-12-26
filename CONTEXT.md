@@ -1,5 +1,11 @@
 <!-- SPDX-License-Identifier: CERN-OHL-S-2.0 -->
 
+**Coupon Rev A routing study — zero opens.** The [114 × 35 mm trial](docs/decisions/0448-shared-u1-clock-corridor-placement-comparison.md#zero-open-routing-study)
+joins all seven remaining connections with the original 104 DRC
+findings. The selected 114 × 33 mm checkpoint remains in place
+pending electrical and mechanical review. Fabrication requires the
+controlled stack and independent Gate A.
+
 The [routing closure checklist](docs/routing-closure-todos.md) tracks the
 seven remaining connections and the evidence required to select each successor.
 
